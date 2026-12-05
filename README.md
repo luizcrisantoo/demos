@@ -4,4 +4,3 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 
 | Pasta | Lead | Data | Link | Status |
 |---|---|---|---|---|
-| teste-publicacao | Teste | 04/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/teste-publicacao/) | |
