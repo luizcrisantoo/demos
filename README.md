@@ -4,7 +4,7 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 
 | Pasta | Lead | Data | Link | Status |
 |---|---|---|---|---|
-| rodrigo-freire-nutri | Rodrigo Freire (nutrição esportiva, Pina) · ficha 114 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/rodrigo-freire-nutri/) | enviada |
+| rodrigo-freire-nutri | Rodrigo Freire (nutrição esportiva, Pina) · ficha 114 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/rodrigo-freire-nutri/) | |
 | dr-eugenio-lustosa-urologista | Dr. Eugênio Lustosa (urologia, Soledade) · ficha 147 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-eugenio-lustosa-urologista/) | enviada |
 | dr-carlos-agra-reumatologista | Dr. Carlos Agra (reumatologia, Madalena) · ficha 149 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-carlos-agra-reumatologista/) | enviada |
 | nanda-guerra-nutri | Nanda Guerra (nutrição, Graças) · ficha 150 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/nanda-guerra-nutri/) | enviada |
