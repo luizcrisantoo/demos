@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/dr-luan-bezerra-dentista/sitemap.xml

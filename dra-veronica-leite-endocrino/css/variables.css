@@ -1,0 +1,9 @@
+/* Paleta da Dra. Verônica: vinho da logo */
+:root {
+  --brand: #7a1f3d; --brand-strong: #661a33; --brand-deep: #511428; --gold: #f5e4e8; --accent: #b68494; --wine: #220911; --wine-deep: #18060c;
+  --bg-1: #fdfafb; --bg-2: #faf3f5; --bg-3: #f7e9ed; --bg-4: #661a33; --bg-5: #5a172d; --bg-6: #511428; --bg-7: #3d101e;
+  --text: #281b1f; --text-muted: #5e484f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8ecef; --line: #faf2f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

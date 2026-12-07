@@ -1,0 +1,9 @@
+/* Paleta do consultório: azul das paredes */
+:root {
+  --brand: #2b5fa8; --brand-strong: #24508d; --brand-deep: #1c3f6f; --gold: #e4ecf7; --accent: #8aa7cf; --wine: #0c1b2f; --wine-deep: #091322;
+  --bg-1: #fafcfe; --bg-2: #f3f6fb; --bg-3: #e9f0f9; --bg-4: #24508d; --bg-5: #20467c; --bg-6: #1c3f6f; --bg-7: #163054;
+  --text: #1d242f; --text-muted: #4a586a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ecf2f9; --line: #f2f6fb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

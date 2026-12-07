@@ -1,0 +1,9 @@
+/* Paleta da Clara Viana: cobre da logo e tons creme */
+:root {
+  --brand: #9a6331; --brand-strong: #815329; --brand-deep: #664120; --gold: #f3e6d6; --accent: #c7a98e; --wine: #2b1c0e; --wine-deep: #1f140a;
+  --bg-1: #fdfaf8; --bg-2: #faf4ed; --bg-3: #f5ebde; --bg-4: #815329; --bg-5: #724924; --bg-6: #664120; --bg-7: #4d3218;
+  --text: #2d251d; --text-muted: #66584c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7eee2; --line: #f9f2ea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

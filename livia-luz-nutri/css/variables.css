@@ -1,0 +1,9 @@
+/* Paleta da Lívia: verde-sálvia das artes do Instagram */
+:root {
+  --brand: #56735a; --brand-strong: #48614c; --brand-deep: #394c3b; --gold: #e7efe6; --accent: #a2b2a4; --wine: #182019; --wine-deep: #111712;
+  --bg-1: #fbfcfa; --bg-2: #f4f8f4; --bg-3: #ecf2eb; --bg-4: #48614c; --bg-5: #405543; --bg-6: #394c3b; --bg-7: #2b3a2d;
+  --text: #232724; --text-muted: #555c56; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eef4ee; --line: #f3f7f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

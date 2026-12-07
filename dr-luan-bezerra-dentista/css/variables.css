@@ -1,0 +1,9 @@
+/* Paleta do Dr. Luan: azul-marinho */
+:root {
+  --brand: #1f3f6e; --brand-strong: #1a355c; --brand-deep: #142a49; --gold: #e3eaf4; --accent: #8495af; --wine: #09121f; --wine-deep: #060d16;
+  --bg-1: #fafbfd; --bg-2: #f2f6fa; --bg-3: #e9eef6; --bg-4: #1a355c; --bg-5: #172f51; --bg-6: #142a49; --bg-7: #102037;
+  --text: #1b2027; --text-muted: #48505b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #ebf0f7; --line: #f1f4fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

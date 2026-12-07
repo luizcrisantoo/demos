@@ -1,0 +1,9 @@
+/* Paleta da Multiclínica: azul-turquesa e preto da logo */
+:root {
+  --brand: #2a7f84; --brand-strong: #236b6f; --brand-deep: #1c5457; --gold: #e0f0f0; --accent: #8ab9bb; --wine: #0c2425; --wine-deep: #08191a;
+  --bg-1: #f9fcfc; --bg-2: #f1f8f8; --bg-3: #e6f3f3; --bg-4: #236b6f; --bg-5: #1f5e62; --bg-6: #1c5457; --bg-7: #154042;
+  --text: #1c292a; --text-muted: #4a6061; --text-on-dark: #fbf8f6; --text-on-dark-muted: #e9f4f4; --line: #f0f8f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

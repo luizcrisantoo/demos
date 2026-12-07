@@ -1,0 +1,9 @@
+/* Paleta da Danielle: vinho das artes do Instagram */
+:root {
+  --brand: #8c2a45; --brand-strong: #76233a; --brand-deep: #5c1c2e; --gold: #f6e3e8; --accent: #c08a99; --wine: #270c13; --wine-deep: #1c080e;
+  --bg-1: #fdfafb; --bg-2: #fbf2f5; --bg-3: #f8e9ed; --bg-4: #76233a; --bg-5: #681f33; --bg-6: #5c1c2e; --bg-7: #461522;
+  --text: #2b1c20; --text-muted: #634a51; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9ebef; --line: #faf1f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Dra. Camila: tons nude e café das artes */
+:root {
+  --brand: #6e4f43; --brand-strong: #5c4238; --brand-deep: #49342c; --gold: #f2e8e2; --accent: #af9e98; --wine: #1f1613; --wine-deep: #16100d;
+  --bg-1: #fdfbfa; --bg-2: #f9f5f2; --bg-3: #f5ede8; --bg-4: #5c4238; --bg-5: #513a32; --bg-6: #49342c; --bg-7: #372822;
+  --text: #272220; --text-muted: #5b5450; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6efeb; --line: #f8f4f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

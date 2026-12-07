@@ -1,0 +1,9 @@
+/* Paleta da Dra. Néia: rosé dourado da logo do consultório */
+:root {
+  --brand: #9a5f45; --brand-strong: #81503a; --brand-deep: #663f2e; --gold: #f4e8e1; --accent: #c7a799; --wine: #2b1b13; --wine-deep: #1f130e;
+  --bg-1: #fdfbfa; --bg-2: #faf5f2; --bg-3: #f6ede7; --bg-4: #81503a; --bg-5: #724633; --bg-6: #663f2e; --bg-7: #4d3022;
+  --text: #2d2420; --text-muted: #665851; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7efea; --line: #faf4f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
