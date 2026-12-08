@@ -1,0 +1,9 @@
+/* Paleta da Dra. Dahra: vinho e bege das artes */
+:root {
+  --brand: #6b1f2a; --brand-strong: #5a1a23; --brand-deep: #47141c; --gold: #f3e6df; --accent: #ae848a; --wine: #1e090c; --wine-deep: #150608;
+  --bg-1: #fdfaf9; --bg-2: #faf4f1; --bg-3: #f5ebe5; --bg-4: #5a1a23; --bg-5: #4f171f; --bg-6: #47141c; --bg-7: #361015;
+  --text: #261b1c; --text-muted: #5a484a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7eee9; --line: #f9f2ef;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

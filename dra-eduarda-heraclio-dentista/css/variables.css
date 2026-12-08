@@ -1,0 +1,9 @@
+/* Paleta da Dra. Eduarda: tons areia e dourado das artes */
+:root {
+  --brand: #7a5c3e; --brand-strong: #664d34; --brand-deep: #513d29; --gold: #f3ebe1; --accent: #b6a595; --wine: #221a11; --wine-deep: #18120c;
+  --bg-1: #fdfbfa; --bg-2: #faf6f2; --bg-3: #f5efe7; --bg-4: #664d34; --bg-5: #5a442e; --bg-6: #513d29; --bg-7: #3d2e1f;
+  --text: #28241f; --text-muted: #5e574f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f1ea; --line: #f9f5f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Michelle: verde-sálvia da logo */
+:root {
+  --brand: #5f7a5c; --brand-strong: #50664d; --brand-deep: #3f513d; --gold: #eef1ea; --accent: #a7b6a5; --wine: #1b221a; --wine-deep: #131812;
+  --bg-1: #fcfcfb; --bg-2: #f7f9f6; --bg-3: #f1f4ee; --bg-4: #50664d; --bg-5: #465a44; --bg-6: #3f513d; --bg-7: #303d2e;
+  --text: #242824; --text-muted: #585e57; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5f0; --line: #f6f8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

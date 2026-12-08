@@ -16,3 +16,13 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-veronica-leite-endocrino | Dra. Verônica Leite (endocrinologia, Boa Viagem) · ficha 156 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-veronica-leite-endocrino/) | enviada |
 | dr-luan-bezerra-dentista | Dr. Luan Bezerra (odontologia, Boa Viagem) · ficha 157 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-luan-bezerra-dentista/) | enviada |
 | dra-camila-penna-dentista | Dra. Camila Penna (odontologia, Pina) · ficha 158 | 07/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-camila-penna-dentista/) | enviada |
+| dra-dahra-teles-hematologista | Dra. Dahra Teles (hematologia, Graças) · ficha 167 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-dahra-teles-hematologista/) | |
+| dra-eduarda-heraclio-dentista | Dra. Maria Eduarda Heráclio (odontologia, Espinheiro) · ficha 159 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-eduarda-heraclio-dentista/) | |
+| dra-lisandre-gomes-ortodontia | Dra. Lisandre Gomes (ortodontia, Boa Viagem) · ficha 163 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-lisandre-gomes-ortodontia/) | |
+| dra-juliana-godoy-ortodontia | Dra. Juliana Godoy (ortodontia, Pina) · ficha 168 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-juliana-godoy-ortodontia/) | |
+| dra-luciana-galvez-dermatologista | Dra. Luciana Galvez, Derma Classique (dermatologia, Graças) · ficha 165 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-luciana-galvez-dermatologista/) | |
+| michelle-albuquerque-psicopedagoga | Michelle Albuquerque (psicopedagogia, Boa Viagem) · ficha 169 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/michelle-albuquerque-psicopedagoga/) | |
+| jyovanna-arielle-psicologa | Jyovanna Arielle (psicologia, Ilha do Leite) · ficha 160 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jyovanna-arielle-psicologa/) | |
+| aquiles-braga-nutri | Aquiles Braga (nutrição, Aflitos) · ficha 161 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/aquiles-braga-nutri/) | |
+| micheline-pereira-nutri | Micheline Pereira (nutrição, Graças) · ficha 162 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/micheline-pereira-nutri/) | |
+| flavia-ribeiro-nutri | Flávia Ribeiro (nutrição, Boa Vista) · ficha 164 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/flavia-ribeiro-nutri/) | |

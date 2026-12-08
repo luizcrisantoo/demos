@@ -1,0 +1,9 @@
+/* Paleta da Dra. Lisandre: vinho e salmão das artes e da logo */
+:root {
+  --brand: #5a2a28; --brand-strong: #4c2322; --brand-deep: #3b1c1a; --gold: #f6e3da; --accent: #a48a89; --wine: #190c0b; --wine-deep: #120808;
+  --bg-1: #fdfaf8; --bg-2: #fbf2ee; --bg-3: #f8e9e1; --bg-4: #4c2322; --bg-5: #431f1e; --bg-6: #3b1c1a; --bg-7: #2d1514;
+  --text: #241c1c; --text-muted: #564a4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9ebe5; --line: #faf1ec;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

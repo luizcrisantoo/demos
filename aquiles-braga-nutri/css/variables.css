@@ -1,0 +1,9 @@
+/* Paleta do Aquiles: grafite e cinza das fotos de treino */
+:root {
+  --brand: #1f2a33; --brand-strong: #1a232b; --brand-deep: #141c22; --gold: #e8ecef; --accent: #848a8f; --wine: #090c0e; --wine-deep: #06080a;
+  --bg-1: #fbfcfc; --bg-2: #f5f6f8; --bg-3: #edf0f2; --bg-4: #1a232b; --bg-5: #171f26; --bg-6: #141c22; --bg-7: #10151a;
+  --text: #1b1c1e; --text-muted: #484a4c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eff2f4; --line: #f4f6f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

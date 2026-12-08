@@ -1,0 +1,9 @@
+/* Paleta da Dra. Luciana: café escuro e dourado das artes */
+:root {
+  --brand: #3a2f2a; --brand-strong: #312723; --brand-deep: #261f1c; --gold: #efe4d6; --accent: #938d8a; --wine: #100d0c; --wine-deep: #0c0908;
+  --bg-1: #fcfaf8; --bg-2: #f8f3ed; --bg-3: #f2e9de; --bg-4: #312723; --bg-5: #2b231f; --bg-6: #261f1c; --bg-7: #1d1815;
+  --text: #1f1d1c; --text-muted: #4e4c4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4ece2; --line: #f7f2ea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

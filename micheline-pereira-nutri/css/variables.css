@@ -1,0 +1,9 @@
+/* Paleta da Micheline: verde-oliva das artes */
+:root {
+  --brand: #55602f; --brand-strong: #475127; --brand-deep: #383f1f; --gold: #f1eedf; --accent: #a2a88d; --wine: #181b0d; --wine-deep: #111309;
+  --bg-1: #fcfcf9; --bg-2: #f9f7f1; --bg-3: #f4f1e5; --bg-4: #475127; --bg-5: #3f4723; --bg-6: #383f1f; --bg-7: #2a3018;
+  --text: #23241d; --text-muted: #55584c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f3e9; --line: #f8f6ef;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
