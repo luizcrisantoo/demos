@@ -1,0 +1,9 @@
+/* Paleta da Dra. Mariana: terracota e nude das artes */
+:root {
+  --brand: #7a3b2e; --brand-strong: #663227; --brand-deep: #51271e; --gold: #f4ebe6; --accent: #b6938c; --wine: #22110d; --wine-deep: #180c09;
+  --bg-1: #fdfbfa; --bg-2: #faf6f4; --bg-3: #f6efeb; --bg-4: #663227; --bg-5: #5a2c22; --bg-6: #51271e; --bg-7: #3d1e17;
+  --text: #281f1d; --text-muted: #5e4e4b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f1ee; --line: #faf5f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

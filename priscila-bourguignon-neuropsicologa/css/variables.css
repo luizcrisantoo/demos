@@ -1,0 +1,9 @@
+/* Paleta da Priscila: azul (identidade própria, sem logo pública) */
+:root {
+  --brand: #4a5a8a; --brand-strong: #3e4c74; --brand-deep: #313b5b; --gold: #e9edf7; --accent: #9ba4bf; --wine: #151927; --wine-deep: #0f121c;
+  --bg-1: #fbfcfe; --bg-2: #f5f7fb; --bg-3: #edf1f9; --bg-4: #3e4c74; --bg-5: #374366; --bg-6: #313b5b; --bg-7: #252d45;
+  --text: #21242b; --text-muted: #525662; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0f2f9; --line: #f4f6fb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Natália: marrom e areia das artes */
+:root {
+  --brand: #7a4a2e; --brand-strong: #663e27; --brand-deep: #51311e; --gold: #f4ebe3; --accent: #b69b8c; --wine: #22150d; --wine-deep: #180f09;
+  --bg-1: #fdfbfa; --bg-2: #faf6f2; --bg-3: #f6efe9; --bg-4: #663e27; --bg-5: #5a3722; --bg-6: #51311e; --bg-7: #3d2517;
+  --text: #28211d; --text-muted: #5e524b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f1eb; --line: #faf5f1;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

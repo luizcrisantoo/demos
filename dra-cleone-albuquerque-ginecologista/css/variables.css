@@ -1,0 +1,9 @@
+/* Paleta da Dra. Cleone: ameixa (identidade própria, sem logo pública) */
+:root {
+  --brand: #8a3d6b; --brand-strong: #74335a; --brand-deep: #5b2847; --gold: #f6e9f1; --accent: #bf94ae; --wine: #27111e; --wine-deep: #1c0c15;
+  --bg-1: #fdfbfc; --bg-2: #fbf5f9; --bg-3: #f8edf4; --bg-4: #74335a; --bg-5: #662d4f; --bg-6: #5b2847; --bg-7: #451e36;
+  --text: #2b1f26; --text-muted: #624f5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f0f5; --line: #faf4f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

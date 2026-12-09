@@ -1,0 +1,9 @@
+/* Paleta da Tatiana: verde-petróleo e areia da identidade */
+:root {
+  --brand: #1f4e55; --brand-strong: #1a4247; --brand-deep: #143338; --gold: #ede4d6; --accent: #849ea2; --wine: #091618; --wine-deep: #061011;
+  --bg-1: #fcfaf8; --bg-2: #f7f3ed; --bg-3: #f1e9de; --bg-4: #1a4247; --bg-5: #173a3f; --bg-6: #143338; --bg-7: #10272a;
+  --text: #1b2223; --text-muted: #485355; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2ece2; --line: #f6f2ea;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

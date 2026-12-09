@@ -1,0 +1,9 @@
+/* Paleta da Geizza: vinho-rosado e verde da logo */
+:root {
+  --brand: #8a4a5e; --brand-strong: #743e4f; --brand-deep: #5b313e; --gold: #f3e9e4; --accent: #bf9ba6; --wine: #27151a; --wine-deep: #1c0f13;
+  --bg-1: #fdfbfa; --bg-2: #faf5f3; --bg-3: #f5ede9; --bg-4: #743e4f; --bg-5: #663746; --bg-6: #5b313e; --bg-7: #45252f;
+  --text: #2b2124; --text-muted: #625257; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f0ec; --line: #f9f4f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

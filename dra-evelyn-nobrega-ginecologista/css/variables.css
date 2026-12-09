@@ -1,0 +1,9 @@
+/* Paleta da Dra. Evelyn: vinho das artes */
+:root {
+  --brand: #6e2a3a; --brand-strong: #5c2331; --brand-deep: #491c26; --gold: #f5e9ea; --accent: #af8a93; --wine: #1f0c10; --wine-deep: #16080c;
+  --bg-1: #fdfbfb; --bg-2: #faf5f6; --bg-3: #f7edee; --bg-4: #5c2331; --bg-5: #511f2b; --bg-6: #491c26; --bg-7: #37151d;
+  --text: #271c1f; --text-muted: #5b4a4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f0f0; --line: #faf4f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

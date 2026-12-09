@@ -1,0 +1,9 @@
+/* Paleta da Dra. Débora: verde-oliva das fotos (cor dela) */
+:root {
+  --brand: #4d5a3a; --brand-strong: #414c31; --brand-deep: #333b26; --gold: #eef0e6; --accent: #9da493; --wine: #161910; --wine-deep: #0f120c;
+  --bg-1: #fcfcfa; --bg-2: #f7f8f4; --bg-3: #f1f3eb; --bg-4: #414c31; --bg-5: #39432b; --bg-6: #333b26; --bg-7: #262d1d;
+  --text: #22241f; --text-muted: #53564e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4ee; --line: #f6f8f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

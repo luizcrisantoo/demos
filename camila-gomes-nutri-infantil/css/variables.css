@@ -1,0 +1,9 @@
+/* Paleta da Camila: terracota (identidade própria, sem logo pública) */
+:root {
+  --brand: #b0603f; --brand-strong: #945135; --brand-deep: #743f2a; --gold: #f8ebe3; --accent: #d4a895; --wine: #311b12; --wine-deep: #23130d;
+  --bg-1: #fefbfa; --bg-2: #fcf6f2; --bg-3: #f9efe9; --bg-4: #945135; --bg-5: #82472f; --bg-6: #743f2a; --bg-7: #583020;
+  --text: #302420; --text-muted: #6c5850; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf1eb; --line: #fcf5f1;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

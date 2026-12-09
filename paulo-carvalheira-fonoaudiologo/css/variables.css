@@ -1,0 +1,9 @@
+/* Paleta do Paulo: laranja (identidade própria, sem logo pública) */
+:root {
+  --brand: #c06a2b; --brand-strong: #a15924; --brand-deep: #7f461c; --gold: #fbeee3; --accent: #dcad8a; --wine: #361e0c; --wine-deep: #261509;
+  --bg-1: #fefcfa; --bg-2: #fdf7f2; --bg-3: #fcf1e9; --bg-4: #a15924; --bg-5: #8e4e20; --bg-6: #7f461c; --bg-7: #603516;
+  --text: #33261d; --text-muted: #705a4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf3eb; --line: #fdf6f1;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

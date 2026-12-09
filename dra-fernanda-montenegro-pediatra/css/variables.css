@@ -1,0 +1,9 @@
+/* Paleta da Dra. Fernanda: azul e pêssego das artes */
+:root {
+  --brand: #3d7fb8; --brand-strong: #336b9b; --brand-deep: #285479; --gold: #fdeee6; --accent: #94b9d8; --wine: #112434; --wine-deep: #0c1925;
+  --bg-1: #fffcfa; --bg-2: #fef7f4; --bg-3: #fdf1eb; --bg-4: #336b9b; --bg-5: #2d5e88; --bg-6: #285479; --bg-7: #1e405c;
+  --text: #1f2932; --text-muted: #4f606e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fef3ee; --line: #fef6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

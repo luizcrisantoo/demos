@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/clinica-dr-manoel-guarana-otorrino/sitemap.xml

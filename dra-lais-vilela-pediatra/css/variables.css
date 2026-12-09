@@ -1,0 +1,9 @@
+/* Paleta da Dra. Laís: lilás da identidade */
+:root {
+  --brand: #6b4fa0; --brand-strong: #5a4286; --brand-deep: #47346a; --gold: #efeaf7; --accent: #ae9ecb; --wine: #1e162d; --wine-deep: #151020;
+  --bg-1: #fcfbfe; --bg-2: #f8f6fb; --bg-3: #f2eef9; --bg-4: #5a4286; --bg-5: #4f3a76; --bg-6: #47346a; --bg-7: #362850;
+  --text: #26222e; --text-muted: #5a5468; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f0f9; --line: #f7f4fb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

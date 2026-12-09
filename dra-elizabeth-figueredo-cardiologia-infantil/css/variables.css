@@ -1,0 +1,9 @@
+/* Paleta da Dra. Elizabeth: vermelho-coração (identidade própria, sem logo pública) */
+:root {
+  --brand: #a33b4f; --brand-strong: #893242; --brand-deep: #6c2734; --gold: #f8e8eb; --accent: #cc939e; --wine: #2e1116; --wine-deep: #210c10;
+  --bg-1: #fefbfb; --bg-2: #fcf5f6; --bg-3: #f9edef; --bg-4: #893242; --bg-5: #792c3a; --bg-6: #6c2734; --bg-7: #521e28;
+  --text: #2f1f22; --text-muted: #684e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faeff1; --line: #fcf4f5;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

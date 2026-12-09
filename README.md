@@ -41,3 +41,22 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-mariana-perez-odontopediatra | Dra. Mariana Perez · ficha 182 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-perez-odontopediatra/) | |
 | raphaella-andrade-nutri | Raphaella Andrade · ficha 183 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/raphaella-andrade-nutri/) | |
 | dr-joao-eudes-neurologia | Dr. João Eudes Magalhães · ficha 188 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-joao-eudes-neurologia/) | |
+| camila-gomes-nutri-infantil | Camila Gomes · ficha 179 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/camila-gomes-nutri-infantil/) | |
+| dra-elizabeth-figueredo-cardiologia-infantil | Dra. Elizabeth Figueredo · ficha 180 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-elizabeth-figueredo-cardiologia-infantil/) | |
+| priscila-bourguignon-neuropsicologa | Priscila Bourguignon · ficha 190 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/priscila-bourguignon-neuropsicologa/) | |
+| clinica-dr-manoel-guarana-otorrino | Clínica Dr. Manoel Guaraná · ficha 191 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-dr-manoel-guarana-otorrino/) | |
+| dra-cleone-albuquerque-ginecologista | Dra. Cleone Albuquerque · ficha 192 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-cleone-albuquerque-ginecologista/) | |
+| dr-leonardo-menezes-pneumologista | Dr. Leonardo Menezes · ficha 194 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-leonardo-menezes-pneumologista/) | |
+| paulo-carvalheira-fonoaudiologo | Paulo Carvalheira · ficha 195 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/paulo-carvalheira-fonoaudiologo/) | |
+| dra-fernanda-montenegro-pediatra | Dra. Fernanda Montenegro · ficha 196 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-fernanda-montenegro-pediatra/) | |
+| dra-lais-vilela-pediatra | Dra. Laís Vilela · ficha 197 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-lais-vilela-pediatra/) | |
+| michelle-soares-nutri | Michelle Soares · ficha 198 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/michelle-soares-nutri/) | |
+| meline-mattos-nutri | Meline Mattos · ficha 199 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/meline-mattos-nutri/) | |
+| dra-natalia-evangelista-ortodontia | Dra. Natália Evangelista · ficha 200 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-natalia-evangelista-ortodontia/) | |
+| dra-evelyn-nobrega-ginecologista | Dra. Evelyn Nóbrega · ficha 201 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-evelyn-nobrega-ginecologista/) | |
+| tatiana-figueiredo-psicologa | Tatiana Figueirêdo · ficha 203 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/tatiana-figueiredo-psicologa/) | |
+| natalia-buarque-nutri | Natália Buarque · ficha 204 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/natalia-buarque-nutri/) | |
+| dra-mariana-vieira-endocrinologista | Dra. Mariana Vieira · ficha 205 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-vieira-endocrinologista/) | |
+| dr-adolfo-ribeiro-pediatra | Dr. Adolfo Ribeiro · ficha 206 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-adolfo-ribeiro-pediatra/) | |
+| dra-debora-soares-protese-dentaria | Dra. Débora Soares · ficha 208 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-debora-soares-protese-dentaria/) | |
+| geizza-beltrao-psicologa | Geizza Beltrão · ficha 207 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/geizza-beltrao-psicologa/) | |

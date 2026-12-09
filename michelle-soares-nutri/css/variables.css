@@ -1,0 +1,9 @@
+/* Paleta da Michelle: dourado e creme das artes */
+:root {
+  --brand: #b4874a; --brand-strong: #97713e; --brand-deep: #775931; --gold: #f8efe2; --accent: #d6bd9b; --wine: #322615; --wine-deep: #241b0f;
+  --bg-1: #fefcfa; --bg-2: #fcf8f2; --bg-3: #f9f2e8; --bg-4: #97713e; --bg-5: #856437; --bg-6: #775931; --bg-7: #5a4425;
+  --text: #312a21; --text-muted: #6d6252; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf4eb; --line: #fcf7f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

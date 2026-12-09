@@ -1,0 +1,9 @@
+/* Paleta do Dr. Adolfo: azul da identidade */
+:root {
+  --brand: #1f7cb3; --brand-strong: #1a6896; --brand-deep: #145276; --gold: #e5f2fa; --accent: #84b7d5; --wine: #092332; --wine-deep: #061924;
+  --bg-1: #fafdfe; --bg-2: #f3f9fd; --bg-3: #eaf5fb; --bg-4: #1a6896; --bg-5: #175c84; --bg-6: #145276; --bg-7: #103e5a;
+  --text: #1b2931; --text-muted: #485f6c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #edf6fc; --line: #f2f8fc;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
