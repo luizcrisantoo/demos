@@ -1,0 +1,9 @@
+/* Paleta da Catarina: azul da sala de terapia */
+:root {
+  --brand: #2e5f8a; --brand-strong: #275074; --brand-deep: #1e3f5b; --gold: #e8f0f7; --accent: #8ca7bf; --wine: #0d1b27; --wine-deep: #09131c;
+  --bg-1: #fbfcfe; --bg-2: #f5f8fb; --bg-3: #edf3f9; --bg-4: #275074; --bg-5: #224666; --bg-6: #1e3f5b; --bg-7: #173045;
+  --text: #1d242b; --text-muted: #4b5862; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eff4f9; --line: #f4f8fb;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

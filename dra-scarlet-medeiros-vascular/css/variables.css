@@ -1,0 +1,9 @@
+/* Paleta da Dra. Scarlet: café e dourado da logo */
+:root {
+  --brand: #4a3a2c; --brand-strong: #3e3125; --brand-deep: #31261d; --gold: #f1e8dc; --accent: #9b938b; --wine: #15100c; --wine-deep: #0f0c09;
+  --bg-1: #fcfbf9; --bg-2: #f9f5ef; --bg-3: #f4ede3; --bg-4: #3e3125; --bg-5: #372b21; --bg-6: #31261d; --bg-7: #251d16;
+  --text: #211f1d; --text-muted: #524e4b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5efe6; --line: #f8f4ee;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

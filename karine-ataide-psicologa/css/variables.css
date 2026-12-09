@@ -1,0 +1,9 @@
+/* Paleta da Karine: verde das artes */
+:root {
+  --brand: #3f6b3a; --brand-strong: #355a31; --brand-deep: #2a4726; --gold: #edf2e8; --accent: #95ae93; --wine: #121e10; --wine-deep: #0d150c;
+  --bg-1: #fcfdfb; --bg-2: #f7f9f5; --bg-3: #f1f5ed; --bg-4: #355a31; --bg-5: #2f4f2b; --bg-6: #2a4726; --bg-7: #20361d;
+  --text: #20261f; --text-muted: #505a4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f6ef; --line: #f6f8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

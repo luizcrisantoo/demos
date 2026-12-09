@@ -26,3 +26,14 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | aquiles-braga-nutri | Aquiles Braga (nutrição, Aflitos) · ficha 161 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/aquiles-braga-nutri/) | |
 | micheline-pereira-nutri | Micheline Pereira (nutrição, Graças) · ficha 162 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/micheline-pereira-nutri/) | |
 | flavia-ribeiro-nutri | Flávia Ribeiro (nutrição, Boa Vista) · ficha 164 | 08/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/flavia-ribeiro-nutri/) | |
+| dra-scarlet-medeiros-vascular | Dra. Scarlet Medeiros (angiologia e cirurgia vascular, Ilha do Leite) · ficha 184 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-scarlet-medeiros-vascular/) | |
+| dra-candida-guerra-odontopediatra | Dra. Cândida Rebêlo Guerra (odontopediatria, Aflitos) · ficha 185 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-candida-guerra-odontopediatra/) | |
+| luiz-raposo-nutri | Luiz Raposo (nutrição, Ilha do Leite) · ficha 186 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luiz-raposo-nutri/) | |
+| giovanna-rodrigues-nutri | Giovanna Rodrigues (nutrição esportiva e estética, Casa Forte) · ficha 171 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/giovanna-rodrigues-nutri/) | |
+| dra-nathalia-lacet-dentista | Dra. Nathalia Lacet (odontologia, Tamarineira) · ficha 172 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-nathalia-lacet-dentista/) | |
+| catarina-aquino-to-infantil | Catarina Aquino (terapia ocupacional infantil, Boa Viagem) · ficha 173 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/catarina-aquino-to-infantil/) | |
+| dra-debora-vasconcelos-ortodontia | Dra. Débora Vasconcelos (ortodontia e HOF, Casa Forte) · ficha 174 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-debora-vasconcelos-ortodontia/) | |
+| karine-ataide-psicologa | Karine Ataíde (psicologia, Graças) · ficha 175 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/karine-ataide-psicologa/) | |
+| dra-monica-gondim-dentista | Dra. Mônica Gondim (endodontia, Tamarineira) · ficha 176 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-monica-gondim-dentista/) | |
+| kathleen-mesquita-nutri | Kathleen Mesquita (nutrição, Boa Viagem) · ficha 178 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/kathleen-mesquita-nutri/) | |
+| cecore-odontologia | CECORE (odontologia, Casa Amarela) · ficha 187 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cecore-odontologia/) | |

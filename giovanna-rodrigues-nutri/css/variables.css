@@ -1,0 +1,9 @@
+/* Paleta da Giovanna: vinho das artes */
+:root {
+  --brand: #7a2335; --brand-strong: #661d2d; --brand-deep: #511723; --gold: #f6e7e4; --accent: #b68690; --wine: #220a0f; --wine-deep: #18070b;
+  --bg-1: #fdfbfa; --bg-2: #fbf4f3; --bg-3: #f8ece9; --bg-4: #661d2d; --bg-5: #5a1a27; --bg-6: #511723; --bg-7: #3d121a;
+  --text: #281b1e; --text-muted: #5e484d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9eeec; --line: #faf3f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

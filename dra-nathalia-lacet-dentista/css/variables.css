@@ -1,0 +1,9 @@
+/* Paleta da Dra. Nathalia: madeira e rosé do consultório */
+:root {
+  --brand: #6b4a3a; --brand-strong: #5a3e31; --brand-deep: #473126; --gold: #f4ebe4; --accent: #ae9b93; --wine: #1e1510; --wine-deep: #150f0c;
+  --bg-1: #fdfbfa; --bg-2: #faf6f3; --bg-3: #f6efe9; --bg-4: #5a3e31; --bg-5: #4f372b; --bg-6: #473126; --bg-7: #36251d;
+  --text: #26211f; --text-muted: #5a524e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f1ec; --line: #faf5f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

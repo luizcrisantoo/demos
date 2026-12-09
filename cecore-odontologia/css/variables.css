@@ -1,0 +1,9 @@
+/* Paleta da CECORE: verde-petróleo da logo */
+:root {
+  --brand: #14606e; --brand-strong: #11515c; --brand-deep: #0d3f49; --gold: #e6f2f3; --accent: #7ea8af; --wine: #061b1f; --wine-deep: #041316;
+  --bg-1: #fafdfd; --bg-2: #f4f9fa; --bg-3: #ebf5f5; --bg-4: #11515c; --bg-5: #0f4751; --bg-6: #0d3f49; --bg-7: #0a3037;
+  --text: #192427; --text-muted: #45585b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eef6f7; --line: #f2f8f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

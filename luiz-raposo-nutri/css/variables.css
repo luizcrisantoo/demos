@@ -1,0 +1,9 @@
+/* Paleta do Luiz: grafite e areia das fotos */
+:root {
+  --brand: #3b3a36; --brand-strong: #32312d; --brand-deep: #272624; --gold: #eeeae3; --accent: #939390; --wine: #11100f; --wine-deep: #0c0c0b;
+  --bg-1: #fcfbfa; --bg-2: #f7f6f2; --bg-3: #f1eee9; --bg-4: #32312d; --bg-5: #2c2b28; --bg-6: #272624; --bg-7: #1e1d1b;
+  --text: #1f1f1e; --text-muted: #4e4e4d; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f0eb; --line: #f6f4f1;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

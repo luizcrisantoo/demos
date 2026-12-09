@@ -1,0 +1,9 @@
+/* Paleta da Kathleen: rosa e malva das artes */
+:root {
+  --brand: #8a3d5c; --brand-strong: #74334d; --brand-deep: #5b283d; --gold: #f8e9ef; --accent: #bf94a5; --wine: #27111a; --wine-deep: #1c0c12;
+  --bg-1: #fefbfc; --bg-2: #fcf5f8; --bg-3: #f9edf2; --bg-4: #74334d; --bg-5: #662d44; --bg-6: #5b283d; --bg-7: #451e2e;
+  --text: #2b1f24; --text-muted: #624f57; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf0f4; --line: #fcf4f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

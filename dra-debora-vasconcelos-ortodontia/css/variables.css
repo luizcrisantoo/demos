@@ -1,0 +1,9 @@
+/* Paleta da Dra. Débora: tons nude e café das artes */
+:root {
+  --brand: #6b4f3f; --brand-strong: #5a4235; --brand-deep: #47342a; --gold: #f3ebe3; --accent: #ae9e95; --wine: #1e1612; --wine-deep: #15100d;
+  --bg-1: #fdfbfa; --bg-2: #faf6f2; --bg-3: #f5efe9; --bg-4: #5a4235; --bg-5: #4f3a2f; --bg-6: #47342a; --bg-7: #362820;
+  --text: #262220; --text-muted: #5a5450; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f1eb; --line: #f9f5f1;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
