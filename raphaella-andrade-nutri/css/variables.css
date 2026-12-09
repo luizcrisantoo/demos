@@ -1,0 +1,9 @@
+/* Paleta da Raphaella: vinho das artes */
+:root {
+  --brand: #7f2630; --brand-strong: #6b2028; --brand-deep: #541920; --gold: #f6ebe8; --accent: #b9888d; --wine: #240b0d; --wine-deep: #19080a;
+  --bg-1: #fdfbfb; --bg-2: #fbf6f5; --bg-3: #f8efed; --bg-4: #6b2028; --bg-5: #5e1c24; --bg-6: #541920; --bg-7: #401318;
+  --text: #291c1d; --text-muted: #60494c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f1ef; --line: #faf5f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

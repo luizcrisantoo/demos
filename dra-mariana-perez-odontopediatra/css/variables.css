@@ -1,0 +1,9 @@
+/* Paleta da Dra. Mariana: rosé da identidade */
+:root {
+  --brand: #8e4559; --brand-strong: #773a4b; --brand-deep: #5e2e3b; --gold: #f8ecef; --accent: #c199a4; --wine: #281319; --wine-deep: #1c0e12;
+  --bg-1: #fefcfc; --bg-2: #fcf6f8; --bg-3: #f9f0f2; --bg-4: #773a4b; --bg-5: #693342; --bg-6: #5e2e3b; --bg-7: #47222c;
+  --text: #2b2023; --text-muted: #635156; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf2f4; --line: #fcf6f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

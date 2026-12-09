@@ -37,3 +37,7 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-monica-gondim-dentista | Dra. Mônica Gondim (endodontia, Tamarineira) · ficha 176 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-monica-gondim-dentista/) | |
 | kathleen-mesquita-nutri | Kathleen Mesquita (nutrição, Boa Viagem) · ficha 178 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/kathleen-mesquita-nutri/) | |
 | cecore-odontologia | CECORE (odontologia, Casa Amarela) · ficha 187 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cecore-odontologia/) | |
+| lucinda-uriarte-psicologa | Lucinda Uriarte · ficha 181 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lucinda-uriarte-psicologa/) | |
+| dra-mariana-perez-odontopediatra | Dra. Mariana Perez · ficha 182 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-perez-odontopediatra/) | |
+| raphaella-andrade-nutri | Raphaella Andrade · ficha 183 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/raphaella-andrade-nutri/) | |
+| dr-joao-eudes-neurologia | Dr. João Eudes Magalhães · ficha 188 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-joao-eudes-neurologia/) | |

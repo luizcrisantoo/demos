@@ -1,0 +1,9 @@
+/* Paleta da Lucinda: dourado e areia das artes */
+:root {
+  --brand: #7a4f2a; --brand-strong: #664223; --brand-deep: #51341c; --gold: #f6ece0; --accent: #b69e8a; --wine: #22160c; --wine-deep: #181008;
+  --bg-1: #fdfcf9; --bg-2: #fbf6f1; --bg-3: #f8f0e6; --bg-4: #664223; --bg-5: #5a3a1f; --bg-6: #51341c; --bg-7: #3d2815;
+  --text: #28221c; --text-muted: #5e544a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f2e9; --line: #faf6f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
