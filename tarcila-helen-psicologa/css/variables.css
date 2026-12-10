@@ -1,0 +1,9 @@
+/* Paleta da Tárcila: pêssego e marrom da logo. Sem foto própria utilizável: arte com a logo */
+:root {
+  --brand: #8a5a3c; --brand-strong: #744c32; --brand-deep: #5b3b28; --gold: #f8ebe0; --accent: #bfa494; --wine: #271911; --wine-deep: #1c120c;
+  --bg-1: #fefbf9; --bg-2: #fcf6f1; --bg-3: #f9efe6; --bg-4: #744c32; --bg-5: #66432c; --bg-6: #5b3b28; --bg-7: #452d1e;
+  --text: #2b241f; --text-muted: #62564f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf1e9; --line: #fcf5f0;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

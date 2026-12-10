@@ -1,0 +1,9 @@
+/* Paleta da Dra. Suyane: terracota e caramelo das fotos (sem logo pública). CEP omitido (não confirmado) */
+:root {
+  --brand: #8a4a2e; --brand-strong: #743e27; --brand-deep: #5b311e; --gold: #f7ede6; --accent: #bf9b8c; --wine: #27150d; --wine-deep: #1c0f09;
+  --bg-1: #fefcfa; --bg-2: #fbf7f4; --bg-3: #f9f1eb; --bg-4: #743e27; --bg-5: #663722; --bg-6: #5b311e; --bg-7: #452517;
+  --text: #2b211d; --text-muted: #62524b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f2ee; --line: #fbf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

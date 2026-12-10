@@ -1,0 +1,9 @@
+/* Paleta da Daniele: rosé e marrom das artes (sem logo pública) */
+:root {
+  --brand: #8a4f5a; --brand-strong: #74424c; --brand-deep: #5b343b; --gold: #f7eced; --accent: #bf9ea4; --wine: #271619; --wine-deep: #1c1012;
+  --bg-1: #fefcfc; --bg-2: #fbf6f7; --bg-3: #f9f0f1; --bg-4: #74424c; --bg-5: #663a43; --bg-6: #5b343b; --bg-7: #45282d;
+  --text: #2b2224; --text-muted: #625456; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f2f2; --line: #fbf6f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

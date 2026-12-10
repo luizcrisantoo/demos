@@ -1,0 +1,9 @@
+/* Paleta da Dra. Taísa: nude e marrom das artes. Horário omitido (parece ser o da clínica) */
+:root {
+  --brand: #7a5a44; --brand-strong: #664c39; --brand-deep: #513b2d; --gold: #f5eee8; --accent: #b6a498; --wine: #221913; --wine-deep: #18120e;
+  --bg-1: #fdfcfb; --bg-2: #faf7f5; --bg-3: #f7f1ed; --bg-4: #664c39; --bg-5: #5a4332; --bg-6: #513b2d; --bg-7: #3d2d22;
+  --text: #282420; --text-muted: #5e5651; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f3ef; --line: #faf6f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

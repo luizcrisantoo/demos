@@ -1,0 +1,9 @@
+/* Paleta da Dra. Laura: marrom-escuro e bege das artes. Horário omitido (parece ser o do prédio) */
+:root {
+  --brand: #3b3330; --brand-strong: #322b28; --brand-deep: #272220; --gold: #f3eeea; --accent: #938f8d; --wine: #110e0d; --wine-deep: #0c0a0a;
+  --bg-1: #fdfcfb; --bg-2: #faf7f6; --bg-3: #f5f1ee; --bg-4: #322b28; --bg-5: #2c2624; --bg-6: #272220; --bg-7: #1e1a18;
+  --text: #1f1e1d; --text-muted: #4e4c4c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3f0; --line: #f9f6f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

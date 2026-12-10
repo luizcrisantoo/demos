@@ -1,0 +1,9 @@
+/* Paleta da RGR: azul-marinho da logo */
+:root {
+  --brand: #14275c; --brand-strong: #11214d; --brand-deep: #0d1a3d; --gold: #eaeef6; --accent: #7e88a5; --wine: #060b1a; --wine-deep: #040812;
+  --bg-1: #fbfcfd; --bg-2: #f6f7fb; --bg-3: #eef1f8; --bg-4: #11214d; --bg-5: #0f1d44; --bg-6: #0d1a3d; --bg-7: #0a142e;
+  --text: #191c24; --text-muted: #454a57; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0f3f9; --line: #f4f6fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

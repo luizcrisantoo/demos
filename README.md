@@ -94,3 +94,16 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | larissa-almeida-nutricionista | Larissa Almeida · ficha 217 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/larissa-almeida-nutricionista/) | |
 | luciana-cidrim-fonoaudiologa | Luciana Cidrim · ficha 219 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-cidrim-fonoaudiologa/) | |
 | helisa-marques-nutricionista | Helisa Marques · ficha 220 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/helisa-marques-nutricionista/) | |
+| dr-ronney-andrade-dentista | Dr. Ronney Andrade · ficha 221 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-ronney-andrade-dentista/) | |
+| andre-nascimento-nutricionista | André Nascimento · ficha 222 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-nascimento-nutricionista/) | |
+| suyane-melo-biomedica-esteta | Suyane Melo · ficha 223 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/suyane-melo-biomedica-esteta/) | |
+| mirla-loureiro-psicologa-infantil | Mirla Loureiro · ficha 224 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mirla-loureiro-psicologa-infantil/) | |
+| dr-matheus-fernandes-odontologia-estetica | Dr. Matheus Fernandes · ficha 225 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-matheus-fernandes-odontologia-estetica/) | |
+| dra-taisa-braga-dermatologista | Dra. Taísa Braga · ficha 226 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-taisa-braga-dermatologista/) | |
+| dra-stella-bello-pediatra | Dra. Stella Bello · ficha 227 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-stella-bello-pediatra/) | |
+| dr-george-dangelo-ortodontia | Dr. George D'Angelo · ficha 229 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-george-dangelo-ortodontia/) | |
+| solange-calado-neuropsicologa | Solange Calado · ficha 230 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/solange-calado-neuropsicologa/) | |
+| dra-laura-antunes-cirurgia-plastica | Dra. Laura Antunes · ficha 231 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-laura-antunes-cirurgia-plastica/) | |
+| daniele-farias-psicologa | Daniele Farias · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/daniele-farias-psicologa/) | |
+| cami-oliveira-psicologa-arteterapeuta | Cami Oliveira · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cami-oliveira-psicologa-arteterapeuta/) | |
+| tarcila-helen-psicologa | Tárcila Helen · ficha 228 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/tarcila-helen-psicologa/) | |

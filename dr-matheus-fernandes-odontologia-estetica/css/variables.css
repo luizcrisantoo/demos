@@ -1,0 +1,9 @@
+/* Paleta do Dr. Matheus: grafite e branco das fotos (sem logo pública) */
+:root {
+  --brand: #3a3f4a; --brand-strong: #31353e; --brand-deep: #262a31; --gold: #eef0f3; --accent: #93959b; --wine: #101215; --wine-deep: #0c0d0f;
+  --bg-1: #fcfcfd; --bg-2: #f7f8fa; --bg-3: #f1f3f5; --bg-4: #31353e; --bg-5: #2b2f37; --bg-6: #262a31; --bg-7: #1d2025;
+  --text: #1f2021; --text-muted: #4e5052; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f7; --line: #f6f8f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

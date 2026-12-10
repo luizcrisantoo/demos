@@ -1,0 +1,9 @@
+/* Paleta do Dr. Ronney: verde-escuro da logo */
+:root {
+  --brand: #33452b; --brand-strong: #2b3a24; --brand-deep: #222e1c; --gold: #eef1ea; --accent: #8f998a; --wine: #0e130c; --wine-deep: #0a0e09;
+  --bg-1: #fcfcfb; --bg-2: #f7f9f6; --bg-3: #f1f4ee; --bg-4: #2b3a24; --bg-5: #263320; --bg-6: #222e1c; --bg-7: #1a2216;
+  --text: #1e201d; --text-muted: #4c514a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5f0; --line: #f6f8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

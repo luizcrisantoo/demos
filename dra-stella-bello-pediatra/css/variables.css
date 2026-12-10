@@ -1,0 +1,9 @@
+/* Paleta da Dra. Stella: rosa da marca Mãediatra (sem logo recortável). Atende em sala na Clínica Siso: não citada */
+:root {
+  --brand: #c2457a; --brand-strong: #a33a66; --brand-deep: #802e51; --gold: #fbeef3; --accent: #dd99b6; --wine: #361322; --wine-deep: #270e18;
+  --bg-1: #fefcfd; --bg-2: #fdf7fa; --bg-3: #fcf1f5; --bg-4: #a33a66; --bg-5: #90335a; --bg-6: #802e51; --bg-7: #61223d;
+  --text: #332028; --text-muted: #70515e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf3f7; --line: #fdf6f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

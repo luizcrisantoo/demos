@@ -1,0 +1,9 @@
+/* Paleta da Cami: vinho e terracota das artes (sem logo pública) */
+:root {
+  --brand: #8a3a2a; --brand-strong: #743123; --brand-deep: #5b261c; --gold: #f7ece4; --accent: #bf938a; --wine: #27100c; --wine-deep: #1c0c08;
+  --bg-1: #fefcfa; --bg-2: #fbf6f3; --bg-3: #f9f0e9; --bg-4: #743123; --bg-5: #662b1f; --bg-6: #5b261c; --bg-7: #451d15;
+  --text: #2b1f1c; --text-muted: #624e4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f2ec; --line: #fbf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

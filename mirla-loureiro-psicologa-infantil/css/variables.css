@@ -1,0 +1,9 @@
+/* Paleta da Mirla: lilás das artes */
+:root {
+  --brand: #6b4fc8; --brand-strong: #5a42a8; --brand-deep: #473484; --gold: #f1edfb; --accent: #ae9ee1; --wine: #1e1638; --wine-deep: #151028;
+  --bg-1: #fcfcfe; --bg-2: #f9f7fd; --bg-3: #f4f1fc; --bg-4: #5a42a8; --bg-5: #4f3a94; --bg-6: #473484; --bg-7: #362864;
+  --text: #262234; --text-muted: #5a5472; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f2fc; --line: #f8f6fd;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

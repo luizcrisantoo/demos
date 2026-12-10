@@ -1,0 +1,9 @@
+/* Paleta do André: azul-marinho das artes (sem logo pública) */
+:root {
+  --brand: #1f3f8f; --brand-strong: #1a3578; --brand-deep: #142a5e; --gold: #e9eef8; --accent: #8495c1; --wine: #091228; --wine-deep: #060d1d;
+  --bg-1: #fbfcfe; --bg-2: #f5f7fc; --bg-3: #edf1f9; --bg-4: #1a3578; --bg-5: #172f6a; --bg-6: #142a5e; --bg-7: #102048;
+  --text: #1b202c; --text-muted: #485064; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f0f3fa; --line: #f4f6fc;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
