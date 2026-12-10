@@ -1,0 +1,9 @@
+/* Paleta da Mirella: terracota do logo dela */
+:root {
+  --brand: #b4583f; --brand-strong: #884230; --brand-deep: #6e3527; --gold: #f8eeec; --accent: #ddb4a9; --wine: #29150f; --wine-deep: #1a0d0a;
+  --bg-1: #fefcfc; --bg-2: #fcf7f6; --bg-3: #f9f1ef; --bg-4: #884230; --bg-5: #7b3c2c; --bg-6: #6e3527; --bg-7: #54281e;
+  --text: #2b2422; --text-muted: #5f524e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf5f3; --line: #fbf7f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

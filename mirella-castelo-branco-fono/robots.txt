@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/mirella-castelo-branco-fono/sitemap.xml

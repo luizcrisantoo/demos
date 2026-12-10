@@ -1,0 +1,9 @@
+/* Paleta da Cyntia: vinho e dourado do logo CG */
+:root {
+  --brand: #6a1a38; --brand-strong: #6a1a38; --brand-deep: #4d1329; --gold: #f0e8eb; --accent: #bc98a5; --wine: #290f19; --wine-deep: #1a0a10;
+  --bg-1: #fdfcfc; --bg-2: #f8f5f6; --bg-3: #f2ecee; --bg-4: #6a1a38; --bg-5: #5c1630; --bg-6: #4d1329; --bg-7: #300c1a;
+  --text: #2b2225; --text-muted: #5f4e55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f1f3; --line: #f8f4f5;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

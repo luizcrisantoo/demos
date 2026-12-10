@@ -1,0 +1,9 @@
+/* Paleta da Larissa: rosa escuro, sem cor de marca definida no perfil */
+:root {
+  --brand: #8c4a5e; --brand-strong: #783f51; --brand-deep: #613341; --gold: #f4edef; --accent: #cbaeb7; --wine: #251319; --wine-deep: #180c10;
+  --bg-1: #fdfcfd; --bg-2: #faf7f8; --bg-3: #f5f0f1; --bg-4: #783f51; --bg-5: #6c3949; --bg-6: #613341; --bg-7: #4a2731;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f4f5; --line: #f9f6f7;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Meg: rosé terroso dos destaques do Método Seja Leve */
+:root {
+  --brand: #9a6a5c; --brand-strong: #734f45; --brand-deep: #5d4038; --gold: #f5f0ef; --accent: #d2bcb6; --wine: #231815; --wine-deep: #160f0d;
+  --bg-1: #fdfdfd; --bg-2: #faf8f8; --bg-3: #f6f2f1; --bg-4: #734f45; --bg-5: #68483e; --bg-6: #5d4038; --bg-7: #47312b;
+  --text: #2b2422; --text-muted: #5f524e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f6f5; --line: #faf8f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

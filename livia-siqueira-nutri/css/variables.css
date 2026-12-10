@@ -1,0 +1,9 @@
+/* Paleta da Lívia: roxo e dourado da marca e do Método AURA */
+:root {
+  --brand: #5b2a6e; --brand-strong: #5b2a6e; --brand-deep: #462054; --gold: #efeaf0; --accent: #b59fbe; --wine: #221029; --wine-deep: #160a1a;
+  --bg-1: #fdfcfd; --bg-2: #f8f5f8; --bg-3: #f1edf3; --bg-4: #5b2a6e; --bg-5: #502561; --bg-6: #462054; --bg-7: #30163a;
+  --text: #28222b; --text-muted: #5b4e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f2f6; --line: #f7f4f8;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

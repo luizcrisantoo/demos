@@ -1,0 +1,9 @@
+/* Paleta da Helisa: rosa do consultório dela */
+:root {
+  --brand: #b5546f; --brand-strong: #80374c; --brand-deep: #672c3d; --gold: #f8eef1; --accent: #deb2be; --wine: #271117; --wine-deep: #190b0f;
+  --bg-1: #fefcfd; --bg-2: #fcf7f9; --bg-3: #f9f0f3; --bg-4: #80374c; --bg-5: #743244; --bg-6: #672c3d; --bg-7: #4e212e;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fbf5f6; --line: #fbf6f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

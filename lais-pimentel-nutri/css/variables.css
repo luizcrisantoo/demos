@@ -1,0 +1,9 @@
+/* Paleta da Lais: marrom-vinho do logo OrtogNutri */
+:root {
+  --brand: #7a3b33; --brand-strong: #7a3b33; --brand-deep: #612f28; --gold: #f2ebeb; --accent: #c3a7a3; --wine: #281311; --wine-deep: #1a0c0b;
+  --bg-1: #fdfcfc; --bg-2: #f9f6f6; --bg-3: #f4eeee; --bg-4: #7a3b33; --bg-5: #6e352e; --bg-6: #612f28; --bg-7: #48231e;
+  --text: #2b2322; --text-muted: #5f504e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3f3; --line: #f8f5f5;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

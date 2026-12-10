@@ -60,3 +60,15 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dr-adolfo-ribeiro-pediatra | Dr. Adolfo Ribeiro · ficha 206 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-adolfo-ribeiro-pediatra/) | |
 | dra-debora-soares-protese-dentaria | Dra. Débora Soares · ficha 208 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-debora-soares-protese-dentaria/) | |
 | geizza-beltrao-psicologa | Geizza Beltrão · ficha 207 | 09/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/geizza-beltrao-psicologa/) | |
+| jeane-morais-nutri | Jeane Morais · ficha 209 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jeane-morais-nutri/) | |
+| milene-magalhaes-psicologa | Milene Magalhães · ficha 210 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/milene-magalhaes-psicologa/) | |
+| livia-siqueira-nutri | Lívia Siqueira Moura · ficha 211 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/livia-siqueira-nutri/) | |
+| manzi-studio-odontologico | Manzi Studio Odontológico · ficha 212 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/manzi-studio-odontologico/) | |
+| lais-pimentel-nutri | Lais Pimentel · ficha 213 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lais-pimentel-nutri/) | |
+| mirella-castelo-branco-fono | Mirella Castelo Branco · ficha 214 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mirella-castelo-branco-fono/) | |
+| meg-martins-nutri | Meg Martins · ficha 215 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/meg-martins-nutri/) | |
+| fernanda-quintino-nutri | Fernanda Quintino · ficha 216 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-quintino-nutri/) | |
+| larissa-almeida-nutri | Larissa Almeida · ficha 217 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/larissa-almeida-nutri/) | |
+| cyntia-guimaraes-psicopedagoga | Cyntia Guimarães · ficha 218 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cyntia-guimaraes-psicopedagoga/) | |
+| luciana-cidrim-fono | Luciana Cidrim · ficha 219 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-cidrim-fono/) | |
+| helisa-marques-nutri | Helisa Marques · ficha 220 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/helisa-marques-nutri/) | |

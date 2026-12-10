@@ -1,0 +1,9 @@
+/* Paleta da Fernanda: laranja das artes dela */
+:root {
+  --brand: #c8562b; --brand-strong: #974120; --brand-deep: #7a341a; --gold: #faeeea; --accent: #e6b3a0; --wine: #29160f; --wine-deep: #1a0e0a;
+  --bg-1: #fefcfc; --bg-2: #fdf7f5; --bg-3: #faf1ed; --bg-4: #974120; --bg-5: #883a1d; --bg-6: #7a341a; --bg-7: #5d2714;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf5f2; --line: #fcf7f4;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

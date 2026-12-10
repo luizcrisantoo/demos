@@ -1,0 +1,9 @@
+/* Paleta da Luciana: azul das artes dela e do SimpleRead */
+:root {
+  --brand: #3d4f8f; --brand-strong: #374781; --brand-deep: #2c3968; --gold: #ecedf4; --accent: #a8b0cd; --wine: #111627; --wine-deep: #0b0e19;
+  --bg-1: #fcfcfd; --bg-2: #f6f7fa; --bg-3: #eff0f5; --bg-4: #374781; --bg-5: #324074; --bg-6: #2c3968; --bg-7: #212b4f;
+  --text: #22242b; --text-muted: #4e525f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f8; --line: #f5f6f9;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
