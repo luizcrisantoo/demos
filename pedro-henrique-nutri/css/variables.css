@@ -1,0 +1,9 @@
+/* Paleta do Pedro: azul e grafite do logo ph */
+:root {
+  --brand: #3a8fb5; --brand-strong: #2d6e8b; --brand-deep: #245970; --gold: #ebf4f8; --accent: #a6cdde; --wine: #0f2129; --wine-deep: #0a151a;
+  --bg-1: #fcfdfe; --bg-2: #f6fafc; --bg-3: #eef5f9; --bg-4: #2d6e8b; --bg-5: #28647e; --bg-6: #245970; --bg-7: #1b4455;
+  --text: #22282b; --text-muted: #4e5a5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f8fb; --line: #f5f9fb;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

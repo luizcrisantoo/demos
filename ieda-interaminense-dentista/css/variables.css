@@ -1,0 +1,9 @@
+/* Paleta da Dra. Iêda: roxo do jaleco dela */
+:root {
+  --brand: #5b4a9b; --brand-strong: #493b7c; --brand-deep: #3b2f64; --gold: #efedf5; --accent: #b5aed2; --wine: #161226; --wine-deep: #0e0b18;
+  --bg-1: #fdfcfe; --bg-2: #f8f7fa; --bg-3: #f1f0f6; --bg-4: #493b7c; --bg-5: #423570; --bg-6: #3b2f64; --bg-7: #2d244c;
+  --text: #24222b; --text-muted: #524e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f4f9; --line: #f7f6fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

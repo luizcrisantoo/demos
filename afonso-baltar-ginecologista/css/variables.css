@@ -1,0 +1,9 @@
+/* Paleta do Dr. Afonso: madeira e dourado do consultório */
+:root {
+  --brand: #7a5a3a; --brand-strong: #7a5a3a; --brand-deep: #62482e; --gold: #f2eeeb; --accent: #c3b5a6; --wine: #261c12; --wine-deep: #18120b;
+  --bg-1: #fdfdfc; --bg-2: #f9f8f6; --bg-3: #f4f1ee; --bg-4: #7a5a3a; --bg-5: #6e5134; --bg-6: #62482e; --bg-7: #4a3623;
+  --text: #2b2622; --text-muted: #5f574e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f5f3; --line: #f8f7f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

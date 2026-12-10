@@ -72,3 +72,15 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | cyntia-guimaraes-psicopedagoga | Cyntia Guimarães · ficha 218 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cyntia-guimaraes-psicopedagoga/) | |
 | luciana-cidrim-fono | Luciana Cidrim · ficha 219 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-cidrim-fono/) | |
 | helisa-marques-nutri | Helisa Marques · ficha 220 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/helisa-marques-nutri/) | |
+| ronney-andrade-dentista | Dr. Ronney Andrade · ficha 221 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ronney-andrade-dentista/) | |
+| pedro-henrique-nutri | Pedro Henrique · ficha 222 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/pedro-henrique-nutri/) | |
+| ieda-interaminense-dentista | Dra. Iêda Interaminense · ficha 223 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ieda-interaminense-dentista/) | |
+| robson-jesus-neuropsicologo | Robson Pereira de Jesus · ficha 224 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/robson-jesus-neuropsicologo/) | |
+| ana-costa-nutri | Ana Costa · ficha 225 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ana-costa-nutri/) | |
+| pl-odontologia | P & L Odontologia · ficha 227 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/pl-odontologia/) | |
+| ernestina-gueiros-dentista | Dra. Ernestina Gueiros · ficha 228 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ernestina-gueiros-dentista/) | |
+| carla-pires-fono | Carla Pires Viana · ficha 229 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/carla-pires-fono/) | |
+| afonso-baltar-ginecologista | Dr. Afonso Baltar · ficha 230 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/afonso-baltar-ginecologista/) | |
+| marcia-amaral-psicologa | Márcia Amaral · ficha 231 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-amaral-psicologa/) | |
+| adrilene-cavalcanti-nutri | Adrilene Cavalcanti · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/adrilene-cavalcanti-nutri/) | |
+| yasmin-clarice-nutri-infantil | Yasmin Clarice · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/yasmin-clarice-nutri-infantil/) | |

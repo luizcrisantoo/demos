@@ -1,0 +1,9 @@
+/* Paleta do Robson: grafite e tons quentes das fotos do consultório */
+:root {
+  --brand: #3b4a5a; --brand-strong: #3b4a5a; --brand-deep: #2d3844; --gold: #ebedee; --accent: #a7aeb5; --wine: #161c22; --wine-deep: #0e1216;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #eef0f1; --bg-4: #3b4a5a; --bg-5: #34414f; --bg-6: #2d3844; --bg-7: #1f262f;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f5; --line: #f5f6f7;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

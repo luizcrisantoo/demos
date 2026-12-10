@@ -1,0 +1,9 @@
+/* Paleta da P & L: dourado do logo PL */
+:root {
+  --brand: #a08a5c; --brand-strong: #756543; --brand-deep: #5e5136; --gold: #f6f3ef; --accent: #d4cab6; --wine: #241f14; --wine-deep: #17140d;
+  --bg-1: #fefdfd; --bg-2: #fbfaf8; --bg-3: #f7f5f1; --bg-4: #756543; --bg-5: #6a5b3c; --bg-6: #5e5136; --bg-7: #473d29;
+  --text: #2b2822; --text-muted: #5f5a4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f8f5; --line: #faf9f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

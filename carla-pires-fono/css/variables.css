@@ -1,0 +1,9 @@
+/* Paleta da Carla: azul do consultório dela */
+:root {
+  --brand: #2f5aa8; --brand-strong: #284d8f; --brand-deep: #203e73; --gold: #eaeef6; --accent: #a1b5d8; --wine: #0f1829; --wine-deep: #0a0f1a;
+  --bg-1: #fcfdfe; --bg-2: #f6f8fb; --bg-3: #edf1f8; --bg-4: #284d8f; --bg-5: #244681; --bg-6: #203e73; --bg-7: #182f57;
+  --text: #22252b; --text-muted: #4e545f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5fa; --line: #f5f7fb;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

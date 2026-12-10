@@ -1,0 +1,9 @@
+/* Paleta da Adrilene: coral do logo dela */
+:root {
+  --brand: #c0603a; --brand-strong: #8d472b; --brand-deep: #723923; --gold: #f9efeb; --accent: #e3b7a6; --wine: #29170f; --wine-deep: #1a0f0a;
+  --bg-1: #fefdfc; --bg-2: #fcf8f6; --bg-3: #faf1ee; --bg-4: #8d472b; --bg-5: #804027; --bg-6: #723923; --bg-7: #572b1b;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fbf5f3; --line: #fcf7f5;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

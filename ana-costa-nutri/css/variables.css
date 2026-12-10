@@ -1,0 +1,9 @@
+/* Paleta da Ana: madeira e tons quentes do consultório dela */
+:root {
+  --brand: #9a6b4b; --brand-strong: #7b563c; --brand-deep: #634530; --gold: #f5f0ed; --accent: #d2bcae; --wine: #261a12; --wine-deep: #18110b;
+  --bg-1: #fdfdfc; --bg-2: #faf8f7; --bg-3: #f6f2f0; --bg-4: #7b563c; --bg-5: #6f4e36; --bg-6: #634530; --bg-7: #4b3424;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f6f4; --line: #faf8f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

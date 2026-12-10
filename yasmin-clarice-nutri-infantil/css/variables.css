@@ -1,0 +1,9 @@
+/* Paleta da Yasmin: rosa infantil, sem cor de marca definida */
+:root {
+  --brand: #c25a7c; --brand-strong: #86324d; --brand-deep: #6c283e; --gold: #f9eef2; --accent: #e4b5c4; --wine: #290f18; --wine-deep: #1a0a0f;
+  --bg-1: #fefdfd; --bg-2: #fcf8f9; --bg-3: #faf1f4; --bg-4: #86324d; --bg-5: #792d46; --bg-6: #6c283e; --bg-7: #521e2f;
+  --text: #2b2225; --text-muted: #5f4e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fbf5f7; --line: #fcf7f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

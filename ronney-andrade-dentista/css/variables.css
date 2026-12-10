@@ -1,0 +1,9 @@
+/* Paleta do Dr. Ronney: verde-escuro do logo dele */
+:root {
+  --brand: #24452a; --brand-strong: #24452a; --brand-deep: #182e1c; --gold: #e9ecea; --accent: #9cab9f; --wine: #132516; --wine-deep: #0c180e;
+  --bg-1: #fcfcfc; --bg-2: #f5f7f5; --bg-3: #ecefed; --bg-4: #24452a; --bg-5: #1e3923; --bg-6: #182e1c; --bg-7: #0c170e;
+  --text: #222b23; --text-muted: #4e5f51; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f4f2; --line: #f4f6f4;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

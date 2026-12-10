@@ -1,0 +1,9 @@
+/* Paleta da Dra. Ernestina: rosé e bege das artes dela */
+:root {
+  --brand: #a0705e; --brand-strong: #745144; --brand-deep: #5d4137; --gold: #f6f1ef; --accent: #d4bfb7; --wine: #231915; --wine-deep: #16100d;
+  --bg-1: #fefdfd; --bg-2: #fbf9f8; --bg-3: #f7f3f1; --bg-4: #745144; --bg-5: #68493e; --bg-6: #5d4137; --bg-7: #47312a;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f6f5; --line: #faf8f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
