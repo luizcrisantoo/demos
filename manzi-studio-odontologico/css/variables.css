@@ -1,9 +1,9 @@
-/* Paleta do Manzi: verde-oliva do logo e das artes do studio */
+/* Paleta do Manzi: verde-oliva da logo */
 :root {
-  --brand: #6f7658; --brand-strong: #63694e; --brand-deep: #50553f; --gold: #f1f1ee; --accent: #bec1b4; --wine: #1e2018; --wine-deep: #13140f;
-  --bg-1: #fdfdfc; --bg-2: #f9f9f7; --bg-3: #f3f3f1; --bg-4: #63694e; --bg-5: #5a5f46; --bg-6: #50553f; --bg-7: #3d4030;
-  --text: #292b22; --text-muted: #5b5f4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f7f5; --line: #f8f8f7;
-  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --brand: #6b6b4a; --brand-strong: #5a5a3e; --brand-deep: #474731; --gold: #f2f0e8; --accent: #aeae9b; --wine: #1e1e15; --wine-deep: #15150f;
+  --bg-1: #fdfcfb; --bg-2: #f9f8f5; --bg-3: #f5f3ed; --bg-4: #5a5a3e; --bg-5: #4f4f37; --bg-6: #474731; --bg-7: #363625;
+  --text: #262621; --text-muted: #5a5a52; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f4ef; --line: #f8f8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
   --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
 }

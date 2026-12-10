@@ -1,0 +1,9 @@
+/* Paleta da Fernanda: laranja e pêssego das artes */
+:root {
+  --brand: #c0643c; --brand-strong: #a15432; --brand-deep: #7f4228; --gold: #fbeee6; --accent: #dcaa94; --wine: #361c11; --wine-deep: #26140c;
+  --bg-1: #fefcfa; --bg-2: #fdf7f4; --bg-3: #fcf1eb; --bg-4: #a15432; --bg-5: #8e4a2c; --bg-6: #7f4228; --bg-7: #60321e;
+  --text: #33251f; --text-muted: #70594f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf3ee; --line: #fdf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

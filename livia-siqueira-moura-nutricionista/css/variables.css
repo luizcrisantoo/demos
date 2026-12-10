@@ -1,0 +1,9 @@
+/* Paleta da Lívia: roxo e dourado das artes */
+:root {
+  --brand: #5e3f6e; --brand-strong: #4f355c; --brand-deep: #3e2a49; --gold: #f2ecf4; --accent: #a695af; --wine: #1a121f; --wine-deep: #130d16;
+  --bg-1: #fdfcfd; --bg-2: #f9f6fa; --bg-3: #f5f0f6; --bg-4: #4f355c; --bg-5: #462f51; --bg-6: #3e2a49; --bg-7: #2f2037;
+  --text: #242027; --text-muted: #57505b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f2f7; --line: #f8f6fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

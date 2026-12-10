@@ -1,0 +1,9 @@
+/* Paleta da Lais: verde-azulado (identidade própria, sem logo pública) */
+:root {
+  --brand: #3f6b6b; --brand-strong: #355a5a; --brand-deep: #2a4747; --gold: #e8f1f0; --accent: #95aeae; --wine: #121e1e; --wine-deep: #0d1515;
+  --bg-1: #fbfcfc; --bg-2: #f5f9f8; --bg-3: #edf4f3; --bg-4: #355a5a; --bg-5: #2f4f4f; --bg-6: #2a4747; --bg-7: #203636;
+  --text: #202626; --text-muted: #505a5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eff5f4; --line: #f4f8f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

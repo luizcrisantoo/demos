@@ -1,0 +1,9 @@
+/* Paleta da Mirella: azul e cobre da logo */
+:root {
+  --brand: #2f4a7a; --brand-strong: #273e66; --brand-deep: #1f3151; --gold: #f6ece7; --accent: #8d9bb6; --wine: #0d1522; --wine-deep: #090f18;
+  --bg-1: #fdfcfb; --bg-2: #fbf6f4; --bg-3: #f8f0ec; --bg-4: #273e66; --bg-5: #23375a; --bg-6: #1f3151; --bg-7: #18253d;
+  --text: #1d2128; --text-muted: #4c525e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f2ee; --line: #faf6f3;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

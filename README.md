@@ -84,3 +84,13 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | marcia-amaral-psicologa | Márcia Amaral · ficha 231 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-amaral-psicologa/) | |
 | adrilene-cavalcanti-nutri | Adrilene Cavalcanti · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/adrilene-cavalcanti-nutri/) | |
 | yasmin-clarice-nutri-infantil | Yasmin Clarice · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/yasmin-clarice-nutri-infantil/) | |
+| jeane-morais-nutricionista | Jeane Morais · ficha 209 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jeane-morais-nutricionista/) | |
+| milene-magalhaes-neuropsicologa | Milene Magalhães · ficha 210 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/milene-magalhaes-neuropsicologa/) | |
+| livia-siqueira-moura-nutricionista | Lívia Siqueira Moura · ficha 211 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/livia-siqueira-moura-nutricionista/) | |
+| lais-pimentel-nutricionista | Lais Pimentel · ficha 213 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lais-pimentel-nutricionista/) | |
+| mirella-castelo-branco-fonoaudiologa | Mirella Castelo Branco · ficha 214 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mirella-castelo-branco-fonoaudiologa/) | |
+| meg-martins-nutricionista | Meg Martins · ficha 215 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/meg-martins-nutricionista/) | |
+| fernanda-quintino-nutricionista | Fernanda Quintino · ficha 216 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-quintino-nutricionista/) | |
+| larissa-almeida-nutricionista | Larissa Almeida · ficha 217 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/larissa-almeida-nutricionista/) | |
+| luciana-cidrim-fonoaudiologa | Luciana Cidrim · ficha 219 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-cidrim-fonoaudiologa/) | |
+| helisa-marques-nutricionista | Helisa Marques · ficha 220 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/helisa-marques-nutricionista/) | |

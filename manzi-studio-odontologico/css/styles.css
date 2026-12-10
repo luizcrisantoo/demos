@@ -304,7 +304,7 @@ button.wa-float { cursor: pointer; }
 
 .hero__badge .brand__mark { color: #fff; }
 
-.eyebrow { color: var(--brand-strong); }
+.eyebrow { color: #5a5a3e; }
 .about .eyebrow, .faq .eyebrow, .location .eyebrow { color: var(--gold); }
 
 .brand img.brand__logo { height: 44px; width: auto; display: block; flex-shrink: 0; }

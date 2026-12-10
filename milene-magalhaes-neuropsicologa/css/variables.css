@@ -1,0 +1,9 @@
+/* Paleta da Milene: bege e marrom das artes */
+:root {
+  --brand: #8a6a4f; --brand-strong: #745942; --brand-deep: #5b4634; --gold: #f5eee6; --accent: #bfad9e; --wine: #271e16; --wine-deep: #1c1510;
+  --bg-1: #fdfcfa; --bg-2: #faf7f4; --bg-3: #f7f1eb; --bg-4: #745942; --bg-5: #664e3a; --bg-6: #5b4634; --bg-7: #453528;
+  --text: #2b2622; --text-muted: #625a54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f3ee; --line: #faf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

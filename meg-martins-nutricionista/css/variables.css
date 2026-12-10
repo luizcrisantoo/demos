@@ -1,0 +1,9 @@
+/* Paleta da Meg: marrom quente das fotos (sem logo pública) */
+:root {
+  --brand: #6e5a46; --brand-strong: #5c4c3b; --brand-deep: #493b2e; --gold: #f4eee8; --accent: #afa499; --wine: #1f1914; --wine-deep: #16120e;
+  --bg-1: #fdfcfb; --bg-2: #faf7f5; --bg-3: #f6f1ed; --bg-4: #5c4c3b; --bg-5: #514334; --bg-6: #493b2e; --bg-7: #372d23;
+  --text: #272421; --text-muted: #5b5651; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3ef; --line: #faf6f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
