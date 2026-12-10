@@ -107,3 +107,4 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | daniele-farias-psicologa | Daniele Farias · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/daniele-farias-psicologa/) | |
 | cami-oliveira-psicologa-arteterapeuta | Cami Oliveira · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cami-oliveira-psicologa-arteterapeuta/) | |
 | tarcila-helen-psicologa | Tárcila Helen · ficha 228 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/tarcila-helen-psicologa/) | |
+| priscilla-lucena-psicologa | Priscilla Lucena · ficha 234 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/priscilla-lucena-psicologa/) | |

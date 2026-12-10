@@ -1,0 +1,9 @@
+/* Paleta da Priscilla: verde-oliva da logo e das artes */
+:root {
+  --brand: #4e6b3a; --brand-strong: #425a31; --brand-deep: #334726; --gold: #eef2e8; --accent: #9eae93; --wine: #161e10; --wine-deep: #10150c;
+  --bg-1: #fcfdfb; --bg-2: #f7f9f5; --bg-3: #f1f5ed; --bg-4: #425a31; --bg-5: #3a4f2b; --bg-6: #334726; --bg-7: #27361d;
+  --text: #22261f; --text-muted: #535a4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6ef; --line: #f6f8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
