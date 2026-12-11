@@ -1,0 +1,9 @@
+/* Paleta da Alda Batista: lilás sóbrio */
+:root {
+  --brand: #6b4a7a; --brand-strong: #644572; --brand-deep: #50385c; --gold: #f0edf2; --accent: #bcaec3; --wine: #1f1523; --wine-deep: #140d16;
+  --bg-1: #fdfcfd; --bg-2: #f8f7f9; --bg-3: #f2f0f4; --bg-4: #644572; --bg-5: #5a3e67; --bg-6: #50385c; --bg-7: #3d2a46;
+  --text: #28222b; --text-muted: #5a4e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f4f7; --line: #f8f6f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

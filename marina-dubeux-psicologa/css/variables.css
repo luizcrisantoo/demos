@@ -1,0 +1,9 @@
+/* Paleta da Marina Dubeux: bege e madeira do consultório */
+:root {
+  --brand: #8c6a4f; --brand-strong: #755942; --brand-deep: #5e4835; --gold: #f4f0ed; --accent: #cbbcb0; --wine: #241b14; --wine-deep: #17110d;
+  --bg-1: #fdfdfc; --bg-2: #faf8f7; --bg-3: #f5f2f0; --bg-4: #755942; --bg-5: #6a503c; --bg-6: #5e4835; --bg-7: #473728;
+  --text: #2b2622; --text-muted: #5f564e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f4; --line: #f9f8f6;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

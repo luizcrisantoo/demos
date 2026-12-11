@@ -1,0 +1,9 @@
+/* Paleta da Sarah Nelo: terracota e tons quentes das fotos */
+:root {
+  --brand: #a8664a; --brand-strong: #7f4d38; --brand-deep: #663e2d; --gold: #f6f0ed; --accent: #d8baae; --wine: #271811; --wine-deep: #190f0b;
+  --bg-1: #fefdfc; --bg-2: #fbf8f7; --bg-3: #f8f2f0; --bg-4: #7f4d38; --bg-5: #724633; --bg-6: #663e2d; --bg-7: #4d2f22;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf6f4; --line: #fbf7f6;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

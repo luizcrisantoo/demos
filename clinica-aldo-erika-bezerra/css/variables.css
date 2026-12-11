@@ -1,0 +1,9 @@
+/* Paleta da Clínica Aldo & Erika Bezerra: verde-água do consultório */
+:root {
+  --brand: #14857f; --brand-strong: #14857f; --brand-deep: #0f6661; --gold: #e8f3f2; --accent: #95c8c5; --wine: #0f2927; --wine-deep: #0a1a19;
+  --bg-1: #fbfdfd; --bg-2: #f4faf9; --bg-3: #ebf5f4; --bg-4: #14857f; --bg-5: #127670; --bg-6: #0f6661; --bg-7: #0a4743;
+  --text: #222b2a; --text-muted: #4e5f5e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f8f7; --line: #f3f9f9;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Dra. Margarida: bege e dourado do letreiro */
+:root {
+  --brand: #9a7b58; --brand-strong: #755d43; --brand-deep: #5e4b36; --gold: #f5f2ee; --accent: #d2c4b4; --wine: #241d14; --wine-deep: #17120d;
+  --bg-1: #fdfdfc; --bg-2: #faf9f7; --bg-3: #f6f4f1; --bg-4: #755d43; --bg-5: #6a543c; --bg-6: #5e4b36; --bg-7: #473929;
+  --text: #2b2722; --text-muted: #5f574e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f7f5; --line: #faf8f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

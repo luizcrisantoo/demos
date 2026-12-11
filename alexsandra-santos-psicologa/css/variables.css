@@ -1,0 +1,9 @@
+/* Paleta da Alexsandra Santos: rosa escuro, com branco */
+:root {
+  --brand: #8a3b5c; --brand-strong: #813756; --brand-deep: #682c45; --gold: #f3ebef; --accent: #caa7b6; --wine: #27111a; --wine-deep: #190b11;
+  --bg-1: #fdfcfd; --bg-2: #faf6f8; --bg-3: #f5eef1; --bg-4: #813756; --bg-5: #74324e; --bg-6: #682c45; --bg-7: #4f2134;
+  --text: #2b2225; --text-muted: #5f4e55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f3f5; --line: #f9f5f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

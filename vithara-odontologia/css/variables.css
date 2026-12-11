@@ -1,0 +1,9 @@
+/* Paleta da Vithara: azul esverdeado e branco do consultório */
+:root {
+  --brand: #2f6f73; --brand-strong: #2f6f73; --brand-deep: #25575a; --gold: #eaf1f1; --accent: #a1bec0; --wine: #102628; --wine-deep: #0a1819;
+  --bg-1: #fcfdfd; --bg-2: #f6f9f9; --bg-3: #edf3f3; --bg-4: #2f6f73; --bg-5: #2a6366; --bg-6: #25575a; --bg-7: #1b3f41;
+  --text: #222a2b; --text-muted: #4e5e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f7; --line: #f5f8f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta do André Nascimento: azul-marinho do material de divulgação */
+:root {
+  --brand: #1d3a6b; --brand-strong: #1d3a6b; --brand-deep: #152b4f; --gold: #e8ebf0; --accent: #99a6bc; --wine: #0f1929; --wine-deep: #0a101a;
+  --bg-1: #fcfcfd; --bg-2: #f5f6f8; --bg-3: #eceef2; --bg-4: #1d3a6b; --bg-5: #19335d; --bg-6: #152b4f; --bg-7: #0e1c33;
+  --text: #22252b; --text-muted: #4e545f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f3f6; --line: #f4f5f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

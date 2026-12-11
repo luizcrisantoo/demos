@@ -121,3 +121,14 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | amare-consultorio-odontologico | Amare Consultório Odontológico · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/amare-consultorio-odontologico/) | |
 | dra-maria-eduarda-tenorio-geriatra | Dra. Maria Eduarda Tenório · ficha 239 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-eduarda-tenorio-geriatra/) | |
 | dra-giovana-veloso-ginecologista | Dra. Giovana Veloso · ficha 246 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-giovana-veloso-ginecologista/) | |
+| lucas-maia-nutricionista | Lucas Maia · ficha 247 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lucas-maia-nutricionista/) | |
+| vithara-odontologia | Vithara Odontologia · ficha 248 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/vithara-odontologia/) | |
+| dra-margarida-lopes-dentista | Dra. Margarida Lopes · ficha 249 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-margarida-lopes-dentista/) | |
+| alda-batista-psicologa | Alda Batista · ficha 250 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alda-batista-psicologa/) | |
+| clinica-aldo-erika-bezerra | Clínica Aldo & Erika Bezerra · ficha 252 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-aldo-erika-bezerra/) | |
+| sarah-nelo-nutricionista | Sarah Nelo · ficha 253 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sarah-nelo-nutricionista/) | |
+| dra-flavia-alcantara-dentista | Dra. Flávia Alcântara · ficha 254 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-flavia-alcantara-dentista/) | |
+| andre-nascimento-nutri | André Nascimento · ficha 256 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-nascimento-nutri/) | |
+| viviane-moura-psicologa | Viviane Moura · ficha 257 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viviane-moura-psicologa/) | |
+| marina-dubeux-psicologa | Marina Dubeux · ficha 258 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-dubeux-psicologa/) | |
+| alexsandra-santos-psicologa | Alexsandra Santos · ficha 259 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alexsandra-santos-psicologa/) | |
