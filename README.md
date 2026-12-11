@@ -132,3 +132,4 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | viviane-moura-psicologa | Viviane Moura · ficha 257 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viviane-moura-psicologa/) | |
 | marina-dubeux-psicologa | Marina Dubeux · ficha 258 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-dubeux-psicologa/) | |
 | alexsandra-santos-psicologa | Alexsandra Santos · ficha 259 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alexsandra-santos-psicologa/) | |
+| edivania-melo-psicologa | Edivania Melo · ficha 202 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/edivania-melo-psicologa/) | |
