@@ -133,3 +133,14 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | marina-dubeux-psicologa | Marina Dubeux · ficha 258 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-dubeux-psicologa/) | |
 | alexsandra-santos-psicologa | Alexsandra Santos · ficha 259 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alexsandra-santos-psicologa/) | |
 | edivania-melo-psicologa | Edivania Melo · ficha 202 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/edivania-melo-psicologa/) | |
+| dr-andre-gomes-implantodontia | Dr. André Gomes · ficha 242 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-andre-gomes-implantodontia/) | |
+| dra-luciana-batista-dentista | Dra. Luciana Batista (Odonto L) · ficha 243 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-luciana-batista-dentista/) | |
+| clinica-pedro-carneiro-alergia-pediatria | Clínica Pedro Carneiro · ficha 238 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-pedro-carneiro-alergia-pediatria/) | |
+| dra-monica-maris-dermatologista | Dra. Mônica Maris · ficha 235 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-monica-maris-dermatologista/) | |
+| dra-alexsandra-costa-pediatra | Dra. Alexsandra Costa · ficha 236 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-alexsandra-costa-pediatra/) | |
+| dra-livia-melo-alergista | Dra. Livia Melo · ficha 237 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-livia-melo-alergista/) | |
+| dr-icaro-lage-coloproctologista | Dr. Ícaro Lage · ficha 239 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-icaro-lage-coloproctologista/) | |
+| dr-walter-souza-dentista | Dr. Walter Souza · ficha 240 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-walter-souza-dentista/) | |
+| ana-luiza-vieira-psicologa | Ana Luiza Vieira · ficha 241 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ana-luiza-vieira-psicologa/) | |
+| dr-alexandre-maciel-dentista | Dr. Alexandre Maciel · ficha 244 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-alexandre-maciel-dentista/) | |
+| alane-pinheiro-psicologa | Alane Pinheiro · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alane-pinheiro-psicologa/) | |

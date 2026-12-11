@@ -1,0 +1,9 @@
+/* Paleta da Alane: verde e terracota da logo, rosé das artes */
+:root {
+  --brand: #2f4a2a; --brand-strong: #273e23; --brand-deep: #1f311c; --gold: #f4ece6; --accent: #8d9b8a; --wine: #0d150c; --wine-deep: #090f08;
+  --bg-1: #fdfcfa; --bg-2: #faf6f4; --bg-3: #f6f0eb; --bg-4: #273e23; --bg-5: #23371f; --bg-6: #1f311c; --bg-7: #182515;
+  --text: #1d211c; --text-muted: #4c524a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f2ee; --line: #faf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

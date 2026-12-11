@@ -1,0 +1,9 @@
+/* Paleta da Dra. Mônica: verde-azulado e laranja da logo, pêssego do consultório */
+:root {
+  --brand: #2a6f68; --brand-strong: #235d57; --brand-deep: #1c4945; --gold: #fbf1e9; --accent: #8ab0ac; --wine: #0c1f1d; --wine-deep: #081615;
+  --bg-1: #fefcfb; --bg-2: #fdf9f5; --bg-3: #fcf4ed; --bg-4: #235d57; --bg-5: #1f524d; --bg-6: #1c4945; --bg-7: #153834;
+  --text: #1c2726; --text-muted: #4a5c5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fcf5f0; --line: #fdf8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

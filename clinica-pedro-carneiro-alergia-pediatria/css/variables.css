@@ -1,0 +1,9 @@
+/* Paleta da clínica: verde da logo e das artes */
+:root {
+  --brand: #1d5e43; --brand-strong: #184f38; --brand-deep: #133e2c; --gold: #eef6f1; --accent: #83a698; --wine: #081a13; --wine-deep: #06130d;
+  --bg-1: #fcfdfc; --bg-2: #f7fbf9; --bg-3: #f1f8f4; --bg-4: #184f38; --bg-5: #154632; --bg-6: #133e2c; --bg-7: #0e2f22;
+  --text: #1a2420; --text-muted: #475750; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f9f5; --line: #f6faf8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

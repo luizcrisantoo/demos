@@ -1,0 +1,9 @@
+/* Paleta da Dra. Luciana: dourado e marrom da logo, creme das artes */
+:root {
+  --brand: #6b4a2b; --brand-strong: #5a3e24; --brand-deep: #47311c; --gold: #f8efe6; --accent: #ae9b8a; --wine: #1e150c; --wine-deep: #150f09;
+  --bg-1: #fefcfa; --bg-2: #fcf8f4; --bg-3: #f9f2eb; --bg-4: #5a3e24; --bg-5: #4f3720; --bg-6: #47311c; --bg-7: #362516;
+  --text: #26211d; --text-muted: #5a524a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf4ee; --line: #fcf7f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

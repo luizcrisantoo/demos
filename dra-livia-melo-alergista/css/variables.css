@@ -1,0 +1,9 @@
+/* Paleta da Dra. Livia: verde-sálvia e areia das artes do perfil */
+:root {
+  --brand: #55624f; --brand-strong: #475242; --brand-deep: #384134; --gold: #f4f1ec; --accent: #a2a99e; --wine: #181b16; --wine-deep: #111410;
+  --bg-1: #fdfcfc; --bg-2: #faf9f6; --bg-3: #f6f4f0; --bg-4: #475242; --bg-5: #3f493a; --bg-6: #384134; --bg-7: #2a3128;
+  --text: #232522; --text-muted: #555854; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f5f2; --line: #faf8f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

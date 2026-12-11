@@ -1,0 +1,9 @@
+/* Paleta do Dr. André: azul petróleo do jaleco e madeira clara do consultório */
+:root {
+  --brand: #1d3a4a; --brand-strong: #18313e; --brand-deep: #132631; --gold: #f2ede6; --accent: #83939b; --wine: #081015; --wine-deep: #060c0f;
+  --bg-1: #fdfcfa; --bg-2: #f9f7f4; --bg-3: #f5f1eb; --bg-4: #18313e; --bg-5: #152b37; --bg-6: #132631; --bg-7: #0e1d25;
+  --text: #1a1f21; --text-muted: #474e52; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f2ee; --line: #f8f6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

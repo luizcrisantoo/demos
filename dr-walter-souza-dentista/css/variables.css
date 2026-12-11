@@ -1,0 +1,9 @@
+/* Paleta do Dr. Walter: dourado da logo sobre creme */
+:root {
+  --brand: #5a4526; --brand-strong: #4c3a20; --brand-deep: #3b2e19; --gold: #f6f1e8; --accent: #a49988; --wine: #19130b; --wine-deep: #120e08;
+  --bg-1: #fdfcfb; --bg-2: #fbf9f5; --bg-3: #f8f4ed; --bg-4: #4c3a20; --bg-5: #43331c; --bg-6: #3b2e19; --bg-7: #2d2213;
+  --text: #24201c; --text-muted: #565149; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5ef; --line: #faf8f4;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

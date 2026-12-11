@@ -1,0 +1,9 @@
+/* Paleta do Dr. Ícaro: azul-marinho do terno e tons claros do consultório */
+:root {
+  --brand: #1f3550; --brand-strong: #1a2d43; --brand-deep: #142335; --gold: #eef2f6; --accent: #84909f; --wine: #090f16; --wine-deep: #060b10;
+  --bg-1: #fcfdfd; --bg-2: #f7f9fb; --bg-3: #f1f5f8; --bg-4: #1a2d43; --bg-5: #17273b; --bg-6: #142335; --bg-7: #101a28;
+  --text: #1b1e22; --text-muted: #484d54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f9; --line: #f6f8fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

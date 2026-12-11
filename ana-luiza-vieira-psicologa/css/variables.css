@@ -1,0 +1,9 @@
+/* Paleta da Ana Luiza: caramelo e marrom das artes do perfil */
+:root {
+  --brand: #6b3f22; --brand-strong: #5a351d; --brand-deep: #472a16; --gold: #f7eee5; --accent: #ae9585; --wine: #1e120a; --wine-deep: #150d07;
+  --bg-1: #fefcfa; --bg-2: #fbf7f3; --bg-3: #f9f1ea; --bg-4: #5a351d; --bg-5: #4f2f19; --bg-6: #472a16; --bg-7: #362011;
+  --text: #26201b; --text-muted: #5a5048; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f3ed; --line: #fbf6f2;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
