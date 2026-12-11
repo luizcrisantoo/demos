@@ -1,0 +1,9 @@
+/* Paleta do Dr. Daniel: dourado e preto do logo dele */
+:root {
+  --brand: #8a6d3b; --brand-strong: #816637; --brand-deep: #68522c; --gold: #f3f0eb; --accent: #cabda7; --wine: #271f11; --wine-deep: #19140b;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f5f3ee; --bg-4: #816637; --bg-5: #745c32; --bg-6: #68522c; --bg-7: #4f3e21;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f3; --line: #f9f8f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

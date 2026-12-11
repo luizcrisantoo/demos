@@ -1,0 +1,9 @@
+/* Paleta da Dra. Maria Eduarda: madeira e branco do consultório */
+:root {
+  --brand: #6b4f3a; --brand-strong: #6b4f3a; --brand-deep: #543e2d; --gold: #f0edeb; --accent: #bcb0a6; --wine: #241b14; --wine-deep: #17110d;
+  --bg-1: #fdfcfc; --bg-2: #f8f7f6; --bg-3: #f2f0ee; --bg-4: #6b4f3a; --bg-5: #604634; --bg-6: #543e2d; --bg-7: #3d2d21;
+  --text: #2b2622; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f4f3; --line: #f8f6f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

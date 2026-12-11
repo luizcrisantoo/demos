@@ -1,0 +1,9 @@
+/* Paleta neutra (sem cor pública da Dra. Santusa): azul acinzentado */
+:root {
+  --brand: #4f6584; --brand-strong: #455873; --brand-deep: #38475d; --gold: #edf0f3; --accent: #b0bac8; --wine: #151b23; --wine-deep: #0d1116;
+  --bg-1: #fcfdfd; --bg-2: #f7f8f9; --bg-3: #f0f2f5; --bg-4: #455873; --bg-5: #3e5068; --bg-6: #38475d; --bg-7: #2b3647;
+  --text: #22252b; --text-muted: #4e555f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f6f8; --line: #f6f7f9;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

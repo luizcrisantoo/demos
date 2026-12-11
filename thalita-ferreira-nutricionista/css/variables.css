@@ -1,0 +1,9 @@
+/* Paleta da Thalita: terracota da parede das fotos dela */
+:root {
+  --brand: #b0604a; --brand-strong: #814736; --brand-deep: #68392b; --gold: #f7efed; --accent: #dbb7ae; --wine: #271611; --wine-deep: #190e0b;
+  --bg-1: #fefdfc; --bg-2: #fbf8f7; --bg-3: #f8f1f0; --bg-4: #814736; --bg-5: #744030; --bg-6: #68392b; --bg-7: #4f2b21;
+  --text: #2b2422; --text-muted: #5f524e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf5f4; --line: #fbf7f6;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

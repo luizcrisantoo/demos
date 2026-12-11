@@ -1,0 +1,9 @@
+/* Paleta da Dra. Letícia: vinho e madeira das fotos do consultório */
+:root {
+  --brand: #7a3040; --brand-strong: #7a3040; --brand-deep: #602633; --gold: #f2eaec; --accent: #c3a2a9; --wine: #281015; --wine-deep: #190a0d;
+  --bg-1: #fdfcfc; --bg-2: #f9f6f6; --bg-3: #f4edef; --bg-4: #7a3040; --bg-5: #6d2b3a; --bg-6: #602633; --bg-7: #461c25;
+  --text: #2b2224; --text-muted: #5f4e52; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3f4; --line: #f8f5f5;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

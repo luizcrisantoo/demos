@@ -1,0 +1,9 @@
+/* Paleta da Toque Dental: dourado do letreiro */
+:root {
+  --brand: #9a7434; --brand-strong: #89672e; --brand-deep: #6e5325; --gold: #f5f1eb; --accent: #d2c0a4; --wine: #291f0f; --wine-deep: #1a140a;
+  --bg-1: #fdfdfc; --bg-2: #faf9f6; --bg-3: #f6f3ee; --bg-4: #89672e; --bg-5: #7c5d2a; --bg-6: #6e5325; --bg-7: #533f1c;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f7f3; --line: #faf8f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

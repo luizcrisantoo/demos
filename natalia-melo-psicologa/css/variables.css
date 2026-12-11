@@ -1,0 +1,9 @@
+/* Paleta da Natália: bege e terracota do cartão dela */
+:root {
+  --brand: #a85d3f; --brand-strong: #864a32; --brand-deep: #6c3c28; --gold: #f6efec; --accent: #d8b6a9; --wine: #29170f; --wine-deep: #1a0f0a;
+  --bg-1: #fefdfc; --bg-2: #fbf8f6; --bg-3: #f8f1ef; --bg-4: #864a32; --bg-5: #79432d; --bg-6: #6c3c28; --bg-7: #522e1e;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf5f3; --line: #fbf7f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

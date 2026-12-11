@@ -1,0 +1,9 @@
+/* Paleta da Amare: rosé, cinza e branco do consultório */
+:root {
+  --brand: #a8737a; --brand-strong: #71464c; --brand-deep: #5b383d; --gold: #f6f1f2; --accent: #d8c0c3; --wine: #231617; --wine-deep: #160e0f;
+  --bg-1: #fefdfd; --bg-2: #fbf9f9; --bg-3: #f8f3f4; --bg-4: #71464c; --bg-5: #663f44; --bg-6: #5b383d; --bg-7: #452a2e;
+  --text: #2b2223; --text-muted: #5f4e50; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf7f7; --line: #fbf8f8;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Manoela: bege e madeira do consultório */
+:root {
+  --brand: #7d5a4f; --brand-strong: #705147; --brand-deep: #5a4139; --gold: #f2eeed; --accent: #c4b5b0; --wine: #221916; --wine-deep: #16100e;
+  --bg-1: #fdfdfc; --bg-2: #f9f8f7; --bg-3: #f4f1f0; --bg-4: #705147; --bg-5: #654940; --bg-6: #5a4139; --bg-7: #44312b;
+  --text: #2b2422; --text-muted: #5f524e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f5f4; --line: #f8f7f6;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

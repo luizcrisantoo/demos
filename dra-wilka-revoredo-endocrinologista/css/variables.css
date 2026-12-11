@@ -1,0 +1,9 @@
+/* Paleta da Dra. Wilka: rosé e madeira do consultório */
+:root {
+  --brand: #9b5a63; --brand-strong: #74434a; --brand-deep: #5d363c; --gold: #f5eeef; --accent: #d2b5b9; --wine: #231517; --wine-deep: #160d0f;
+  --bg-1: #fefdfd; --bg-2: #faf8f8; --bg-3: #f6f1f2; --bg-4: #74434a; --bg-5: #683c43; --bg-6: #5d363c; --bg-7: #46292d;
+  --text: #2b2223; --text-muted: #5f4e50; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5f6; --line: #faf7f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
