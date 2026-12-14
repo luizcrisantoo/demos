@@ -1,0 +1,9 @@
+/* Dra. Aíla Caraciolo: sem logo pública, azul claro e acolhedor para o público infantil */
+:root {
+  --brand: #3a6ea5; --brand-strong: #305b88; --brand-deep: #27496e; --gold: #ebf0f6; --accent: #a6bed7; --wine: #0f1c29; --wine-deep: #0a121a;
+  --bg-1: #fcfdfe; --bg-2: #f6f8fb; --bg-3: #eef3f7; --bg-4: #305b88; --bg-5: #2c527b; --bg-6: #27496e; --bg-7: #1e3854;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6fa; --line: #f5f8fa;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

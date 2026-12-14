@@ -1,0 +1,9 @@
+/* Dra. Girllayne Leite: rosa e dourado do consultório e do jaleco */
+:root {
+  --brand: #b0576f; --brand-strong: #7d3b4d; --brand-deep: #65303e; --gold: #f7eef1; --accent: #dbb3be; --wine: #261217; --wine-deep: #180b0f;
+  --bg-1: #fefcfd; --bg-2: #fbf7f9; --bg-3: #f8f1f3; --bg-4: #7d3b4d; --bg-5: #713646; --bg-6: #65303e; --bg-7: #4d242f;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf5f6; --line: #fbf7f8;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

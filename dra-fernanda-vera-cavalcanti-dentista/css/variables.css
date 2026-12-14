@@ -1,0 +1,9 @@
+/* Dra. Fernanda Vera Cavalcanti: dourado e madeira do consultório */
+:root {
+  --brand: #8a6a3f; --brand-strong: #7e613a; --brand-deep: #664e2f; --gold: #f3f0ec; --accent: #cabca9; --wine: #271e12; --wine-deep: #19130c;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f5f2ef; --bg-4: #7e613a; --bg-5: #725834; --bg-6: #664e2f; --bg-7: #4e3b24;
+  --text: #2b2722; --text-muted: #5f584e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f3; --line: #f9f8f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

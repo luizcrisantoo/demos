@@ -1,0 +1,9 @@
+/* Orto&Cia: azul-índigo e azul-claro da logo */
+:root {
+  --brand: #2e3192; --brand-strong: #2c2f8c; --brand-deep: #232671; --gold: #eaeaf4; --accent: #a1a2ce; --wine: #0f1029; --wine-deep: #0a0a1a;
+  --bg-1: #fcfcfd; --bg-2: #f6f6fa; --bg-3: #ededf6; --bg-4: #2c2f8c; --bg-5: #282b7e; --bg-6: #232671; --bg-7: #1b1d56;
+  --text: #22222b; --text-muted: #4e4f5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f3f8; --line: #f5f5fa;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

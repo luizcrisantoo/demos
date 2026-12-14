@@ -1,0 +1,9 @@
+/* Pronto Sorriso: verde-água da fachada e da recepção (cor da marca) */
+:root {
+  --brand: #138a80; --brand-strong: #138a80; --brand-deep: #0f6b63; --gold: #e7f3f2; --accent: #95cac6; --wine: #0f2927; --wine-deep: #0a1a19;
+  --bg-1: #fbfdfd; --bg-2: #f4faf9; --bg-3: #ebf5f4; --bg-4: #138a80; --bg-5: #117a72; --bg-6: #0f6b63; --bg-7: #0b4c46;
+  --text: #222b2a; --text-muted: #4e5f5e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f8f7; --line: #f3f9f9;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

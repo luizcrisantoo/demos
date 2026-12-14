@@ -1,0 +1,9 @@
+/* Dra. Diana Campos: sem logo pública, azul sóbrio que combina com o consultório */
+:root {
+  --brand: #2f4a66; --brand-strong: #2f4a66; --brand-deep: #24384e; --gold: #eaedf0; --accent: #a1aeba; --wine: #121c26; --wine-deep: #0b1218;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #edf0f2; --bg-4: #2f4a66; --bg-5: #2a415a; --bg-6: #24384e; --bg-7: #192636;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f6; --line: #f5f6f7;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

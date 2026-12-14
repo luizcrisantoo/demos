@@ -1,0 +1,9 @@
+/* Dra. Keylla Marinho: sem logo pública, azul-marinho sóbrio como a roupa das fotos */
+:root {
+  --brand: #34495e; --brand-strong: #34495e; --brand-deep: #273747; --gold: #ebedef; --accent: #a4adb7; --wine: #141c24; --wine-deep: #0d1217;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #eef0f1; --bg-4: #34495e; --bg-5: #2e4052; --bg-6: #273747; --bg-7: #1a2530;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f5; --line: #f5f6f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

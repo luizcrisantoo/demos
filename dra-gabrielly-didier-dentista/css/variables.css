@@ -1,0 +1,9 @@
+/* Dra. Gabrielly Didier: azul da logo */
+:root {
+  --brand: #1d5f8a; --brand-strong: #1d5f8a; --brand-deep: #174b6c; --gold: #e8eff3; --accent: #99b7ca; --wine: #0f1f29; --wine-deep: #0a141a;
+  --bg-1: #fcfdfd; --bg-2: #f5f8fa; --bg-3: #ecf1f5; --bg-4: #1d5f8a; --bg-5: #1a557b; --bg-6: #174b6c; --bg-7: #11374f;
+  --text: #22272b; --text-muted: #4e595f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f5f8; --line: #f4f7f9;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

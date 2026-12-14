@@ -1,0 +1,9 @@
+/* Dr. Tiago Duarte: grafite e verde-petróleo da placa e da fachada */
+:root {
+  --brand: #2c4f55; --brand-strong: #2c4f55; --brand-deep: #20393d; --gold: #eaedee; --accent: #a0b0b3; --wine: #132225; --wine-deep: #0c1618;
+  --bg-1: #fcfcfc; --bg-2: #f6f7f7; --bg-3: #edf0f1; --bg-4: #2c4f55; --bg-5: #264449; --bg-6: #20393d; --bg-7: #142326;
+  --text: #22292b; --text-muted: #4e5d5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f4f5; --line: #f4f6f6;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
