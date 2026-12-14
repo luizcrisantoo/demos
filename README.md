@@ -169,3 +169,5 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | andre-vasconcelos-odontologia | André Vasconcelos Odontologia · ficha 284 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-vasconcelos-odontologia/) | |
 | cassius-francisco-psicologo | Cassius Francisco · ficha 285 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cassius-francisco-psicologo/) | |
 | jessica-bezerra-psicologa | Jéssica Bezerra · ficha 286 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jessica-bezerra-psicologa/) | |
+| dental-unic-parnamirim | Dental Unic · ficha 277 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dental-unic-parnamirim/) | |
+| dra-valma-gondim-dentista | Dra. Valma Gondim · ficha 278 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-valma-gondim-dentista/) | |

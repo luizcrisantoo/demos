@@ -1,0 +1,9 @@
+/* Dra. Valma Gondim: sem logo pública, paleta azul neutra de odontologia */
+:root {
+  --brand: #2d4a6b; --brand-strong: #2d4a6b; --brand-deep: #223952; --gold: #eaedf0; --accent: #a1aebc; --wine: #111b27; --wine-deep: #0b1119;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #edf0f2; --bg-4: #2d4a6b; --bg-5: #28425e; --bg-6: #223952; --bg-7: #182739;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f4f6; --line: #f4f6f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
