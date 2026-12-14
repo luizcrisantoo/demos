@@ -1,0 +1,9 @@
+/* Paleta do Cassius Francisco: tons de bege e madeira da sala de atendimento */
+:root {
+  --brand: #5a4a3a; --brand-strong: #5a4a3a; --brand-deep: #44382c; --gold: #eeedeb; --accent: #b5aea6; --wine: #221c16; --wine-deep: #16120e;
+  --bg-1: #fdfcfc; --bg-2: #f8f7f6; --bg-3: #f1f0ee; --bg-4: #5a4a3a; --bg-5: #4f4133; --bg-6: #44382c; --bg-7: #2e261e;
+  --text: #2b2622; --text-muted: #5f574e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f4f3; --line: #f7f6f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

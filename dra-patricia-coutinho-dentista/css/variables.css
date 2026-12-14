@@ -1,0 +1,9 @@
+/* Paleta da Dra. Patrícia Coutinho: azul e dourado da fachada */
+:root {
+  --brand: #1d3a8f; --brand-strong: #1d3a8f; --brand-deep: #172e71; --gold: #e8ebf4; --accent: #99a6cd; --wine: #0f1629; --wine-deep: #0a0e1a;
+  --bg-1: #fcfcfd; --bg-2: #f5f6fa; --bg-3: #eceef5; --bg-4: #1d3a8f; --bg-5: #1a3480; --bg-6: #172e71; --bg-7: #112253;
+  --text: #22242b; --text-muted: #4e525f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f3f8; --line: #f4f5f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

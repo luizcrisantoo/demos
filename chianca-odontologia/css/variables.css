@@ -1,0 +1,9 @@
+/* Paleta da Chianca Odontologia: grafite e cinza da recepção e da placa */
+:root {
+  --brand: #3d4650; --brand-strong: #3d4650; --brand-deep: #2e343c; --gold: #ececee; --accent: #a8acb0; --wine: #181c20; --wine-deep: #0f1214;
+  --bg-1: #fcfcfc; --bg-2: #f6f7f7; --bg-3: #efeff0; --bg-4: #3d4650; --bg-5: #363d46; --bg-6: #2e343c; --bg-7: #1f2228;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f4; --line: #f5f6f6;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

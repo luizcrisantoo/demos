@@ -158,3 +158,14 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | sorridente-odontologia | Sorridente · ficha 271 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorridente-odontologia/) | |
 | zenite-odontologia | Zênite Odontologia Especializada · ficha 272 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/zenite-odontologia/) | |
 | dra-mariana-carvalho-dentista | Dra. Mariana Carvalho · ficha 273 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-carvalho-dentista/) | |
+| dra-rafaella-galvao-dentista | Dra. Rafaella Galvão · ficha 274 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-rafaella-galvao-dentista/) | |
+| marcelo-beraldo-psicologo | Marcelo Beraldo · ficha 275 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcelo-beraldo-psicologo/) | |
+| priscilla-lucena-psicologa-clinica | Priscilla Lucena · ficha 276 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/priscilla-lucena-psicologa-clinica/) | |
+| dra-patricia-coutinho-dentista | Dra. Patrícia Coutinho · ficha 279 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-patricia-coutinho-dentista/) | |
+| chianca-odontologia | Chianca Odontologia · ficha 280 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/chianca-odontologia/) | |
+| dental-pro-clinic | Dental Pro Clinic · ficha 281 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dental-pro-clinic/) | |
+| dental-city-ipsep | Dental City Ipsep · ficha 282 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dental-city-ipsep/) | |
+| dra-roberta-teobaldo-dentista | Dra. Roberta Teobaldo · ficha 283 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-roberta-teobaldo-dentista/) | |
+| andre-vasconcelos-odontologia | André Vasconcelos Odontologia · ficha 284 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-vasconcelos-odontologia/) | |
+| cassius-francisco-psicologo | Cassius Francisco · ficha 285 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cassius-francisco-psicologo/) | |
+| jessica-bezerra-psicologa | Jéssica Bezerra · ficha 286 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jessica-bezerra-psicologa/) | |

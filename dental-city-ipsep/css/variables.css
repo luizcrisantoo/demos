@@ -1,0 +1,9 @@
+/* Paleta da Dental City: azul-petróleo dos cartazes da clínica */
+:root {
+  --brand: #11606c; --brand-strong: #11606c; --brand-deep: #0c454d; --gold: #e7eff0; --accent: #94b7bd; --wine: #0f2529; --wine-deep: #0a181a;
+  --bg-1: #fbfdfd; --bg-2: #f4f8f8; --bg-3: #ebf1f3; --bg-4: #11606c; --bg-5: #0e525c; --bg-6: #0c454d; --bg-7: #07292e;
+  --text: #222a2b; --text-muted: #4e5d5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f5f6; --line: #f3f7f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

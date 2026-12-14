@@ -1,0 +1,9 @@
+/* Paleta da Dra. Rafaella Galvão: verde da logo */
+:root {
+  --brand: #44684e; --brand-strong: #44684e; --brand-deep: #36523e; --gold: #ecf0ed; --accent: #abbbaf; --wine: #162219; --wine-deep: #0e1610;
+  --bg-1: #fcfdfc; --bg-2: #f7f8f7; --bg-3: #eff2f0; --bg-4: #44684e; --bg-5: #3d5d46; --bg-6: #36523e; --bg-7: #283c2e;
+  --text: #222b24; --text-muted: #4e5f53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f6f4; --line: #f6f7f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

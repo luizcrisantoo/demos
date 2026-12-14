@@ -1,0 +1,9 @@
+/* Paleta da Jéssica Bezerra: azul e azul-piscina da logo de lótus */
+:root {
+  --brand: #24569b; --brand-strong: #235395; --brand-deep: #1c4378; --gold: #e9eef5; --accent: #9cb3d2; --wine: #0f1a29; --wine-deep: #0a111a;
+  --bg-1: #fcfcfe; --bg-2: #f5f7fa; --bg-3: #ecf1f6; --bg-4: #235395; --bg-5: #204b86; --bg-6: #1c4378; --bg-7: #15335b;
+  --text: #22262b; --text-muted: #4e555f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f5f9; --line: #f4f7fa;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Paleta da Priscilla Lucena: vermelho e rosa da logo */
+:root {
+  --brand: #a8323a; --brand-strong: #8d2a31; --brand-deep: #712227; --gold: #f6ebeb; --accent: #d8a3a6; --wine: #290f11; --wine-deep: #1a0a0b;
+  --bg-1: #fefcfc; --bg-2: #fbf6f6; --bg-3: #f8eeee; --bg-4: #8d2a31; --bg-5: #7f262c; --bg-6: #712227; --bg-7: #561a1e;
+  --text: #2b2222; --text-muted: #5f4e4f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf3f3; --line: #fbf5f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

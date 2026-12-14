@@ -1,0 +1,9 @@
+/* Paleta da Dra. Roberta Teobaldo: dourado e madeira do consultório */
+:root {
+  --brand: #8a6a3a; --brand-strong: #816336; --brand-deep: #68502b; --gold: #f3f0eb; --accent: #cabca6; --wine: #271e11; --wine-deep: #19130b;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f5f2ee; --bg-4: #816336; --bg-5: #745a30; --bg-6: #68502b; --bg-7: #4f3d21;
+  --text: #2b2722; --text-muted: #5f584e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f3; --line: #f9f8f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

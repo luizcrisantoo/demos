@@ -1,0 +1,9 @@
+/* Paleta do Marcelo Beraldo: azul das fotos do consultório */
+:root {
+  --brand: #35506b; --brand-strong: #35506b; --brand-deep: #293e53; --gold: #ebeef0; --accent: #a4b0bc; --wine: #131c26; --wine-deep: #0c1218;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #eef0f2; --bg-4: #35506b; --bg-5: #2f475f; --bg-6: #293e53; --bg-7: #1d2c3b;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f6; --line: #f5f6f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

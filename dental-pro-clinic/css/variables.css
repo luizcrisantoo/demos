@@ -1,0 +1,9 @@
+/* Paleta da Dental Pro Clinic: azul-marinho e dourado da logo */
+:root {
+  --brand: #232a5c; --brand-strong: #232a5c; --brand-deep: #191e42; --gold: #e9eaef; --accent: #9c9fb6; --wine: #0f1329; --wine-deep: #0a0c1a;
+  --bg-1: #fcfcfd; --bg-2: #f5f5f8; --bg-3: #ecedf1; --bg-4: #232a5c; --bg-5: #1e244f; --bg-6: #191e42; --bg-7: #0f1228;
+  --text: #22232b; --text-muted: #4e505f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f2f5; --line: #f4f4f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
