@@ -144,3 +144,17 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | ana-luiza-vieira-psicologa | Ana Luiza Vieira · ficha 241 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ana-luiza-vieira-psicologa/) | |
 | dr-alexandre-maciel-dentista | Dr. Alexandre Maciel · ficha 244 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-alexandre-maciel-dentista/) | |
 | alane-pinheiro-psicologa | Alane Pinheiro · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alane-pinheiro-psicologa/) | |
+| dra-daniela-gomes-dentista | Dra. Daniela Gomes · ficha 260 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-daniela-gomes-dentista/) | |
+| odontocare-danielle-farias | Odontocare Danielle Farias · ficha 261 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/odontocare-danielle-farias/) | |
+| janaina-geronimo-psicologa | Janaina Geronimo · ficha 262 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/janaina-geronimo-psicologa/) | |
+| marcia-morais-psicologa | Márcia Morais · ficha 263 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-morais-psicologa/) | |
+| gisele-campos-psicologa | Gisele Campos · ficha 264 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/gisele-campos-psicologa/) | |
+| camila-clemente-psicologa | Camila Clemente · ficha 265 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/camila-clemente-psicologa/) | |
+| icon-odontologia-integrada | ICON Odontologia Integrada · ficha 266 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/icon-odontologia-integrada/) | |
+| clinica-dr-odonto | Clínica DR Odonto · ficha 267 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-dr-odonto/) | |
+| dra-elaine-teixeira-dentista | Dra. Elaine Teixeira · ficha 268 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-elaine-teixeira-dentista/) | |
+| marcella-marques-nutricionista | Marcella Marques · ficha 269 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcella-marques-nutricionista/) | |
+| dra-jane-santos-dermatologista | Dra. Jane Santos · ficha 270 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-jane-santos-dermatologista/) | |
+| sorridente-odontologia | Sorridente · ficha 271 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorridente-odontologia/) | |
+| zenite-odontologia | Zênite Odontologia Especializada · ficha 272 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/zenite-odontologia/) | |
+| dra-mariana-carvalho-dentista | Dra. Mariana Carvalho · ficha 273 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-carvalho-dentista/) | |

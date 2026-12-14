@@ -1,0 +1,9 @@
+/* Paleta da Dra. Mariana Carvalho: vinho e dourado do material dela */
+:root {
+  --brand: #7a2343; --brand-strong: #7a2343; --brand-deep: #5e1b34; --gold: #f2e9ec; --accent: #c39caa; --wine: #290f19; --wine-deep: #1a0a10;
+  --bg-1: #fdfcfc; --bg-2: #f9f5f7; --bg-3: #f4ecef; --bg-4: #7a2343; --bg-5: #6c1f3c; --bg-6: #5e1b34; --bg-7: #421325;
+  --text: #2b2225; --text-muted: #5f4e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f2f4; --line: #f8f4f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

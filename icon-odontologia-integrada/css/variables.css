@@ -1,0 +1,9 @@
+/* Paleta da ICON: cinza-azulado e dourado da logo */
+:root {
+  --brand: #5c707b; --brand-strong: #4f6069; --brand-deep: #404d55; --gold: #eff1f2; --accent: #b6bfc4; --wine: #181d20; --wine-deep: #0f1214;
+  --bg-1: #fdfdfd; --bg-2: #f8f9f9; --bg-3: #f1f3f4; --bg-4: #4f6069; --bg-5: #48565f; --bg-6: #404d55; --bg-7: #313b41;
+  --text: #22282b; --text-muted: #4e595f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f6f7; --line: #f7f8f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

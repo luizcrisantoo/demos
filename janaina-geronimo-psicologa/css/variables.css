@@ -1,0 +1,9 @@
+/* Paleta da Janaina Geronimo: amarelo mostarda das publicações */
+:root {
+  --brand: #a8741c; --brand-strong: #9d6d1a; --brand-deep: #7e5815; --gold: #f6f1e8; --accent: #d8c099; --wine: #291f0f; --wine-deep: #1a140a;
+  --bg-1: #fefdfc; --bg-2: #fbf9f5; --bg-3: #f8f3ec; --bg-4: #9d6d1a; --bg-5: #8e6218; --bg-6: #7e5815; --bg-7: #5f4310;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf7f1; --line: #fbf8f4;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

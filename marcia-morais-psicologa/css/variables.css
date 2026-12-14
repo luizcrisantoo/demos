@@ -1,0 +1,9 @@
+/* Paleta da Márcia Morais: marrom terracota e areia do material dela */
+:root {
+  --brand: #9a5a2e; --brand-strong: #8d532a; --brand-deep: #714322; --gold: #f5eeea; --accent: #d2b5a1; --wine: #291a0f; --wine-deep: #1a110a;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f6f1ed; --bg-4: #8d532a; --bg-5: #7f4b26; --bg-6: #714322; --bg-7: #56331a;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5f2; --line: #faf7f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

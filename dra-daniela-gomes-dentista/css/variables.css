@@ -1,0 +1,9 @@
+/* Paleta da Dra. Daniela Gomes: azul-turquesa e rosa da logo */
+:root {
+  --brand: #2a8f8c; --brand-strong: #2a8e8b; --brand-deep: #227270; --gold: #eaf4f4; --accent: #9fcdcb; --wine: #0f2928; --wine-deep: #0a1a19;
+  --bg-1: #fcfdfd; --bg-2: #f5fafa; --bg-3: #edf5f5; --bg-4: #2a8e8b; --bg-5: #26807e; --bg-6: #227270; --bg-7: #1a5755;
+  --text: #222b2b; --text-muted: #4e5f5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f8f8; --line: #f4f9f9;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

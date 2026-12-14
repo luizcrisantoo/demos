@@ -1,0 +1,9 @@
+/* Paleta da DR Odonto: dourado da fachada */
+:root {
+  --brand: #a87a2c; --brand-strong: #916a26; --brand-deep: #75551f; --gold: #f6f2ea; --accent: #d8c3a0; --wine: #291f0f; --wine-deep: #1a140a;
+  --bg-1: #fefdfc; --bg-2: #fbf9f6; --bg-3: #f8f4ed; --bg-4: #916a26; --bg-5: #836022; --bg-6: #75551f; --bg-7: #594018;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf7f2; --line: #fbf8f4;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

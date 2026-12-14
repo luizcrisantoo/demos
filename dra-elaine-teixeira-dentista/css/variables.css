@@ -1,0 +1,9 @@
+/* Paleta da Dra. Elaine Teixeira: azul-turquesa da fachada */
+:root {
+  --brand: #2c8a92; --brand-strong: #2b858d; --brand-deep: #236b72; --gold: #eaf3f4; --accent: #a0cace; --wine: #0f2729; --wine-deep: #0a191a;
+  --bg-1: #fcfdfd; --bg-2: #f6fafa; --bg-3: #edf5f6; --bg-4: #2b858d; --bg-5: #277880; --bg-6: #236b72; --bg-7: #1b5157;
+  --text: #222a2b; --text-muted: #4e5e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f8f8; --line: #f4f9fa;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

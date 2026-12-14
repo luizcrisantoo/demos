@@ -1,0 +1,9 @@
+/* Paleta da Dra. Jane Santos: tons de madeira e cinza do consultório */
+:root {
+  --brand: #6e5a4c; --brand-strong: #6d594b; --brand-deep: #58483c; --gold: #f0eeed; --accent: #beb5ae; --wine: #211b17; --wine-deep: #15110f;
+  --bg-1: #fdfdfc; --bg-2: #f8f8f7; --bg-3: #f3f1f0; --bg-4: #6d594b; --bg-5: #625044; --bg-6: #58483c; --bg-7: #43372e;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f5f4; --line: #f8f7f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
