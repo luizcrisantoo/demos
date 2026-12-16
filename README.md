@@ -117,7 +117,7 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dr-daniel-dias-cirurgiao-plastico | Dr. Daniel Dias · ficha 241 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-daniel-dias-cirurgiao-plastico/) | enviada |
 | manoela-cavalcanti-psicologa | Manoela Cavalcanti · ficha 242 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/manoela-cavalcanti-psicologa/) | enviada |
 | dra-isa-carvalho-psicanalista | Dra. Isa Carvalho · ficha 243 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-isa-carvalho-psicanalista/) | |
-| thalita-ferreira-nutricionista | Thalita Ferreira · ficha 244 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/thalita-ferreira-nutricionista/) | enviada |
+| thalita-ferreira-nutricionista | Thalita Ferreira · ficha 244 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/thalita-ferreira-nutricionista/) | descartada |
 | amare-consultorio-odontologico | Amare Consultório Odontológico · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/amare-consultorio-odontologico/) | enviada |
 | dra-maria-eduarda-tenorio-geriatra | Dra. Maria Eduarda Tenório · ficha 239 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-eduarda-tenorio-geriatra/) | |
 | dra-giovana-veloso-ginecologista | Dra. Giovana Veloso · ficha 246 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-giovana-veloso-ginecologista/) | |
