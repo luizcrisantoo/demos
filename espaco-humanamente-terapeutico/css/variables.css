@@ -1,0 +1,9 @@
+/* Espaço Humanamente Terapêutico: verde-azulado da logo e das artes */
+:root {
+  --brand: #3f7f72; --brand-strong: #3d7b6e; --brand-deep: #316359; --gold: #ecf2f1; --accent: #a9c5c0; --wine: #132522; --wine-deep: #0c1816;
+  --bg-1: #fcfdfd; --bg-2: #f6f9f9; --bg-3: #eff4f3; --bg-4: #3d7b6e; --bg-5: #376f64; --bg-6: #316359; --bg-7: #254b44;
+  --text: #222b29; --text-muted: #4e5f5c; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f7f7; --line: #f5f9f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/odonto-l-dra-luciana-batista/sitemap.xml

@@ -1,0 +1,9 @@
+/* Vânia Santos: sem logo pública, azul do quadro e das cadeiras do consultório */
+:root {
+  --brand: #3b5f7d; --brand-strong: #3b5f7d; --brand-deep: #304d65; --gold: #ebeff2; --accent: #a7b7c4; --wine: #121d26; --wine-deep: #0b1218;
+  --bg-1: #fcfdfd; --bg-2: #f6f8f9; --bg-3: #eef1f4; --bg-4: #3b5f7d; --bg-5: #365671; --bg-6: #304d65; --bg-7: #243b4d;
+  --text: #22272b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5f7; --line: #f5f7f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

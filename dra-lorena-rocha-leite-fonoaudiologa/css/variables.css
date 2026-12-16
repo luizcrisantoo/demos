@@ -1,0 +1,9 @@
+/* Dra. Lorena Rocha Leite: sem logo própria, verde-água e madeira das salas de atendimento */
+:root {
+  --brand: #2f7a7a; --brand-strong: #2f7a7a; --brand-deep: #256060; --gold: #eaf2f2; --accent: #a1c3c3; --wine: #102828; --wine-deep: #0a1919;
+  --bg-1: #fcfdfd; --bg-2: #f6f9f9; --bg-3: #edf4f4; --bg-4: #2f7a7a; --bg-5: #2a6d6d; --bg-6: #256060; --bg-7: #1b4646;
+  --text: #222b2b; --text-muted: #4e5f5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f7f7; --line: #f5f8f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Carlos Brayner: sem logo pública, rosa e madeira da sala de atendimento */
+:root {
+  --brand: #7a3f6b; --brand-strong: #793f6a; --brand-deep: #623355; --gold: #f2ecf0; --accent: #c3a9bc; --wine: #251320; --wine-deep: #180c14;
+  --bg-1: #fdfcfd; --bg-2: #f9f6f8; --bg-3: #f4eff2; --bg-4: #793f6a; --bg-5: #6e3960; --bg-6: #623355; --bg-7: #4b2741;
+  --text: #2b2229; --text-muted: #5f4e5b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3f6; --line: #f8f5f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

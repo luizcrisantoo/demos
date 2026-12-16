@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/dra-lorena-rocha-leite-fonoaudiologa/sitemap.xml

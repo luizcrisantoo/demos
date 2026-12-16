@@ -1,0 +1,9 @@
+/* Mariana Vieira: azul-petróleo da arte de atendimento on-line */
+:root {
+  --brand: #3f6475; --brand-strong: #3f6475; --brand-deep: #33505e; --gold: #ecf0f1; --accent: #a9b9c1; --wine: #141f24; --wine-deep: #0d1417;
+  --bg-1: #fcfdfd; --bg-2: #f6f8f9; --bg-3: #eff2f3; --bg-4: #3f6475; --bg-5: #395a6a; --bg-6: #33505e; --bg-7: #263c47;
+  --text: #22282b; --text-muted: #4e5a5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f7; --line: #f5f7f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

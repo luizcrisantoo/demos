@@ -1,0 +1,9 @@
+/* Bruna Caldas: sem logo ou foto pública, lilás neutro de psicologia */
+:root {
+  --brand: #5b4b7a; --brand-strong: #554672; --brand-deep: #45385c; --gold: #efedf2; --accent: #b5aec3; --wine: #1a1523; --wine-deep: #110d16;
+  --bg-1: #fdfcfd; --bg-2: #f8f7f9; --bg-3: #f1f0f4; --bg-4: #554672; --bg-5: #4d3f67; --bg-6: #45385c; --bg-7: #342a46;
+  --text: #25222b; --text-muted: #544e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f4f7; --line: #f7f6f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

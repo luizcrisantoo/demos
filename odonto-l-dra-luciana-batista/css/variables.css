@@ -1,0 +1,9 @@
+/* Odonto L: sem logo pública, azul e verde do painel do consultório */
+:root {
+  --brand: #2c6e8a; --brand-strong: #2c6e8a; --brand-deep: #23586f; --gold: #eaf0f3; --accent: #a0beca; --wine: #0f2129; --wine-deep: #0a151a;
+  --bg-1: #fcfdfd; --bg-2: #f6f8fa; --bg-3: #edf3f5; --bg-4: #2c6e8a; --bg-5: #28637c; --bg-6: #23586f; --bg-7: #1a4254;
+  --text: #22282b; --text-muted: #4e5a5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f6f8; --line: #f4f8f9;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

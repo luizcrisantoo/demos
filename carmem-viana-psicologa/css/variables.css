@@ -1,0 +1,9 @@
+/* Carmem Viana: sem logo pública, rosé da roupa e verde das plantas do consultório */
+:root {
+  --brand: #7d4f5c; --brand-strong: #704753; --brand-deep: #5a3943; --gold: #f2edef; --accent: #c4b0b6; --wine: #221619; --wine-deep: #160e10;
+  --bg-1: #fdfcfd; --bg-2: #f9f7f8; --bg-3: #f4f0f1; --bg-4: #704753; --bg-5: #65404b; --bg-6: #5a3943; --bg-7: #442b33;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f4f5; --line: #f8f6f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Carolina Calazans: azul e laranja da logo */
+:root {
+  --brand: #2e6496; --brand-strong: #2b5e8d; --brand-deep: #234c72; --gold: #eaf0f4; --accent: #a1b9d0; --wine: #0f1d29; --wine-deep: #0a121a;
+  --bg-1: #fcfdfd; --bg-2: #f6f8fa; --bg-3: #edf2f6; --bg-4: #2b5e8d; --bg-5: #275580; --bg-6: #234c72; --bg-7: #1b3a57;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f6f9; --line: #f5f7fa;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Marina Sobral: terracota e verde-sálvia da logo e das artes */
+:root {
+  --brand: #c2683f; --brand-strong: #8b4a2c; --brand-deep: #703c23; --gold: #f9f0ec; --accent: #e4bba9; --wine: #29170f; --wine-deep: #1a0f0a;
+  --bg-1: #fefdfc; --bg-2: #fcf8f6; --bg-3: #faf2ef; --bg-4: #8b4a2c; --bg-5: #7e4328; --bg-6: #703c23; --bg-7: #552d1b;
+  --text: #2b2522; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #fbf6f3; --line: #fcf7f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Dra. Maria Cecília: sem logo pública, vinho e branco que combinam com a foto */
+:root {
+  --brand: #7a3550; --brand-strong: #7a3550; --brand-deep: #612a40; --gold: #f2ebee; --accent: #c3a4b0; --wine: #27111a; --wine-deep: #190b11;
+  --bg-1: #fdfcfc; --bg-2: #f9f6f7; --bg-3: #f4eef0; --bg-4: #7a3550; --bg-5: #6e3048; --bg-6: #612a40; --bg-7: #481f30;
+  --text: #2b2225; --text-muted: #5f4e55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f3f4; --line: #f8f5f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Suely Monteiro: sem logo pública, marrom e bege das fotos do consultório */
+:root {
+  --brand: #5b4636; --brand-strong: #5b4636; --brand-deep: #453529; --gold: #efeceb; --accent: #b5aca5; --wine: #231b15; --wine-deep: #16110d;
+  --bg-1: #fdfcfc; --bg-2: #f8f7f6; --bg-3: #f1efee; --bg-4: #5b4636; --bg-5: #503e30; --bg-6: #453529; --bg-7: #2f241c;
+  --text: #2b2622; --text-muted: #5f564e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f4f3; --line: #f7f6f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

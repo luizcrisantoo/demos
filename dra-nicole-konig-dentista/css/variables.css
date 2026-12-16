@@ -1,0 +1,9 @@
+/* Dra. Nicole König: sem logo pública, azul do consultório */
+:root {
+  --brand: #2f5d73; --brand-strong: #2f5d73; --brand-deep: #25495a; --gold: #eaeff1; --accent: #a1b6c0; --wine: #102028; --wine-deep: #0a1419;
+  --bg-1: #fcfdfd; --bg-2: #f6f8f9; --bg-3: #edf1f3; --bg-4: #2f5d73; --bg-5: #2a5366; --bg-6: #25495a; --bg-7: #1b3441;
+  --text: #22282b; --text-muted: #4e5a5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5f7; --line: #f5f7f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

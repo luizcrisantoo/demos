@@ -1,0 +1,9 @@
+/* Ridere Odontologia: sem logo ou foto pública, azul-ardósia neutro de odontologia */
+:root {
+  --brand: #33475f; --brand-strong: #33475f; --brand-deep: #273648; --gold: #ebedef; --accent: #a3acb7; --wine: #141b25; --wine-deep: #0d1118;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #eeeff1; --bg-4: #33475f; --bg-5: #2d3f54; --bg-6: #273648; --bg-7: #1a2531;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f5; --line: #f5f6f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

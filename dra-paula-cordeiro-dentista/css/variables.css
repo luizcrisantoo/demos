@@ -1,0 +1,9 @@
+/* Dra. Paula Cordeiro: sem logo pública, verde-sálvia dos armários e azul do jaleco */
+:root {
+  --brand: #4f6b63; --brand-strong: #4e6a62; --brand-deep: #3f554f; --gold: #edf0ef; --accent: #b0bcb9; --wine: #18201e; --wine-deep: #0f1413;
+  --bg-1: #fcfdfd; --bg-2: #f7f8f8; --bg-3: #f0f2f2; --bg-4: #4e6a62; --bg-5: #466058; --bg-6: #3f554f; --bg-7: #30403c;
+  --text: #222b28; --text-muted: #4e5f5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f6f6; --line: #f6f8f7;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
