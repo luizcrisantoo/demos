@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/clystefer-santos-psicologo/sitemap.xml

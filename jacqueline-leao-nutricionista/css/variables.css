@@ -1,0 +1,9 @@
+/* Jacqueline Leão: verde-água das fotos do consultório */
+:root {
+  --brand: #2e7d6b; --brand-strong: #2e7d6b; --brand-deep: #246355; --gold: #eaf2f0; --accent: #a1c4bc; --wine: #0f2923; --wine-deep: #0a1a16;
+  --bg-1: #fcfdfd; --bg-2: #f6f9f8; --bg-3: #edf4f2; --bg-4: #2e7d6b; --bg-5: #297060; --bg-6: #246355; --bg-7: #1a493f;
+  --text: #222b29; --text-muted: #4e5f5b; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f7f6; --line: #f5f8f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

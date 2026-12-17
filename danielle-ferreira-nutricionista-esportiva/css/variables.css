@@ -1,0 +1,9 @@
+/* Instituto Nutrição Ativa: dourado e preto da logo da Danielle Ferreira */
+:root {
+  --brand: #a07a2c; --brand-strong: #906e28; --brand-deep: #745920; --gold: #f6f2ea; --accent: #d4c3a0; --wine: #29200f; --wine-deep: #1a140a;
+  --bg-1: #fefdfc; --bg-2: #fbf9f6; --bg-3: #f7f4ed; --bg-4: #906e28; --bg-5: #826424; --bg-6: #745920; --bg-7: #584418;
+  --text: #2b2822; --text-muted: #5f5a4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f7f2; --line: #faf8f4;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

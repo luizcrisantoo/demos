@@ -1,0 +1,9 @@
+/* Dr. Guilherme Sedícias: sem logo pública, grafite e branco */
+:root {
+  --brand: #3a3f47; --brand-strong: #3a3f47; --brand-deep: #2a2e33; --gold: #ebeced; --accent: #a6a9ac; --wine: #191b1f; --wine-deep: #101114;
+  --bg-1: #fcfcfc; --bg-2: #f6f6f7; --bg-3: #eeefef; --bg-4: #3a3f47; --bg-5: #32373d; --bg-6: #2a2e33; --bg-7: #1a1c1f;
+  --text: #22252a; --text-muted: #4e555f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f3f4; --line: #f5f5f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

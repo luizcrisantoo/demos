@@ -1,0 +1,9 @@
+/* Ana Paula Lacerda: verde da logo "ap" e das artes públicas */
+:root {
+  --brand: #1d5c3a; --brand-strong: #1d5c3a; --brand-deep: #144129; --gold: #e8efeb; --accent: #99b6a6; --wine: #0f291b; --wine-deep: #0a1a11;
+  --bg-1: #fcfdfc; --bg-2: #f5f8f6; --bg-3: #ecf1ee; --bg-4: #1d5c3a; --bg-5: #184e32; --bg-6: #144129; --bg-7: #0c2618;
+  --text: #222b26; --text-muted: #4e5f56; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f5f3; --line: #f4f7f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

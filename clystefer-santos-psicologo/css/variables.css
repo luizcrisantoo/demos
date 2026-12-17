@@ -1,0 +1,9 @@
+/* Clystefer Santos: sem logo pública, azul-ardósia neutro */
+:root {
+  --brand: #2f4a5c; --brand-strong: #2f4a5c; --brand-deep: #233744; --gold: #eaedef; --accent: #a1aeb6; --wine: #131e25; --wine-deep: #0c1318;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #edf0f1; --bg-4: #2f4a5c; --bg-5: #294050; --bg-6: #233744; --bg-7: #17242c;
+  --text: #22272b; --text-muted: #4e585f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f5; --line: #f5f6f7;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Dra. Sâmia Fernandes: dourado e bege da logo SF */
+:root {
+  --brand: #9a7433; --brand-strong: #8a682e; --brand-deep: #6f5425; --gold: #f5f1eb; --accent: #d2c0a3; --wine: #291f0f; --wine-deep: #1a140a;
+  --bg-1: #fdfdfc; --bg-2: #faf9f6; --bg-3: #f6f3ee; --bg-4: #8a682e; --bg-5: #7c5e2a; --bg-6: #6f5425; --bg-7: #54401c;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f7f3; --line: #faf8f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

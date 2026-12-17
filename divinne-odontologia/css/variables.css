@@ -1,0 +1,9 @@
+/* Divinne Odontologia: dourado e bege da logo */
+:root {
+  --brand: #a3804a; --brand-strong: #7e6339; --brand-deep: #65502e; --gold: #f6f2ed; --accent: #d6c6ae; --wine: #271e12; --wine-deep: #19130c;
+  --bg-1: #fefdfc; --bg-2: #fbf9f7; --bg-3: #f7f4f0; --bg-4: #7e6339; --bg-5: #725a34; --bg-6: #65502e; --bg-7: #4c3d23;
+  --text: #2b2722; --text-muted: #5f594e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f7f4; --line: #faf9f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

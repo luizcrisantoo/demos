@@ -1,0 +1,9 @@
+/* Dr. Rafael Anlicoara: sem logo pública, azul-marinho e branco */
+:root {
+  --brand: #1f3550; --brand-strong: #1f3550; --brand-deep: #152436; --gold: #e9ebee; --accent: #9aa4b0; --wine: #101b28; --wine-deep: #0a1119;
+  --bg-1: #fcfcfc; --bg-2: #f5f6f7; --bg-3: #eceef0; --bg-4: #1f3550; --bg-5: #1a2c43; --bg-6: #152436; --bg-7: #0b131c;
+  --text: #22262b; --text-muted: #4e565f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f3f4; --line: #f4f5f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

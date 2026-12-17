@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/ludmila-galindo-marcelo-gurgel-odontologia/sitemap.xml

@@ -1,0 +1,9 @@
+/* Dental Concept: marrom e nude da recepção e da logo */
+:root {
+  --brand: #8a6248; --brand-strong: #79563f; --brand-deep: #624533; --gold: #f3efed; --accent: #cab8ad; --wine: #251a13; --wine-deep: #18110c;
+  --bg-1: #fdfdfc; --bg-2: #faf8f7; --bg-3: #f5f2ef; --bg-4: #79563f; --bg-5: #6e4e39; --bg-6: #624533; --bg-7: #4b3427;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f4; --line: #f9f7f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

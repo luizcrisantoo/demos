@@ -1,0 +1,9 @@
+/* Dra. Janaína Hergert: rosa das fotos do consultório */
+:root {
+  --brand: #b04a6a; --brand-strong: #81364e; --brand-deep: #682b3f; --gold: #f7edf0; --accent: #dbaebc; --wine: #271118; --wine-deep: #190b0f;
+  --bg-1: #fefcfd; --bg-2: #fbf7f8; --bg-3: #f8f0f2; --bg-4: #81364e; --bg-5: #743046; --bg-6: #682b3f; --bg-7: #4f2130;
+  --text: #2b2225; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf4f6; --line: #fbf6f8;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

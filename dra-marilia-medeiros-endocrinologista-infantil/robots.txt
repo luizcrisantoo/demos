@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/dra-marilia-medeiros-endocrinologista-infantil/sitemap.xml

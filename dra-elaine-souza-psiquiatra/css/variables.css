@@ -1,0 +1,9 @@
+/* Dra. Elaine Souza: sem logo pública, tons de madeira e areia do consultório */
+:root {
+  --brand: #7a5c4f; --brand-strong: #6f5448; --brand-deep: #59443a; --gold: #f2efed; --accent: #c3b6b0; --wine: #221a16; --wine-deep: #16110e;
+  --bg-1: #fdfdfc; --bg-2: #f9f8f7; --bg-3: #f4f1f0; --bg-4: #6f5448; --bg-5: #644c41; --bg-6: #59443a; --bg-7: #43332c;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f5f4; --line: #f8f7f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

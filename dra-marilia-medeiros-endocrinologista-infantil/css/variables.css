@@ -1,0 +1,9 @@
+/* Dra. Marília Medeiros: sem logo pública, azul suave do consultório */
+:root {
+  --brand: #3f6f8f; --brand-strong: #38637f; --brand-deep: #2d5066; --gold: #ecf1f4; --accent: #a9becd; --wine: #111e27; --wine-deep: #0b1319;
+  --bg-1: #fcfdfd; --bg-2: #f6f9fa; --bg-3: #eff3f5; --bg-4: #38637f; --bg-5: #335a72; --bg-6: #2d5066; --bg-7: #223d4d;
+  --text: #22272b; --text-muted: #4e585f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f8; --line: #f5f8f9;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
