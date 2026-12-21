@@ -63,13 +63,13 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | jeane-morais-nutri | Jeane Morais · ficha 209 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jeane-morais-nutri/) | |
 | milene-magalhaes-psicologa | Milene Magalhães · ficha 210 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/milene-magalhaes-psicologa/) | |
 | livia-siqueira-nutri | Lívia Siqueira Moura · ficha 211 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/livia-siqueira-nutri/) | |
-| manzi-studio-odontologico | Manzi Studio Odontológico · ficha 212 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/manzi-studio-odontologico/) | |
-| lais-pimentel-nutri | Lais Pimentel · ficha 213 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lais-pimentel-nutri/) | |
-| mirella-castelo-branco-fono | Mirella Castelo Branco · ficha 214 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mirella-castelo-branco-fono/) | |
-| meg-martins-nutri | Meg Martins · ficha 215 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/meg-martins-nutri/) | |
-| fernanda-quintino-nutri | Fernanda Quintino · ficha 216 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-quintino-nutri/) | |
-| larissa-almeida-nutri | Larissa Almeida · ficha 217 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/larissa-almeida-nutri/) | |
-| cyntia-guimaraes-psicopedagoga | Cyntia Guimarães · ficha 218 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cyntia-guimaraes-psicopedagoga/) | |
+| manzi-studio-odontologico | Manzi Studio Odontológico · ficha 212 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/manzi-studio-odontologico/) | enviada |
+| lais-pimentel-nutri | Lais Pimentel · ficha 213 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lais-pimentel-nutri/) | enviada |
+| mirella-castelo-branco-fono | Mirella Castelo Branco · ficha 214 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mirella-castelo-branco-fono/) | enviada |
+| meg-martins-nutri | Meg Martins · ficha 215 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/meg-martins-nutri/) | enviada |
+| fernanda-quintino-nutri | Fernanda Quintino · ficha 216 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-quintino-nutri/) | enviada |
+| larissa-almeida-nutri | Larissa Almeida · ficha 217 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/larissa-almeida-nutri/) | enviada |
+| cyntia-guimaraes-psicopedagoga | Cyntia Guimarães · ficha 218 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cyntia-guimaraes-psicopedagoga/) | enviada |
 | luciana-cidrim-fono | Luciana Cidrim · ficha 219 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-cidrim-fono/) | |
 | helisa-marques-nutri | Helisa Marques · ficha 220 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/helisa-marques-nutri/) | |
 | ronney-andrade-dentista | Dr. Ronney Andrade · ficha 221 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ronney-andrade-dentista/) | enviada |
@@ -78,12 +78,12 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | robson-jesus-neuropsicologo | Robson Pereira de Jesus · ficha 224 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/robson-jesus-neuropsicologo/) | respondeu |
 | ana-costa-nutri | Ana Costa · ficha 225 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ana-costa-nutri/) | enviada |
 | pl-odontologia | P & L Odontologia · ficha 227 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/pl-odontologia/) | enviada |
-| ernestina-gueiros-dentista | Dra. Ernestina Gueiros · ficha 228 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ernestina-gueiros-dentista/) | |
-| carla-pires-fono | Carla Pires Viana · ficha 229 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/carla-pires-fono/) | |
-| afonso-baltar-ginecologista | Dr. Afonso Baltar · ficha 230 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/afonso-baltar-ginecologista/) | |
-| marcia-amaral-psicologa | Márcia Amaral · ficha 231 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-amaral-psicologa/) | |
-| adrilene-cavalcanti-nutri | Adrilene Cavalcanti · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/adrilene-cavalcanti-nutri/) | |
-| yasmin-clarice-nutri-infantil | Yasmin Clarice · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/yasmin-clarice-nutri-infantil/) | |
+| ernestina-gueiros-dentista | Dra. Ernestina Gueiros · ficha 228 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ernestina-gueiros-dentista/) | enviada |
+| carla-pires-fono | Carla Pires Viana · ficha 229 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/carla-pires-fono/) | enviada |
+| afonso-baltar-ginecologista | Dr. Afonso Baltar · ficha 230 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/afonso-baltar-ginecologista/) | enviada |
+| marcia-amaral-psicologa | Márcia Amaral · ficha 231 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-amaral-psicologa/) | enviada |
+| adrilene-cavalcanti-nutri | Adrilene Cavalcanti · ficha 232 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/adrilene-cavalcanti-nutri/) | enviada |
+| yasmin-clarice-nutri-infantil | Yasmin Clarice · ficha 233 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/yasmin-clarice-nutri-infantil/) | enviada |
 | jeane-morais-nutricionista | Jeane Morais · ficha 209 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jeane-morais-nutricionista/) | |
 | milene-magalhaes-neuropsicologa | Milene Magalhães · ficha 210 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/milene-magalhaes-neuropsicologa/) | |
 | livia-siqueira-moura-nutricionista | Lívia Siqueira Moura · ficha 211 | 10/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/livia-siqueira-moura-nutricionista/) | |
@@ -119,19 +119,19 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-isa-carvalho-psicanalista | Dra. Isa Carvalho · ficha 243 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-isa-carvalho-psicanalista/) | |
 | thalita-ferreira-nutricionista | Thalita Ferreira · ficha 244 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/thalita-ferreira-nutricionista/) | descartada |
 | amare-consultorio-odontologico | Amare Consultório Odontológico · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/amare-consultorio-odontologico/) | enviada |
-| dra-maria-eduarda-tenorio-geriatra | Dra. Maria Eduarda Tenório · ficha 239 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-eduarda-tenorio-geriatra/) | |
-| dra-giovana-veloso-ginecologista | Dra. Giovana Veloso · ficha 246 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-giovana-veloso-ginecologista/) | |
+| dra-maria-eduarda-tenorio-geriatra | Dra. Maria Eduarda Tenório · ficha 239 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-eduarda-tenorio-geriatra/) | enviada |
+| dra-giovana-veloso-ginecologista | Dra. Giovana Veloso · ficha 246 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-giovana-veloso-ginecologista/) | descartada |
 | lucas-maia-nutricionista | Lucas Maia · ficha 247 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lucas-maia-nutricionista/) | enviada |
 | vithara-odontologia | Vithara Odontologia · ficha 248 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/vithara-odontologia/) | enviada |
 | dra-margarida-lopes-dentista | Dra. Margarida Lopes · ficha 249 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-margarida-lopes-dentista/) | enviada |
 | alda-batista-psicologa | Alda Batista · ficha 250 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alda-batista-psicologa/) | enviada |
 | clinica-aldo-erika-bezerra | Clínica Aldo & Erika Bezerra · ficha 252 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-aldo-erika-bezerra/) | enviada |
-| sarah-nelo-nutricionista | Sarah Nelo · ficha 253 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sarah-nelo-nutricionista/) | |
-| dra-flavia-alcantara-dentista | Dra. Flávia Alcântara · ficha 254 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-flavia-alcantara-dentista/) | |
-| andre-nascimento-nutri | André Nascimento · ficha 256 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-nascimento-nutri/) | |
-| viviane-moura-psicologa | Viviane Moura · ficha 257 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viviane-moura-psicologa/) | |
-| marina-dubeux-psicologa | Marina Dubeux · ficha 258 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-dubeux-psicologa/) | |
-| alexsandra-santos-psicologa | Alexsandra Santos · ficha 259 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alexsandra-santos-psicologa/) | |
+| sarah-nelo-nutricionista | Sarah Nelo · ficha 253 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sarah-nelo-nutricionista/) | enviada |
+| dra-flavia-alcantara-dentista | Dra. Flávia Alcântara · ficha 254 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-flavia-alcantara-dentista/) | enviada |
+| andre-nascimento-nutri | André Nascimento · ficha 256 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-nascimento-nutri/) | enviada |
+| viviane-moura-psicologa | Viviane Moura · ficha 257 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viviane-moura-psicologa/) | enviada |
+| marina-dubeux-psicologa | Marina Dubeux · ficha 258 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-dubeux-psicologa/) | enviada |
+| alexsandra-santos-psicologa | Alexsandra Santos · ficha 259 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alexsandra-santos-psicologa/) | enviada |
 | edivania-melo-psicologa | Edivania Melo · ficha 202 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/edivania-melo-psicologa/) | |
 | dr-andre-gomes-implantodontia | Dr. André Gomes · ficha 242 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-andre-gomes-implantodontia/) | |
 | dra-luciana-batista-dentista | Dra. Luciana Batista (Odonto L) · ficha 243 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-luciana-batista-dentista/) | |
@@ -146,11 +146,11 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | alane-pinheiro-psicologa | Alane Pinheiro · ficha 245 | 11/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/alane-pinheiro-psicologa/) | |
 | dra-daniela-gomes-dentista | Dra. Daniela Gomes · ficha 260 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-daniela-gomes-dentista/) | respondeu |
 | odontocare-danielle-farias | Odontocare Danielle Farias · ficha 261 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/odontocare-danielle-farias/) | enviada |
-| janaina-geronimo-psicologa | Janaina Geronimo · ficha 262 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/janaina-geronimo-psicologa/) | |
-| marcia-morais-psicologa | Márcia Morais · ficha 263 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-morais-psicologa/) | |
-| gisele-campos-psicologa | Gisele Campos · ficha 264 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/gisele-campos-psicologa/) | |
-| camila-clemente-psicologa | Camila Clemente · ficha 265 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/camila-clemente-psicologa/) | |
-| icon-odontologia-integrada | ICON Odontologia Integrada · ficha 266 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/icon-odontologia-integrada/) | |
+| janaina-geronimo-psicologa | Janaina Geronimo · ficha 262 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/janaina-geronimo-psicologa/) | enviada |
+| marcia-morais-psicologa | Márcia Morais · ficha 263 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcia-morais-psicologa/) | enviada |
+| gisele-campos-psicologa | Gisele Campos · ficha 264 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/gisele-campos-psicologa/) | enviada |
+| camila-clemente-psicologa | Camila Clemente · ficha 265 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/camila-clemente-psicologa/) | descartada |
+| icon-odontologia-integrada | ICON Odontologia Integrada · ficha 266 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/icon-odontologia-integrada/) | enviada |
 | clinica-dr-odonto | Clínica DR Odonto · ficha 267 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-dr-odonto/) | enviada |
 | dra-elaine-teixeira-dentista | Dra. Elaine Teixeira · ficha 268 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-elaine-teixeira-dentista/) | enviada |
 | marcella-marques-nutricionista | Marcella Marques · ficha 269 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marcella-marques-nutricionista/) | respondeu |
