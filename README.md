@@ -168,7 +168,7 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-roberta-teobaldo-dentista | Dra. Roberta Teobaldo · ficha 283 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-roberta-teobaldo-dentista/) | descartada |
 | andre-vasconcelos-odontologia | André Vasconcelos Odontologia · ficha 284 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/andre-vasconcelos-odontologia/) | enviada |
 | cassius-francisco-psicologo | Cassius Francisco · ficha 285 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cassius-francisco-psicologo/) | enviada |
-| jessica-bezerra-psicologa | Jéssica Bezerra · ficha 286 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jessica-bezerra-psicologa/) | |
+| jessica-bezerra-psicologa | Jéssica Bezerra · ficha 286 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jessica-bezerra-psicologa/) | enviada |
 | dental-unic-parnamirim | Dental Unic · ficha 277 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dental-unic-parnamirim/) | enviada |
 | dra-valma-gondim-dentista | Dra. Valma Gondim · ficha 278 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-valma-gondim-dentista/) | enviada |
 | dra-diana-campos-clinica-geral | Dra. Diana Campos · ficha 287 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-diana-campos-clinica-geral/) | enviada |
@@ -176,16 +176,16 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-girllayne-leite-dentista | Dra. Girllayne Leite · ficha 289 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-girllayne-leite-dentista/) | respondeu |
 | figueiroa-odontologia | Figueirôa Odontologia · ficha 290 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/figueiroa-odontologia/) | enviada |
 | dra-gabrielly-didier-dentista | Dra. Gabrielly Didier · ficha 291 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-gabrielly-didier-dentista/) | enviada |
-| dra-keylla-marinho-dentista | Dra. Keylla Marinho · ficha 292 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-keylla-marinho-dentista/) | |
-| pronto-sorriso-odontologia | Pronto Sorriso Odontologia · ficha 293 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/pronto-sorriso-odontologia/) | |
-| dr-tiago-duarte-dentista | Dr. Tiago Duarte · ficha 294 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-tiago-duarte-dentista/) | |
-| orto-e-cia-odontologia | Consultório Orto&Cia · ficha 295 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/orto-e-cia-odontologia/) | |
-| viver-sorrindo-odonto | Clínica Viver Sorrindo · ficha 296 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viver-sorrindo-odonto/) | |
-| chris-silva-psicologa | Psicóloga Chris Silva · ficha 297 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/chris-silva-psicologa/) | |
-| dra-fernanda-vera-cavalcanti-dentista | Dra. Fernanda Vera Cavalcanti · ficha 298 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-fernanda-vera-cavalcanti-dentista/) | |
+| dra-keylla-marinho-dentista | Dra. Keylla Marinho · ficha 292 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-keylla-marinho-dentista/) | enviada |
+| pronto-sorriso-odontologia | Pronto Sorriso Odontologia · ficha 293 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/pronto-sorriso-odontologia/) | enviada |
+| dr-tiago-duarte-dentista | Dr. Tiago Duarte · ficha 294 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-tiago-duarte-dentista/) | enviada |
+| orto-e-cia-odontologia | Consultório Orto&Cia · ficha 295 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/orto-e-cia-odontologia/) | enviada |
+| viver-sorrindo-odonto | Clínica Viver Sorrindo · ficha 296 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viver-sorrindo-odonto/) | enviada |
+| chris-silva-psicologa | Psicóloga Chris Silva · ficha 297 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/chris-silva-psicologa/) | enviada |
+| dra-fernanda-vera-cavalcanti-dentista | Dra. Fernanda Vera Cavalcanti · ficha 298 | 14/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-fernanda-vera-cavalcanti-dentista/) | enviada |
 | bruna-barbosa-terapeuta-ocupacional | Bruna Barbosa · ficha 313 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/bruna-barbosa-terapeuta-ocupacional/) | |
 | marina-sobral-psicopedagoga | Marina Sobral · ficha 314 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/marina-sobral-psicopedagoga/) | respondeu |
-| dra-fernanda-lima-endodontia | Dra. Fernanda Lima · ficha 319 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-fernanda-lima-endodontia/) | |
+| dra-fernanda-lima-endodontia | Dra. Fernanda Lima · ficha 319 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-fernanda-lima-endodontia/) | enviada |
 | dra-nicole-konig-dentista | Dra. Nicole König · ficha 299 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-nicole-konig-dentista/) | enviada |
 | carlos-brayner-psicologo | Carlos Brayner · ficha 300 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/carlos-brayner-psicologo/) | enviada |
 | odonto-l-dra-luciana-batista | Odonto L (Dra. Luciana Batista) · ficha 301 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/odonto-l-dra-luciana-batista/) | enviada |
@@ -195,32 +195,32 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | tiago-ribeiro-psicologo | Tiago Ribeiro · ficha 306 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/tiago-ribeiro-psicologo/) | respondeu |
 | dra-camilla-paiva-dentista | Dra. Camilla Paiva · ficha 307 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-camilla-paiva-dentista/) | enviada |
 | mariana-vieira-psicologa | Mariana Vieira · ficha 308 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/mariana-vieira-psicologa/) | enviada |
-| espaco-humanamente-terapeutico | Espaço Humanamente Terapêutico · ficha 309 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/espaco-humanamente-terapeutico/) | |
+| espaco-humanamente-terapeutico | Espaço Humanamente Terapêutico · ficha 309 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/espaco-humanamente-terapeutico/) | enviada |
 | ridere-odontologia | Ridere Odontologia · ficha 310 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ridere-odontologia/) | enviada |
 | suely-monteiro-odontologia | Suely Monteiro Odontologia · ficha 311 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/suely-monteiro-odontologia/) | enviada |
-| dra-lorena-rocha-leite-fonoaudiologa | Dra. Lorena Rocha Leite · ficha 312 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-lorena-rocha-leite-fonoaudiologa/) | |
+| dra-lorena-rocha-leite-fonoaudiologa | Dra. Lorena Rocha Leite · ficha 312 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-lorena-rocha-leite-fonoaudiologa/) | enviada |
 | vania-santos-psicologa | Vânia Santos · ficha 315 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/vania-santos-psicologa/) | descartada |
 | dra-paula-cordeiro-dentista | Dra. Paula Cordeiro · ficha 316 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-paula-cordeiro-dentista/) | enviada |
 | dra-cristiane-araujo-dentista | Dra. Cristiane Araújo · ficha 317 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-cristiane-araujo-dentista/) | enviada |
 | dra-maria-cecilia-azevedo-ginecologista | Dra. Maria Cecília Mac Dowell · ficha 321 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-cecilia-azevedo-ginecologista/) | respondeu |
 | kassyane-veloso-psicologa | Kassyane Veloso · ficha 322 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/kassyane-veloso-psicologa/) | enviada |
 | bruna-caldas-psicologa | Bruna Caldas · ficha 323 | 16/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/bruna-caldas-psicologa/) | |
-| dra-elaine-souza-psiquiatra | Dra. Elaine Souza · ficha 337 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-elaine-souza-psiquiatra/) | |
-| dra-aline-pimentel-psiquiatra | Dra. Aline Pimentel · ficha 338 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-aline-pimentel-psiquiatra/) | |
+| dra-elaine-souza-psiquiatra | Dra. Elaine Souza · ficha 337 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-elaine-souza-psiquiatra/) | enviada |
+| dra-aline-pimentel-psiquiatra | Dra. Aline Pimentel · ficha 338 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-aline-pimentel-psiquiatra/) | enviada |
 | matias-odontologia-avancada | Matias Odontologia Avançada · ficha 324 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/matias-odontologia-avancada/) | enviada |
 | ana-paula-lacerda-nutricionista | Ana Paula Lacerda · ficha 325 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ana-paula-lacerda-nutricionista/) | enviada |
 | jacqueline-leao-nutricionista | Jacqueline Leão · ficha 326 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/jacqueline-leao-nutricionista/) | enviada |
 | flavia-rios-psicologa | Flávia Rios · ficha 327 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/flavia-rios-psicologa/) | enviada |
 | daniela-leal-psicologa | Daniela Leal · ficha 329 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/daniela-leal-psicologa/) | enviada |
 | dr-marfran-reis-urologista | Dr. Marfran Reis · ficha 330 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-marfran-reis-urologista/) | enviada |
-| dra-marilia-medeiros-endocrinologista-infantil | Dra. Marília Medeiros · ficha 331 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-marilia-medeiros-endocrinologista-infantil/) | |
+| dra-marilia-medeiros-endocrinologista-infantil | Dra. Marília Medeiros · ficha 331 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-marilia-medeiros-endocrinologista-infantil/) | enviada |
 | dra-samia-fernandes-gastroenterologista | Dra. Sâmia Fernandes · ficha 333 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-samia-fernandes-gastroenterologista/) | |
-| lumiere-studio-odontologico | Lumière Studio Odontológico · ficha 334 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lumiere-studio-odontologico/) | |
+| lumiere-studio-odontologico | Lumière Studio Odontológico · ficha 334 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lumiere-studio-odontologico/) | enviada |
 | dental-concept-odontologia | Dental Concept · ficha 335 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dental-concept-odontologia/) | |
-| danielle-ferreira-nutricionista-esportiva | Instituto Nutrição Ativa (Danielle Ferreira) · ficha 336 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/danielle-ferreira-nutricionista-esportiva/) | |
-| dra-janaina-hergert-dentista | Dra. Janaína Hergert · ficha 339 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-janaina-hergert-dentista/) | |
-| dr-guilherme-sedicias-cirurgiao-plastico | Dr. Guilherme Sedícias · ficha 344 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-guilherme-sedicias-cirurgiao-plastico/) | |
-| dr-rafael-anlicoara-cirurgiao-plastico | Dr. Rafael Anlicoara · ficha 345 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-rafael-anlicoara-cirurgiao-plastico/) | |
-| ludmila-galindo-marcelo-gurgel-odontologia | Ludmila Galindo & Marcelo Gurgel · ficha 346 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ludmila-galindo-marcelo-gurgel-odontologia/) | |
-| divinne-odontologia | Divinne Odontologia · ficha 347 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/divinne-odontologia/) | |
-| clystefer-santos-psicologo | Clystefer Santos · ficha 348 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clystefer-santos-psicologo/) | |
+| danielle-ferreira-nutricionista-esportiva | Instituto Nutrição Ativa (Danielle Ferreira) · ficha 336 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/danielle-ferreira-nutricionista-esportiva/) | enviada |
+| dra-janaina-hergert-dentista | Dra. Janaína Hergert · ficha 339 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-janaina-hergert-dentista/) | enviada |
+| dr-guilherme-sedicias-cirurgiao-plastico | Dr. Guilherme Sedícias · ficha 344 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-guilherme-sedicias-cirurgiao-plastico/) | enviada |
+| dr-rafael-anlicoara-cirurgiao-plastico | Dr. Rafael Anlicoara · ficha 345 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-rafael-anlicoara-cirurgiao-plastico/) | enviada |
+| ludmila-galindo-marcelo-gurgel-odontologia | Ludmila Galindo & Marcelo Gurgel · ficha 346 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ludmila-galindo-marcelo-gurgel-odontologia/) | enviada |
+| divinne-odontologia | Divinne Odontologia · ficha 347 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/divinne-odontologia/) | enviada |
+| clystefer-santos-psicologo | Clystefer Santos · ficha 348 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clystefer-santos-psicologo/) | enviada |
