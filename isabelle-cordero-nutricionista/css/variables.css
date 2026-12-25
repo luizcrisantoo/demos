@@ -1,0 +1,9 @@
+/* Isabelle Cordero: sem logo pública, azul royal da foto de perfil */
+:root {
+  --brand: #1f4f9a; --brand-strong: #1f4e99; --brand-deep: #193f7b; --gold: #e9edf5; --accent: #9ab0d2; --wine: #0f1929; --wine-deep: #0a101a;
+  --bg-1: #fcfcfd; --bg-2: #f5f7fa; --bg-3: #ecf0f6; --bg-4: #1f4e99; --bg-5: #1c468a; --bg-6: #193f7b; --bg-7: #13305d;
+  --text: #22252b; --text-muted: #4e555f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f4f9; --line: #f4f6fa;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

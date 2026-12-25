@@ -1,0 +1,9 @@
+/* Odontobeta: vinho e branco da parede da recepção com a logo */
+:root {
+  --brand: #6b2d45; --brand-strong: #6b2d45; --brand-deep: #522235; --gold: #f0eaec; --accent: #bca1ab; --wine: #271119; --wine-deep: #190b10;
+  --bg-1: #fdfcfc; --bg-2: #f8f6f7; --bg-3: #f2edef; --bg-4: #6b2d45; --bg-5: #5e283d; --bg-6: #522235; --bg-7: #391825;
+  --text: #2b2225; --text-muted: #5f4e55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f2f4; --line: #f8f4f6;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

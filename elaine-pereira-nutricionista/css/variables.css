@@ -1,0 +1,9 @@
+/* Elaine Pereira: sem logo pública, lilás dos óculos e tons neutros */
+:root {
+  --brand: #5b4b8a; --brand-strong: #4e4177; --brand-deep: #3f3460; --gold: #efedf3; --accent: #b5aeca; --wine: #181424; --wine-deep: #0f0d17;
+  --bg-1: #fdfcfd; --bg-2: #f8f7fa; --bg-3: #f1f0f5; --bg-4: #4e4177; --bg-5: #463a6c; --bg-6: #3f3460; --bg-7: #302749;
+  --text: #24222b; --text-muted: #524e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f4f8; --line: #f7f6f9;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Dra. Luíza Andrade: sem logo nem foto pública, azul-ardósia sóbrio */
+:root {
+  --brand: #3f4f6b; --brand-strong: #3f4f6b; --brand-deep: #323e55; --gold: #ecedf0; --accent: #a9b0bc; --wine: #151a23; --wine-deep: #0d1116;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f8; --bg-3: #eff0f2; --bg-4: #3f4f6b; --bg-5: #384660; --bg-6: #323e55; --bg-7: #252e3f;
+  --text: #22252b; --text-muted: #4e545f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f6; --line: #f5f6f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

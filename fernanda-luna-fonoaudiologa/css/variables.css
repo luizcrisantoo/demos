@@ -1,0 +1,9 @@
+/* Fernanda Luna: sem logo pública, azul claro do jaleco e da sala */
+:root {
+  --brand: #3d6a8a; --brand-strong: #38627f; --brand-deep: #2d4f66; --gold: #ecf0f3; --accent: #a8bcca; --wine: #111e27; --wine-deep: #0b1319;
+  --bg-1: #fcfdfd; --bg-2: #f6f8fa; --bg-3: #eff2f5; --bg-4: #38627f; --bg-5: #335872; --bg-6: #2d4f66; --bg-7: #223c4d;
+  --text: #22272b; --text-muted: #4e585f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f8; --line: #f5f8f9;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

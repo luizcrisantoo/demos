@@ -1,0 +1,9 @@
+/* Letícia Lima: terracota da almofada e tons de areia do consultório */
+:root {
+  --brand: #9a5a32; --brand-strong: #8b512d; --brand-deep: #704124; --gold: #f5eeeb; --accent: #d2b5a3; --wine: #29190f; --wine-deep: #1a100a;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f6f1ee; --bg-4: #8b512d; --bg-5: #7e4928; --bg-6: #704124; --bg-7: #55311b;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5f3; --line: #faf7f5;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

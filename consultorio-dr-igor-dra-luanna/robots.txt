@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/consultorio-dr-igor-dra-luanna/sitemap.xml

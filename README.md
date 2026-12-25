@@ -224,3 +224,16 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | ludmila-galindo-marcelo-gurgel-odontologia | Ludmila Galindo & Marcelo Gurgel · ficha 346 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/ludmila-galindo-marcelo-gurgel-odontologia/) | enviada |
 | divinne-odontologia | Divinne Odontologia · ficha 347 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/divinne-odontologia/) | enviada |
 | clystefer-santos-psicologo | Clystefer Santos · ficha 348 | 17/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clystefer-santos-psicologo/) | enviada |
+| dr-fernando-de-souza-leao-otorrino | Dr. Fernando de Souza Leão · ficha 350 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-fernando-de-souza-leao-otorrino/) | |
+| patricia-pimentel-nutricionista | Patrícia Pimentel · ficha 353 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/patricia-pimentel-nutricionista/) | |
+| leticia-lima-psicologa | Letícia Lima · ficha 357 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/leticia-lima-psicologa/) | |
+| dra-renata-sa-ginecologista | Dra. Renata Sá · ficha 349 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-renata-sa-ginecologista/) | |
+| fernanda-luna-fonoaudiologa | Fernanda Luna · ficha 351 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-luna-fonoaudiologa/) | |
+| odontobeta-afogados | Odontobeta · ficha 352 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/odontobeta-afogados/) | |
+| elaine-pereira-nutricionista | Elaine Pereira · ficha 354 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/elaine-pereira-nutricionista/) | |
+| dra-luiza-andrade-psiquiatra | Dra. Luíza Andrade · ficha 355 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-luiza-andrade-psiquiatra/) | |
+| consultorio-dr-igor-dra-luanna | Consultório Dr. Igor e Dra. Luanna · ficha 356 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/consultorio-dr-igor-dra-luanna/) | |
+| isabelle-cordero-nutricionista | Isabelle Cordero · ficha 358 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/isabelle-cordero-nutricionista/) | |
+| dra-nathalia-prado-endodontia | Dra. Nathália Prado · ficha 359 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-nathalia-prado-endodontia/) | |
+| eddlym-franklim-nutricionista | Eddlym Franklim · ficha 360 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/eddlym-franklim-nutricionista/) | |
+| falei-de-voce-na-terapia | Falei de você na terapia · ficha 361 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/falei-de-voce-na-terapia/) | |

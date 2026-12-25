@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/dr-fernando-de-souza-leao-otorrino/sitemap.xml

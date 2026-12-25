@@ -1,0 +1,9 @@
+/* Falei de você na terapia: sem logo nem foto pública, lavanda acolhedora */
+:root {
+  --brand: #6a4f86; --brand-strong: #5b4474; --brand-deep: #49375d; --gold: #f0edf3; --accent: #bcb0c9; --wine: #1c1523; --wine-deep: #120d16;
+  --bg-1: #fdfcfd; --bg-2: #f8f7fa; --bg-3: #f2f0f5; --bg-4: #5b4474; --bg-5: #523e68; --bg-6: #49375d; --bg-7: #372a47;
+  --text: #26222b; --text-muted: #574e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f4f8; --line: #f8f6f9;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
