@@ -1,0 +1,9 @@
+/* Eterna Dermatologista: sem logo nem foto pública, rosé terroso */
+:root {
+  --brand: #8a5a5a; --brand-strong: #6f4848; --brand-deep: #593a3a; --gold: #f3eeee; --accent: #cab5b5; --wine: #221616; --wine-deep: #160e0e;
+  --bg-1: #fdfdfd; --bg-2: #faf8f8; --bg-3: #f5f1f1; --bg-4: #6f4848; --bg-5: #644141; --bg-6: #593a3a; --bg-7: #432c2c;
+  --text: #2b2222; --text-muted: #5f4e4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f5f5; --line: #f9f7f7;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

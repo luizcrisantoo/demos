@@ -237,3 +237,6 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dra-nathalia-prado-endodontia | Dra. Nathália Prado · ficha 359 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-nathalia-prado-endodontia/) | |
 | eddlym-franklim-nutricionista | Eddlym Franklim · ficha 360 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/eddlym-franklim-nutricionista/) | |
 | falei-de-voce-na-terapia | Falei de você na terapia · ficha 361 | 25/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/falei-de-voce-na-terapia/) | |
+| dra-juliana-souto-maior-dentista | Dra. Juliana Souto Maior · ficha 362 | 28/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-juliana-souto-maior-dentista/) | |
+| dra-tereza-neuma-wanderley-ginecologista | Dra. Tereza Neuma Conrado Wanderley · ficha 363 | 28/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-tereza-neuma-wanderley-ginecologista/) | |
+| eterna-dermatologista-boa-viagem | Eterna Dermatologista · ficha 364 | 28/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/eterna-dermatologista-boa-viagem/) | |

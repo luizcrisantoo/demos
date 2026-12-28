@@ -1,0 +1,9 @@
+/* Dra. Juliana Souto Maior: madeira, bege e branco do consultório */
+:root {
+  --brand: #7a5a40; --brand-strong: #78593f; --brand-deep: #614833; --gold: #f2eeec; --accent: #c3b5a9; --wine: #251b13; --wine-deep: #18110c;
+  --bg-1: #fdfdfc; --bg-2: #f9f8f6; --bg-3: #f4f1ef; --bg-4: #78593f; --bg-5: #6c5039; --bg-6: #614833; --bg-7: #4a3727;
+  --text: #2b2622; --text-muted: #5f564e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f5f4; --line: #f8f7f5;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
