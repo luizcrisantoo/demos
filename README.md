@@ -263,3 +263,12 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | vila-odonto-marcia-soares | Vila Odonto Odontologia Marcia Soares · ficha 384 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/vila-odonto-marcia-soares/) | |
 | dra-isabel-cristina-lima-mastologista | Dra. Isabel Cristina Lima · ficha 386 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-isabel-cristina-lima-mastologista/) | |
 | psicologo-diego-daniel-souza | Diego Daniel Souza · ficha 389 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologo-diego-daniel-souza/) | |
+| dr-jozildo-souza-ginecologista | Dr. Jozildo Souza · ficha 391 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-jozildo-souza-ginecologista/) | |
+| instituto-cm-odontologia | Instituto CM · ficha 396 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/instituto-cm-odontologia/) | |
+| clindoor-nucleo-odontologico | Núcleo Odontológico Clindoor · ficha 398 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clindoor-nucleo-odontologico/) | |
+| dra-mayara-vasconcelos-cardiologista | Dra. Mayara Vasconcelos · ficha 390 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mayara-vasconcelos-cardiologista/) | |
+| rafaela-frazao-nutricionista | Rafaela Frazão · ficha 393 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/rafaela-frazao-nutricionista/) | |
+| dra-maria-carolina-pires-alergista | Dra. Maria Carolina Pires · ficha 394 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-carolina-pires-alergista/) | |
+| dr-samuel-jacobs-dentista | Dr. Samuel Jacobs · ficha 400 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-samuel-jacobs-dentista/) | |
+| sorriso-clinic-dentista-imbiribeira | Sorriso Clinic · ficha 401 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorriso-clinic-dentista-imbiribeira/) | |
+| dr-felipe-poli-neuropediatra | Dr. Felipe Poli · ficha 402 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-felipe-poli-neuropediatra/) | |

@@ -1,0 +1,9 @@
+/* Dr. Jozildo Souza: vinho e rosa do bordado do jaleco */
+:root {
+  --brand: #7a2945; --brand-strong: #7a2945; --brand-deep: #5f2036; --gold: #f2eaec; --accent: #c39fab; --wine: #290f18; --wine-deep: #1a0a0f;
+  --bg-1: #fdfcfc; --bg-2: #f9f5f7; --bg-3: #f4edef; --bg-4: #7a2945; --bg-5: #6d243d; --bg-6: #5f2036; --bg-7: #441727;
+  --text: #2b2225; --text-muted: #5f4e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f2f4; --line: #f8f4f6;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

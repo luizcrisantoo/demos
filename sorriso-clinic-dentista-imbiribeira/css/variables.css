@@ -1,0 +1,9 @@
+/* Sorriso Clinic: sem logo nem foto pública, azul odontológico */
+:root {
+  --brand: #1d6fa3; --brand-strong: #1c6a9c; --brand-deep: #17557e; --gold: #e8f1f6; --accent: #99bed6; --wine: #0f1f29; --wine-deep: #0a141a;
+  --bg-1: #fcfdfe; --bg-2: #f5f9fb; --bg-3: #ecf3f7; --bg-4: #1c6a9c; --bg-5: #1a608d; --bg-6: #17557e; --bg-7: #114160;
+  --text: #22272b; --text-muted: #4e595f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f6f9; --line: #f4f8fa;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

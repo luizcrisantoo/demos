@@ -1,0 +1,9 @@
+/* Dr. Samuel Jacobs: sem logo pública, azul-petróleo do consultório */
+:root {
+  --brand: #22577a; --brand-strong: #22577a; --brand-deep: #1a435e; --gold: #e9eef2; --accent: #9cb3c3; --wine: #0f1f29; --wine-deep: #0a141a;
+  --bg-1: #fcfcfd; --bg-2: #f5f7f9; --bg-3: #ecf1f4; --bg-4: #22577a; --bg-5: #1e4d6c; --bg-6: #1a435e; --bg-7: #122f42;
+  --text: #22272b; --text-muted: #4e585f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f5f7; --line: #f4f7f8;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
