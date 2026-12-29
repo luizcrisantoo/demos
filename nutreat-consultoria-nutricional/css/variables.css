@@ -1,9 +1,0 @@
-/* Nutreat: sem logo isolada pública, verde petróleo de alimentos */
-:root {
-  --brand: #2f6b5a; --brand-strong: #2f6b5a; --brand-deep: #245245; --gold: #eaf0ee; --accent: #a1bcb5; --wine: #112721; --wine-deep: #0b1915;
-  --bg-1: #fcfdfd; --bg-2: #f6f8f8; --bg-3: #edf2f1; --bg-4: #2f6b5a; --bg-5: #2a5e50; --bg-6: #245245; --bg-7: #193930;
-  --text: #222b28; --text-muted: #4e5f5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f6f5; --line: #f5f8f7;
-  --font-title: 'Poppins', system-ui, sans-serif;
-  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
-}
