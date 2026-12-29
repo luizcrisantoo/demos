@@ -1,0 +1,9 @@
+/* Clínica Dermatológica do Derby: sem logo nem foto pública, rosé escuro */
+:root {
+  --brand: #7a4a5a; --brand-strong: #724554; --brand-deep: #5c3844; --gold: #f2edee; --accent: #c3aeb5; --wine: #23151a; --wine-deep: #160d11;
+  --bg-1: #fdfcfd; --bg-2: #f9f7f8; --bg-3: #f4f0f1; --bg-4: #724554; --bg-5: #673e4c; --bg-6: #5c3844; --bg-7: #462a34;
+  --text: #2b2225; --text-muted: #5f4e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f4f5; --line: #f8f6f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

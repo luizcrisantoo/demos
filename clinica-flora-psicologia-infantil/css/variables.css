@@ -1,0 +1,9 @@
+/* Clínica Florá: verde-oliva e lilás da logo */
+:root {
+  --brand: #6b7a4a; --brand-strong: #647245; --brand-deep: #505c38; --gold: #f0f2ed; --accent: #bcc3ae; --wine: #1f2315; --wine-deep: #14160d;
+  --bg-1: #fdfdfc; --bg-2: #f8f9f7; --bg-3: #f2f4f0; --bg-4: #647245; --bg-5: #5a673e; --bg-6: #505c38; --bg-7: #3d462a;
+  --text: #282b22; --text-muted: #5a5f4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f7f4; --line: #f8f8f6;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

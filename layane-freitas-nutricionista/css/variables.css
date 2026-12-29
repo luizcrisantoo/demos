@@ -1,0 +1,9 @@
+/* Layane Freitas: verde das folhas e vermelho da maçã da logo */
+:root {
+  --brand: #4f7a3a; --brand-strong: #4f7a3a; --brand-deep: #3f622e; --gold: #edf2eb; --accent: #b0c3a6; --wine: #192612; --wine-deep: #10180b;
+  --bg-1: #fcfdfc; --bg-2: #f7f9f6; --bg-3: #f0f4ee; --bg-4: #4f7a3a; --bg-5: #476e34; --bg-6: #3f622e; --bg-7: #2f4a23;
+  --text: #252b22; --text-muted: #545f4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f7f3; --line: #f6f8f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* ICAR: sem logo pública, azul sereno */
+:root {
+  --brand: #3a5a7a; --brand-strong: #3a5a7a; --brand-deep: #2e4862; --gold: #ebeef2; --accent: #a6b5c3; --wine: #121c26; --wine-deep: #0b1218;
+  --bg-1: #fcfdfd; --bg-2: #f6f8f9; --bg-3: #eef1f4; --bg-4: #3a5a7a; --bg-5: #34516e; --bg-6: #2e4862; --bg-7: #23364a;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f5f7; --line: #f5f7f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

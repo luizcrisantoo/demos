@@ -1,0 +1,9 @@
+/* Gabriela Almeida Cabral: bege e grafite da logo de borboleta */
+:root {
+  --brand: #6b5a4a; --brand-strong: #6b5a4a; --brand-deep: #56483b; --gold: #f0eeed; --accent: #bcb5ae; --wine: #211c17; --wine-deep: #15120f;
+  --bg-1: #fdfdfc; --bg-2: #f8f8f7; --bg-3: #f2f1f0; --bg-4: #6b5a4a; --bg-5: #605142; --bg-6: #56483b; --bg-7: #41362c;
+  --text: #2b2622; --text-muted: #5f564e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f5f4; --line: #f8f7f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

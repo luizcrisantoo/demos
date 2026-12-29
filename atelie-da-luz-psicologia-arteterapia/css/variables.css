@@ -1,0 +1,9 @@
+/* Ateliê da Luz: verde, laranja e amarelo da logo de lótus */
+:root {
+  --brand: #2e7d4f; --brand-strong: #2e7d4f; --brand-deep: #24633f; --gold: #eaf2ed; --accent: #a1c4b0; --wine: #0f291a; --wine-deep: #0a1a11;
+  --bg-1: #fcfdfc; --bg-2: #f6f9f7; --bg-3: #edf4f0; --bg-4: #2e7d4f; --bg-5: #297047; --bg-6: #24633f; --bg-7: #1a492e;
+  --text: #222b25; --text-muted: #4e5f55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f7f4; --line: #f5f8f6;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

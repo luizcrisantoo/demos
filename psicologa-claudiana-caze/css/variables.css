@@ -1,0 +1,9 @@
+/* Claudiana Cazé: azul-marinho e dourado da logo */
+:root {
+  --brand: #14244a; --brand-strong: #14244a; --brand-deep: #0c162e; --gold: #e8e9ed; --accent: #959cae; --wine: #0f1729; --wine-deep: #0a0f1a;
+  --bg-1: #fbfcfc; --bg-2: #f4f5f7; --bg-3: #ebecf0; --bg-4: #14244a; --bg-5: #101d3c; --bg-6: #0c162e; --bg-7: #050812;
+  --text: #22242b; --text-muted: #4e535f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f2f4; --line: #f3f4f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

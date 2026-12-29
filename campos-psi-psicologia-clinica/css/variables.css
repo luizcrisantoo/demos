@@ -1,0 +1,9 @@
+/* Campos Psi: sem logo nem foto pública, verde-oliva de campo */
+:root {
+  --brand: #5a6b4e; --brand-strong: #596a4d; --brand-deep: #48553e; --gold: #eef0ed; --accent: #b5bcaf; --wine: #1b2018; --wine-deep: #11140f;
+  --bg-1: #fdfdfc; --bg-2: #f8f8f7; --bg-3: #f1f2f0; --bg-4: #596a4d; --bg-5: #506046; --bg-6: #48553e; --bg-7: #37402f;
+  --text: #252b22; --text-muted: #555f4e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f6f4; --line: #f7f8f6;
+  --font-title: 'Fraunces', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

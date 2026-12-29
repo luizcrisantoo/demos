@@ -1,0 +1,9 @@
+/* Dra. Isabel Cristina Lima: rosa escuro, sem logo pública */
+:root {
+  --brand: #a0456a; --brand-strong: #803755; --brand-deep: #672c44; --gold: #f6ecf0; --accent: #d4abbc; --wine: #27111a; --wine-deep: #190b11;
+  --bg-1: #fefcfd; --bg-2: #fbf7f8; --bg-3: #f7eff2; --bg-4: #803755; --bg-5: #74324c; --bg-6: #672c44; --bg-7: #4e2133;
+  --text: #2b2225; --text-muted: #5f4e55; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f4f6; --line: #faf6f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

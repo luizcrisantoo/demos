@@ -1,0 +1,9 @@
+/* Dra. Isadora Ribeiro: sem logo, nude e dourado */
+:root {
+  --brand: #8a6a4a; --brand-strong: #785c40; --brand-deep: #614a34; --gold: #f3f0ed; --accent: #cabcae; --wine: #251c14; --wine-deep: #18120d;
+  --bg-1: #fdfdfc; --bg-2: #faf8f7; --bg-3: #f5f2f0; --bg-4: #785c40; --bg-5: #6c533a; --bg-6: #614a34; --bg-7: #4a3828;
+  --text: #2b2622; --text-muted: #5f574e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f4; --line: #f9f8f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

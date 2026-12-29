@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/atelie-da-luz-psicologia-arteterapia/sitemap.xml
