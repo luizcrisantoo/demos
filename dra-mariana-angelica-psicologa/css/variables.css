@@ -1,0 +1,9 @@
+/* Mariana Angélica: sem logo de cor própria, roxo do perfil */
+:root {
+  --brand: #5e3b73; --brand-strong: #5e3b73; --brand-deep: #4b2f5b; --gold: #efebf1; --accent: #b7a7c0; --wine: #1e1325; --wine-deep: #130c18;
+  --bg-1: #fdfcfd; --bg-2: #f8f6f9; --bg-3: #f1eef3; --bg-4: #5e3b73; --bg-5: #553567; --bg-6: #4b2f5b; --bg-7: #382343;
+  --text: #27222b; --text-muted: #594e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f3f7; --line: #f7f5f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

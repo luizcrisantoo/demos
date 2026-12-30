@@ -1,0 +1,9 @@
+/* Julio Miranda: sem logo pública, azul sóbrio */
+:root {
+  --brand: #2f4b7c; --brand-strong: #2f4b7c; --brand-deep: #253b62; --gold: #eaedf2; --accent: #a1aec4; --wine: #0f1929; --wine-deep: #0a101a;
+  --bg-1: #fcfcfd; --bg-2: #f6f7f9; --bg-3: #edf0f4; --bg-4: #2f4b7c; --bg-5: #2a436f; --bg-6: #253b62; --bg-7: #1b2b48;
+  --text: #22252b; --text-muted: #4e545f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f4f7; --line: #f5f6f8;
+  --font-title: 'DM Serif Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

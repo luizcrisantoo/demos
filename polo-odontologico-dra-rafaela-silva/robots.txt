@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/polo-odontologico-dra-rafaela-silva/sitemap.xml

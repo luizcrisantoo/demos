@@ -1,0 +1,9 @@
+/* Polyanna Ferreira: sem logo nem foto pública, azul-lavanda */
+:root {
+  --brand: #4d5f91; --brand-strong: #404f78; --brand-deep: #344061; --gold: #edeff4; --accent: #afb7ce; --wine: #131825; --wine-deep: #0c0f18;
+  --bg-1: #fcfdfd; --bg-2: #f7f8fa; --bg-3: #f0f1f6; --bg-4: #404f78; --bg-5: #3a486c; --bg-6: #344061; --bg-7: #28314a;
+  --text: #22242b; --text-muted: #4e535f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f4f5f8; --line: #f6f7fa;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

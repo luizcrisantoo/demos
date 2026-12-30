@@ -1,0 +1,9 @@
+/* Grazielle Sales: sem logo nem foto pública, lilás sóbrio */
+:root {
+  --brand: #6a4c93; --brand-strong: #573f79; --brand-deep: #463362; --gold: #f0edf4; --accent: #bcaece; --wine: #1b1325; --wine-deep: #110c18;
+  --bg-1: #fdfcfd; --bg-2: #f8f7fa; --bg-3: #f2f0f6; --bg-4: #573f79; --bg-5: #4e396e; --bg-6: #463362; --bg-7: #35274b;
+  --text: #26222b; --text-muted: #554e5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f6f4f9; --line: #f8f6fa;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

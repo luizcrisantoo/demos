@@ -1,0 +1,9 @@
+/* Somos Nutri: sem logo pública, marrom e madeira do consultório */
+:root {
+  --brand: #7b4a2e; --brand-strong: #7b4a2e; --brand-deep: #613a24; --gold: #f2edea; --accent: #c4aea1; --wine: #29190f; --wine-deep: #1a100a;
+  --bg-1: #fdfcfc; --bg-2: #f9f7f6; --bg-3: #f4f0ed; --bg-4: #7b4a2e; --bg-5: #6e4229; --bg-6: #613a24; --bg-7: #472a1a;
+  --text: #2b2522; --text-muted: #5f544e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f7f4f2; --line: #f8f6f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

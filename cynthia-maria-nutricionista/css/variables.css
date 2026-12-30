@@ -1,0 +1,9 @@
+/* Cynthia Maria: sem logo pública, terracota viva */
+:root {
+  --brand: #b0473a; --brand-strong: #8a382e; --brand-deep: #6f2d25; --gold: #f7edeb; --accent: #dbaca6; --wine: #29120f; --wine-deep: #1a0b0a;
+  --bg-1: #fefcfc; --bg-2: #fbf7f6; --bg-3: #f8efee; --bg-4: #8a382e; --bg-5: #7c332a; --bg-6: #6f2d25; --bg-7: #54221c;
+  --text: #2b2322; --text-muted: #5f504e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf4f3; --line: #fbf6f5;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

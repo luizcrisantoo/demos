@@ -272,3 +272,18 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | dr-samuel-jacobs-dentista | Dr. Samuel Jacobs · ficha 400 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-samuel-jacobs-dentista/) | |
 | sorriso-clinic-dentista-imbiribeira | Sorriso Clinic · ficha 401 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorriso-clinic-dentista-imbiribeira/) | |
 | dr-felipe-poli-neuropediatra | Dr. Felipe Poli · ficha 402 | 29/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-felipe-poli-neuropediatra/) | |
+| lilian-barbosa-nutricionista | Lilian Barbosa · ficha 408 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/lilian-barbosa-nutricionista/) | |
+| psicologa-cibele-maciel | Psicóloga Cibele Maciel · ficha 403 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-cibele-maciel/) | |
+| psicologa-gabriela-carlos | Psicóloga Gabriela Carlos · ficha 405 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-gabriela-carlos/) | |
+| polo-odontologico-dra-rafaela-silva | Pólo Odontológico Dra. Rafaela Silva · ficha 407 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/polo-odontologico-dra-rafaela-silva/) | |
+| julio-miranda-nutricionista | Julio Miranda · ficha 409 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/julio-miranda-nutricionista/) | |
+| clinica-pediatrica-neide-silva | Clínica Pediátrica Neide Silva · ficha 410 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/clinica-pediatrica-neide-silva/) | |
+| psicologa-grazielle-sales | Psicóloga Grazielle Sales · ficha 411 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-grazielle-sales/) | |
+| dra-mariana-angelica-psicologa | Dra. Mariana Angélica · ficha 412 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-mariana-angelica-psicologa/) | |
+| dr-kleber-tavares-psicanalista | Dr. Kleber Tavares · ficha 413 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dr-kleber-tavares-psicanalista/) | |
+| somos-nutri-nutricao | Somos Nutri · ficha 414 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/somos-nutri-nutricao/) | |
+| cynthia-maria-nutricionista | Cynthia Maria Nutricionista · ficha 415 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/cynthia-maria-nutricionista/) | |
+| dra-ligia-pessoa-de-melo-dermatologista | Dra. Lígia Pessoa de Melo · ficha 416 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-ligia-pessoa-de-melo-dermatologista/) | |
+| psicologo-gabriel-diniz | Psicólogo Gabriel Diniz · ficha 404 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologo-gabriel-diniz/) | |
+| psicologa-polyanna-ferreira | Psicóloga Polyanna Ferreira · ficha 406 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-polyanna-ferreira/) | |
+| dra-camila-guerra-odontologia | Dra. Camila Guerra · ficha 418 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-camila-guerra-odontologia/) | |

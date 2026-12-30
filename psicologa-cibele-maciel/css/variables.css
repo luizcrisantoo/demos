@@ -1,0 +1,9 @@
+/* Cibele Maciel: rosé da marca nas artes públicas */
+:root {
+  --brand: #9a5468; --brand-strong: #774150; --brand-deep: #603440; --gold: #f5eef0; --accent: #d2b2bb; --wine: #241419; --wine-deep: #170d10;
+  --bg-1: #fdfcfd; --bg-2: #faf7f8; --bg-3: #f6f0f2; --bg-4: #774150; --bg-5: #6c3a48; --bg-6: #603440; --bg-7: #492731;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5f6; --line: #faf6f7;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

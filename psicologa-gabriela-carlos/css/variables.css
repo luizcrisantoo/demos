@@ -1,0 +1,9 @@
+/* Gabriela Carlos: bege e marrom do cartão da marca */
+:root {
+  --brand: #8a5a3b; --brand-strong: #815437; --brand-deep: #68442c; --gold: #f3eeeb; --accent: #cab5a7; --wine: #271a11; --wine-deep: #19110b;
+  --bg-1: #fdfdfc; --bg-2: #faf8f6; --bg-3: #f5f1ee; --bg-4: #815437; --bg-5: #744c32; --bg-6: #68442c; --bg-7: #4f3421;
+  --text: #2b2522; --text-muted: #5f554e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f5f3; --line: #f9f7f5;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
