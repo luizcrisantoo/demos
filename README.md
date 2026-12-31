@@ -287,3 +287,17 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | psicologo-gabriel-diniz | Psicólogo Gabriel Diniz · ficha 404 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologo-gabriel-diniz/) | |
 | psicologa-polyanna-ferreira | Psicóloga Polyanna Ferreira · ficha 406 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-polyanna-ferreira/) | |
 | dra-camila-guerra-odontologia | Dra. Camila Guerra · ficha 418 | 30/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-camila-guerra-odontologia/) | |
+| vivoly-dermatologia-estetica | Vivoly Dermatologia e Estética · ficha 419 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/vivoly-dermatologia-estetica/) | |
+| gineco-day-ginecologia | Gineco Day · ficha 432 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/gineco-day-ginecologia/) | |
+| tato-terapias-integradas | Tato Terapias Integradas · ficha 433 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/tato-terapias-integradas/) | |
+| luciana-pereira-nutricionista | Luciana Pereira (nutricionista) · ficha 427 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/luciana-pereira-nutricionista/) | |
+| taynah-santiago-nutricionista | Taynah Santiago (nutricionista) · ficha 428 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/taynah-santiago-nutricionista/) | |
+| nataniely-baldez-psicologa | Nataniely Baldez (psicóloga) · ficha 429 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/nataniely-baldez-psicologa/) | |
+| psicologa-maria-da-conceicao | Psicóloga Maria da Conceição · ficha 430 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-maria-da-conceicao/) | |
+| viviane-collier-psicologa | Psicóloga Viviane Collier · ficha 431 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/viviane-collier-psicologa/) | |
+| dra-maria-durce-neuropediatra | Dra. Maria Durce · ficha 435 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-maria-durce-neuropediatra/) | |
+| dra-daniella-lucena-dentista | Dra. Daniella Lucena · ficha 436 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dra-daniella-lucena-dentista/) | |
+| dentista-rosane-costa | Dentista Rosane Costa · ficha 437 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/dentista-rosane-costa/) | |
+| sorrident-odontologia | Sorrident Odontologia · ficha 438 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorrident-odontologia/) | |
+| xprime-odontologia | Xprime Odonto · ficha 439 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/xprime-odontologia/) | |
+| rhuana-rigueira-psicologa | Rhuana Rigueira (psicóloga) · ficha 440 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/rhuana-rigueira-psicologa/) | |

@@ -1,0 +1,9 @@
+/* Dra. Daniella: sem logo nem foto pública, azul odontológico */
+:root {
+  --brand: #2b6cb0; --brand-strong: #245b94; --brand-deep: #1d4977; --gold: #eaf0f7; --accent: #a0bddb; --wine: #0f1c29; --wine-deep: #0a121a;
+  --bg-1: #fcfdfe; --bg-2: #f5f8fb; --bg-3: #edf3f8; --bg-4: #245b94; --bg-5: #205286; --bg-6: #1d4977; --bg-7: #16375a;
+  --text: #22262b; --text-muted: #4e575f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f6fa; --line: #f4f8fb;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

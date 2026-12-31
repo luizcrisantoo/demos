@@ -1,0 +1,9 @@
+/* Sorrident: vinho e dourado da logo */
+:root {
+  --brand: #5a0f24; --brand-strong: #5a0f24; --brand-deep: #3b0a18; --gold: #eee7e9; --accent: #b5939c; --wine: #290f16; --wine-deep: #1a0a0e;
+  --bg-1: #fdfbfc; --bg-2: #f8f4f5; --bg-3: #f1ebec; --bg-4: #5a0f24; --bg-5: #4a0c1e; --bg-6: #3b0a18; --bg-7: #1c050c;
+  --text: #2b2224; --text-muted: #5f4e53; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f5f1f2; --line: #f7f3f4;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

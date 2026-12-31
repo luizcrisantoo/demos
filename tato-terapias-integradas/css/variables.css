@@ -1,0 +1,9 @@
+/* Tato: azul da mão do logo na porta */
+:root {
+  --brand: #3f7cac; --brand-strong: #316186; --brand-deep: #274e6c; --gold: #ecf2f7; --accent: #a9c4da; --wine: #0f1e29; --wine-deep: #0a131a;
+  --bg-1: #fcfdfe; --bg-2: #f6f9fb; --bg-3: #eff4f8; --bg-4: #316186; --bg-5: #2c5879; --bg-6: #274e6c; --bg-7: #1e3b52;
+  --text: #22272b; --text-muted: #4e585f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f3f7fa; --line: #f5f8fb;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Luciana Pereira: verde e dourado da pasta da marca */
+:root {
+  --brand: #2e6b4a; --brand-strong: #2e6b4a; --brand-deep: #235239; --gold: #eaf0ed; --accent: #a1bcae; --wine: #11271b; --wine-deep: #0b1911;
+  --bg-1: #fcfdfc; --bg-2: #f6f8f7; --bg-3: #edf2f0; --bg-4: #2e6b4a; --bg-5: #285e42; --bg-6: #235239; --bg-7: #183928;
+  --text: #222b26; --text-muted: #4e5f56; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f6f4; --line: #f5f8f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Xprime: azul-índigo da vitrine */
+:root {
+  --brand: #2b2f7a; --brand-strong: #2b2f7a; --brand-deep: #222560; --gold: #eaeaf2; --accent: #a0a1c3; --wine: #0f1129; --wine-deep: #0a0b1a;
+  --bg-1: #fcfcfd; --bg-2: #f5f6f9; --bg-3: #ededf4; --bg-4: #2b2f7a; --bg-5: #272a6d; --bg-6: #222560; --bg-7: #191b46;
+  --text: #22222b; --text-muted: #4e4f5f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f3f7; --line: #f4f5f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
