@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://luizcrisantoo.github.io/demos/psicologia-avaliacao-neuropsicologica-boa-viagem/sitemap.xml

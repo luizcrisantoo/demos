@@ -1,0 +1,9 @@
+/* Letícia Duran: pêssego e terracota do consultório */
+:root {
+  --brand: #b0694a; --brand-strong: #814d36; --brand-deep: #683e2b; --gold: #f7f0ed; --accent: #dbbcae; --wine: #271811; --wine-deep: #190f0b;
+  --bg-1: #fefdfc; --bg-2: #fbf8f7; --bg-3: #f8f2f0; --bg-4: #814d36; --bg-5: #744630; --bg-6: #683e2b; --bg-7: #4f2f21;
+  --text: #2b2422; --text-muted: #5f534e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf6f4; --line: #fbf8f6;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

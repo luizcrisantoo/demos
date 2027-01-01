@@ -1,0 +1,9 @@
+/* Danyelle Kerolaynne: rosa e lilás da logo */
+:root {
+  --brand: #a0608c; --brand-strong: #734564; --brand-deep: #5d3851; --gold: #f6eff4; --accent: #d4b7cb; --wine: #23151f; --wine-deep: #160d14;
+  --bg-1: #fefdfd; --bg-2: #fbf8fa; --bg-3: #f7f1f5; --bg-4: #734564; --bg-5: #683e5a; --bg-6: #5d3851; --bg-7: #472b3e;
+  --text: #2b2228; --text-muted: #5f4e5a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f9f5f8; --line: #faf7f9;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

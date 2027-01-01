@@ -1,0 +1,9 @@
+/* Dra. Daniela Rocha: azul-marinho do jaleco */
+:root {
+  --brand: #1d3f6e; --brand-strong: #1d3f6e; --brand-deep: #162f52; --gold: #e8ecf0; --accent: #99a9be; --wine: #0f1a29; --wine-deep: #0a111a;
+  --bg-1: #fcfcfd; --bg-2: #f5f6f8; --bg-3: #eceff3; --bg-4: #1d3f6e; --bg-5: #1a3760; --bg-6: #162f52; --bg-7: #0e1f36;
+  --text: #22262b; --text-muted: #4e555f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f1f3f6; --line: #f4f5f8;
+  --font-title: 'Poppins', system-ui, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

@@ -1,0 +1,9 @@
+/* Verticale: caramelo e madeira da recepção */
+:root {
+  --brand: #8a6a45; --brand-strong: #7a5e3d; --brand-deep: #624c31; --gold: #f3f0ec; --accent: #cabcab; --wine: #251d13; --wine-deep: #18120c;
+  --bg-1: #fdfdfc; --bg-2: #faf8f7; --bg-3: #f5f2ef; --bg-4: #7a5e3d; --bg-5: #6e5537; --bg-6: #624c31; --bg-7: #4a3a25;
+  --text: #2b2722; --text-muted: #5f574e; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f8f6f4; --line: #f9f8f6;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

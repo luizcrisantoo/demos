@@ -1,0 +1,9 @@
+/* Fernanda Duarte: sem logo nem foto pública, azul sóbrio */
+:root {
+  --brand: #2d5d7b; --brand-strong: #2d5d7b; --brand-deep: #234961; --gold: #eaeff2; --accent: #a1b6c4; --wine: #0f1f29; --wine-deep: #0a141a;
+  --bg-1: #fcfdfd; --bg-2: #f6f8f9; --bg-3: #edf1f4; --bg-4: #2d5d7b; --bg-5: #28536e; --bg-6: #234961; --bg-7: #1a3547;
+  --text: #22272b; --text-muted: #4e595f; --text-on-dark: #fbf8f6; --text-on-dark-muted: #f2f5f7; --line: #f4f7f8;
+  --font-title: 'Lora', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}

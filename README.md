@@ -301,3 +301,16 @@ Demos de site para prospecção. Cada pasta é uma demo estática, publicada em 
 | sorrident-odontologia | Sorrident Odontologia · ficha 438 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/sorrident-odontologia/) | |
 | xprime-odontologia | Xprime Odonto · ficha 439 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/xprime-odontologia/) | |
 | rhuana-rigueira-psicologa | Rhuana Rigueira (psicóloga) · ficha 440 | 31/12/2026 | [abrir](https://luizcrisantoo.github.io/demos/rhuana-rigueira-psicologa/) | |
+| dra-ana-claudia-samico-dentista | Lead · ficha 442 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/dra-ana-claudia-samico-dentista/) | |
+| odontologia-integrada-recife | Lead · ficha 443 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/odontologia-integrada-recife/) | |
+| psicologia-avaliacao-neuropsicologica-boa-viagem | Lead · ficha 447 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/psicologia-avaliacao-neuropsicologica-boa-viagem/) | |
+| leticia-duran-psicologa-infantil | Lead · ficha 448 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/leticia-duran-psicologa-infantil/) | |
+| referencial-odontologia | Lead · ficha 449 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/referencial-odontologia/) | |
+| safira-pontes-psicologa-infantil | Lead · ficha 450 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/safira-pontes-psicologa-infantil/) | |
+| amanda-lima-psicologa-infantil | Lead · ficha 451 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/amanda-lima-psicologa-infantil/) | |
+| dra-daniela-rocha-ortodontia | Lead · ficha 453 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/dra-daniela-rocha-ortodontia/) | |
+| fernanda-duarte-endodontia | Lead · ficha 454 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/fernanda-duarte-endodontia/) | |
+| susana-tabita-nutricionista | Lead · ficha 455 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/susana-tabita-nutricionista/) | |
+| danyelle-kerolaynne-fonoaudiologa | Lead · ficha 457 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/danyelle-kerolaynne-fonoaudiologa/) | |
+| psicologa-gloria-oliveira | Lead · ficha 458 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/psicologa-gloria-oliveira/) | |
+| verticale-odontologia | Lead · ficha 460 | 01/01/2027 | [abrir](https://luizcrisantoo.github.io/demos/verticale-odontologia/) | |

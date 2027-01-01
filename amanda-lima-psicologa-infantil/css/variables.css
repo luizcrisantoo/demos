@@ -1,0 +1,9 @@
+/* Amanda Lima: rosa do blazer das fotos públicas */
+:root {
+  --brand: #a85873; --brand-strong: #793f52; --brand-deep: #623342; --gold: #f6eef1; --accent: #d8b4c0; --wine: #251319; --wine-deep: #180c10;
+  --bg-1: #fefcfd; --bg-2: #fbf7f9; --bg-3: #f8f1f3; --bg-4: #793f52; --bg-5: #6e394a; --bg-6: #623342; --bg-7: #4b2732;
+  --text: #2b2225; --text-muted: #5f4e54; --text-on-dark: #fbf8f6; --text-on-dark-muted: #faf5f7; --line: #fbf7f8;
+  --font-title: 'Playfair Display', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
